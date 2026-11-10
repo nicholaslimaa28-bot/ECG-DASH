@@ -1,0 +1,526 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eletrofisiologia Cardíaca · Resumo 01 · AprendeMed</title>
+<meta name="description" content="Resumo didático e denso de eletrofisiologia cardíaca: potencial de membrana, potencial de ação, automatismo, condução, acoplamento excitação-contração e antiarrítmicos.">
+<link rel="stylesheet" href="assets/resumo.css">
+</head>
+<body class="t-eletro" data-vol="01" data-titulo="Eletrofisiologia cardíaca">
+
+<!-- ============================== CAPA ============================== -->
+<section class="page cover">
+  <div class="grid-bg"></div>
+  <img class="art" src="assets/img/coracao-capa.svg" alt="" style="width:104mm;right:10mm;bottom:60mm">
+  <img class="ecgline" src="assets/img/capa-linha.svg" alt="" style="width:100%;height:auto;bottom:40mm">
+  <div class="inner">
+    <div class="top"><span class="logo"><i></i><span>Aprende<em>Med</em></span></span><span>Coleção Cardio · 2026</span></div>
+    <div class="vol">Resumo 01</div>
+    <h1>Eletrofisiologia <em>cardíaca</em></h1>
+    <p class="sub">Do gradiente iônico ao batimento: potencial de ação, automatismo, condução e acoplamento excitação‑contração — com as correlações que caem em prova e na prática.</p>
+    <div class="chips"><span>Canais e correntes</span><span>Nó sinusal e nó AV</span><span>Períodos refratários</span><span>Antiarrítmicos (Lei 2018)</span><span>Canalopatias</span></div>
+    <div class="seal">Baseado em<br>Guyton · Klabunde<br>Bers · SBC 2022</div>
+    <div class="bottom">
+      <div><b>11</b>páginas densas, diagramadas para revisão</div>
+      <div><b>3</b>figuras originais + mapa mental e fluxos</div>
+      <div><b>10</b>questões com gabarito comentado</div>
+      <div><b>12</b>flashcards + plano de revisão espaçada</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== ABERTURA ============================== -->
+<section class="page">
+  <div class="cols w60">
+    <div>
+      <h2 class="sec"><span class="n">00</span><span><small>Antes de começar</small>O coração é uma máquina elétrica</span></h2>
+      <p class="lead">Cada batimento começa com <b>íons atravessando canais</b>. Entender quais canais abrem, quando e por quê explica o traçado do ECG, a ação dos antiarrítmicos, as canalopatias e os efeitos dos distúrbios de potássio e cálcio. Este resumo segue a ordem causal: <b>gradiente → potencial de repouso → potencial de ação → automatismo → condução → contração</b>.</p>
+      <ol class="toc">
+        <li><div>Bases iônicas do potencial de membrana<span>Nernst, Goldman, bombas, potássio</span></div><em>p. 3</em></li>
+        <li><div>Potencial de ação do miócito ventricular<span>fases 0–4, correntes, genes, canalopatias</span></div><em>p. 4</em></li>
+        <li><div>Refratariedade e mecanismos das arritmias<span>PRA/PRR, PDP precoces e tardias, reentrada</span></div><em>p. 5</em></li>
+        <li><div>Automatismo e controle autonômico<span>I<sub>f</sub>, nó SA, hierarquia, fármacos</span></div><em>p. 6</em></li>
+        <li><div>Condução do impulso<span>velocidades, atraso AV, sequência de ativação</span></div><em>p. 7</em></li>
+        <li><div>Acoplamento excitação‑contração e antiarrítmicos<span>CICR, SERCA, classificação de Lei 2018</span></div><em>p. 8</em></li>
+        <li><div>Revisão em uma página<span>números, cadeias causais, checklist</span></div><em>p. 9</em></li>
+        <li><div>Questões, gabarito e flashcards<span>prática de evocação com feedback</span></div><em>p. 10–11</em></li>
+      </ol>
+    </div>
+    <div>
+      <div class="box dark">
+        <span class="tag">Como estudar este resumo</span>
+        <p>Grifar e reler estão entre as técnicas de <b>baixa utilidade</b>; <b>testar-se</b> e <b>espaçar as revisões</b> têm a melhor evidência (Dunlosky et al., 2013). Por isso cada resumo traz:</p>
+        <ul class="tick" style="color:#dfe6f3">
+          <li><b>Caixas “Por quê?”</b> para elaborar o mecanismo em vez de decorar.</li>
+          <li><b>Figuras + texto juntos</b> (codificação dupla; princípios de Mayer).</li>
+          <li><b>Questões e flashcards</b> para praticar a evocação.</li>
+          <li><b>Calendário D1‑D3‑D7‑D21</b> de revisão.</li>
+        </ul>
+      </div>
+      <div class="box bizu">
+        <span class="tag">Legenda das caixas</span>
+        <div class="legend"><span class="pill" style="background:#e3f6f3;color:#0a6f63">Mecanismo</span><span>cadeia causa → efeito</span><span class="pill" style="background:#fdecec;color:#a3243a">Clínica</span><span>aplicação à beira do leito</span><span class="pill" style="background:#fff2d6;color:#8a5a00">Cai na prova</span><span>alto rendimento</span><span class="pill" style="background:#fff;color:#e5484d;border:.25mm dashed #e5484d">Pegadinha</span><span>erro frequente</span><span class="pill">Bizu</span><span>atalho de memória</span><span class="pill" style="background:#e9eefd;color:#2a46a8">Por quê?</span><span>pergunta elaborativa</span></div>
+      </div>
+    </div>
+  </div>
+
+  <h3>Mapa mental do tema</h3>
+  <div class="mapa">
+    <div class="node"><b>Gradientes</b>Na⁺/K⁺‑ATPase (3 Na⁺ fora : 2 K⁺ dentro) cria os gradientes; o repouso ≈ E<sub>K</sub> porque g<sub>K1</sub> domina.</div>
+    <div class="node"><b>Potencial de ação rápido</b>Átrio, ventrículo e Purkinje: fase 0 por I<sub>Na</sub>, platô por I<sub>Ca,L</sub>, repolarização por I<sub>Kr</sub>/I<sub>Ks</sub>.</div>
+    <div class="node"><b>Potencial de ação lento</b>Nó SA e nó AV: sem I<sub>Na</sub> funcional; fase 0 por I<sub>Ca,L</sub>; fase 4 com despolarização espontânea.</div>
+    <div class="node"><b>Refratariedade</b>Inativação dos canais de Na⁺ protege contra tetania e reentrada; PRA ≈ QRS → ápice da T.</div>
+    <div class="core">Impulso<br>cardíaco<small>formação · condução · contração</small></div>
+    <div class="node"><b>Automatismo</b>I<sub>f</sub> (HCN4) + I<sub>Ca,T</sub> + I<sub>Ca,L</sub>; simpático acelera, vago (I<sub>K,ACh</sub>) freia.</div>
+    <div class="node"><b>Condução</b>Rápida em Purkinje (≈ 4 m/s), lenta no nó AV (≈ 0,05 m/s) → atraso que permite o enchimento.</div>
+    <div class="node"><b>Contração</b>Ca²⁺ do platô dispara liberação pelo RyR2 (CICR); relaxamento por SERCA2a e NCX.</div>
+    <div class="node"><b>Aplicações</b>Antiarrítmicos, hiper/hipopotassemia, QT longo, Brugada, digoxina, ivabradina, adenosina.</div>
+  </div>
+  <p class="note">Valores numéricos são aproximações didáticas de adultos saudáveis; variam entre espécies, métodos e fontes. Consulte sempre as referências originais (p. 10).</p>
+</section>
+
+<!-- ============================== 1. BASES IÔNICAS ============================== -->
+<section class="page">
+  <h2 class="sec"><span class="n">01</span><span><small>Fundamentos</small>Bases iônicas do potencial de membrana</span></h2>
+  <div class="cols">
+    <div>
+      <p>A membrana do miócito separa soluções de composição muito diferente. Esses <b>gradientes químicos</b> são mantidos ativamente pela <b>Na⁺/K⁺‑ATPase</b>, que expulsa 3 Na⁺ e captura 2 K⁺ por ATP (bomba <em>eletrogênica</em>, contribui com alguns mV negativos). Quando um canal seletivo se abre, o íon flui a favor do gradiente até que a força elétrica gerada o equilibre: esse é o <b>potencial de equilíbrio (Nernst)</b>.</p>
+      <div class="formula">E<sub>íon</sub> = <span style="font-size:.85em">61,5</span>/z · log([íon]<sub>e</sub>/[íon]<sub>i</sub>) <small>a 37 °C, em mV; z = valência. Cada íon “puxa” o potencial para o seu E.</small></div>
+      <table class="ac">
+        <tr><th>Íon</th><th>Extracelular</th><th>Intracelular</th><th>E (Nernst)</th></tr>
+        <tr><td>Na⁺</td><td>≈ 145 mM</td><td>≈ 10–15 mM</td><td><span class="v">+60 a +70 mV</span></td></tr>
+        <tr><td>K⁺</td><td>≈ 4–5 mM</td><td>≈ 140 mM</td><td><span class="v">≈ −95 mV</span></td></tr>
+        <tr><td>Ca²⁺ (livre)</td><td>≈ 1,2–2 mM</td><td>≈ 0,0001 mM</td><td><span class="v">≈ +120 a +130 mV</span></td></tr>
+        <tr><td>Cl⁻</td><td>≈ 120 mM</td><td>≈ 30 mM</td><td><span class="v">≈ −40 a −50 mV</span></td></tr>
+      </table>
+      <p>Com vários íons permeando ao mesmo tempo, o potencial de membrana é a <b>média dos potenciais de equilíbrio ponderada pelas condutâncias</b> (equação de Goldman‑Hodgkin‑Katz). Em repouso, o miócito ventricular tem alta condutância ao K⁺ pelo canal retificador de influxo <b>I<sub>K1</sub></b> (Kir2.1) e, por isso, repousa perto de E<sub>K</sub>: <b>≈ −85 a −90 mV</b>.</p>
+      <div class="box porque">
+        <span class="tag">Por quê?</span>
+        <p class="pq">Se o repouso depende do K⁺, por que ele não é exatamente −95 mV?</p>
+        <p>Porque há uma pequena condutância ao Na⁺ (e a correntes de fundo) que desloca o potencial alguns mV em direção a E<sub>Na</sub>. A bomba Na⁺/K⁺ contribui no sentido oposto (mais negativo).</p>
+      </div>
+    </div>
+    <div>
+      <h3 class="mt0">Dois tipos de células, dois potenciais de ação</h3>
+      <table>
+        <tr><th></th><th>Resposta rápida</th><th>Resposta lenta</th></tr>
+        <tr><td>Onde</td><td>Átrios, ventrículos, His‑Purkinje</td><td>Nó sinoatrial e nó AV</td></tr>
+        <tr><td>Repouso</td><td>Estável, ≈ −90 mV</td><td>Instável; máx. diastólico ≈ −60 mV</td></tr>
+        <tr><td>Fase 0</td><td>I<sub>Na</sub> — dV/dt ≈ 200–300 V/s</td><td>I<sub>Ca,L</sub> — dV/dt ≈ 1–10 V/s</td></tr>
+        <tr><td>Platô</td><td>Evidente (fase 2)</td><td>Ausente</td></tr>
+        <tr><td>Fase 4</td><td>Plana (I<sub>K1</sub>)</td><td>Despolarização diastólica (I<sub>f</sub>, I<sub>Ca,T</sub>)</td></tr>
+        <tr><td>Condução</td><td>Rápida</td><td>Lenta (decremental)</td></tr>
+        <tr><td>Refratariedade</td><td>Voltagem‑dependente</td><td>Tempo‑dependente (pós‑repolarização)</td></tr>
+      </table>
+      <div class="box mec">
+        <span class="tag">Mecanismo · potássio extracelular</span>
+        <p><b>Hiperpotassemia:</b> [K⁺]<sub>e</sub> ↑ → E<sub>K</sub> menos negativo → repouso despolarizado → parte dos canais de Na⁺ fica <b>inativada</b> → fase 0 mais lenta → <b>condução lenta e QRS largo</b>. Ao mesmo tempo, K⁺ alto aumenta a condutância de I<sub>Kr</sub> → repolarização mais rápida → <b>T apiculada e QT curto</b>.</p>
+        <p><b>Hipopotassemia:</b> menor condutância de I<sub>Kr</sub>/I<sub>K1</sub> → repolarização prolongada, <b>onda U</b>, QT(U) longo e pós‑potenciais → arritmias; potencializa a toxicidade digitálica (o digital compete com o K⁺ pela Na⁺/K⁺‑ATPase).</p>
+      </div>
+      <div class="box prova">
+        <span class="tag">Cai na prova</span>
+        <p>A sequência eletrocardiográfica clássica da hiperpotassemia (SBC 2022): <b>T alta, simétrica e de base estreita → QTc curto → QRS alargado → P diminui até desaparecer</b> (condução sinoventricular). O traçado “sinusoidal” é pré‑parada.</p>
+      </div>
+      <div class="box pega">
+        <span class="tag">Pegadinha</span>
+        <p>Hiperpotassemia leve pode <b>aumentar</b> a excitabilidade (repouso mais próximo do limiar), mas a hiperpotassemia grave a <b>reduz</b> por inativação dos canais de Na⁺. Não é contradição: depende do grau.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 2. POTENCIAL DE AÇÃO ============================== -->
+<section class="page">
+  <h2 class="sec"><span class="n">02</span><span><small>Células de resposta rápida</small>Potencial de ação do miócito ventricular</span></h2>
+  <figure class="frame">
+    <img src="assets/img/pa-ventricular.svg" alt="Potencial de ação ventricular com fases 0 a 4, períodos refratários e correntes iônicas">
+    <figcaption>Potencial de ação ventricular (≈ 250–300 ms) com as cinco fases, os períodos refratários e o “diagrama de Gantt” das principais correntes. Curva didática gerada por modelo.</figcaption>
+  </figure>
+  <table class="ac">
+    <tr><th style="width:9%">Fase</th><th style="width:24%">O que acontece</th><th style="width:22%">Corrente · gene</th><th>Doença / fármaco relacionado</th></tr>
+    <tr><td>0</td><td>Despolarização rápida até ≈ +20 mV</td><td>I<sub>Na</sub> · <i>SCN5A</i> (Nav1.5)</td><td>Classe I bloqueia (↓ dV/dt, alarga QRS). Perda de função: <b>Brugada</b>; ganho (I<sub>Na</sub> tardia): <b>QT longo tipo 3</b>.</td></tr>
+    <tr><td>1</td><td>Repolarização inicial (entalhe)</td><td>I<sub>to</sub> · <i>KCND3</i> (Kv4.3)</td><td>Mais intensa no epicárdio do VD → gradiente que gera o padrão de Brugada e a onda J.</td></tr>
+    <tr><td>2</td><td>Platô: entrada de Ca²⁺ ≈ saída de K⁺</td><td>I<sub>Ca,L</sub> · <i>CACNA1C</i> (Cav1.2)</td><td>Gatilho da contração. Bloqueadores (verapamil/diltiazém) atuam sobretudo nos nós. Hipocalcemia prolonga ST/QT; hipercalcemia encurta.</td></tr>
+    <tr><td>3</td><td>Repolarização final</td><td>I<sub>Kr</sub> · <i>KCNH2</i> (hERG) · I<sub>Ks</sub> · <i>KCNQ1</i></td><td><b>QT longo tipo 2</b> (I<sub>Kr</sub>) e <b>tipo 1</b> (I<sub>Ks</sub>). hERG é o alvo do QT longo por fármacos. Classe III (amiodarona, sotalol) prolonga a fase 3.</td></tr>
+    <tr><td>4</td><td>Repouso estável ≈ −90 mV</td><td>I<sub>K1</sub> · <i>KCNJ2</i> (Kir2.1)</td><td>Síndrome de Andersen‑Tawil (QT longo tipo 7). Na⁺/K⁺‑ATPase e NCX restauram os gradientes.</td></tr>
+  </table>
+  <div class="cols">
+    <div>
+      <div class="box porque">
+        <span class="tag">Por quê?</span>
+        <p class="pq">Por que o platô é essencial para a contração e para o ECG?</p>
+        <p>O Ca²⁺ que entra pela I<sub>Ca,L</sub> no platô dispara a liberação do retículo (p. 8). No ECG, o platô corresponde ao <b>segmento ST</b>: com as células no mesmo potencial, não há diferença de potencial entre regiões e o traçado fica isoelétrico. Uma lesão que altera o potencial de parte do miocárdio cria a <b>corrente de lesão</b> → desnível do ST.</p>
+      </div>
+    </div>
+    <div>
+      <div class="box bizu">
+        <span class="tag">Bizu · QT longo congênito</span>
+        <p><b>1</b> = <b>K</b>CNQ1, exercício/natação · <b>2</b> = <b>K</b>CNH2, susto/som (despertador), pós‑parto · <b>3</b> = SCN5A (<b>Na</b>), repouso/sono. Os dois primeiros são de <b>potássio</b> (perda de função); o 3 é de <b>sódio</b> (ganho de função).</p>
+      </div>
+      <div class="box prova">
+        <span class="tag">Cai na prova</span>
+        <p>Heterogeneidade transmural: o <b>epicárdio</b> tem mais I<sub>to</sub> e PA mais curto; as <b>células M</b> do mesomiocárdio têm menos I<sub>Ks</sub> e o PA mais longo — são as que mais prolongam com bloqueadores de I<sub>Kr</sub>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 3. REFRATARIEDADE E ARRITMIAS ============================== -->
+<section class="page">
+  <h2 class="sec"><span class="n">03</span><span><small>Quando a eletricidade falha</small>Refratariedade e mecanismos das arritmias</span></h2>
+  <div class="cols">
+    <div>
+      <h3 class="mt0">Refratariedade: o seguro contra a tetania</h3>
+      <p>Após a fase 0, os canais de Na⁺ entram em estado <b>inativado</b> e só voltam ao estado de repouso (prontos para abrir) quando a membrana repolariza além de ≈ −60 mV. Daí os períodos:</p>
+      <ul class="tick">
+        <li><b>Refratário absoluto (PRA):</b> nenhum estímulo gera PA propagado — do início do QRS até ~o ápice da T. Ventrículo: ≈ 0,25–0,30 s; átrio: ≈ 0,15 s.</li>
+        <li><b>Refratário relativo (PRR):</b> estímulo forte gera PA menor e mais lento — porção descendente da T (≈ 0,05 s).</li>
+        <li><b>Período supranormal:</b> estímulo ligeiramente subliminar pode disparar — final da T.</li>
+      </ul>
+      <p>Como o PRA dura quase toda a contração, o músculo cardíaco <b>não entra em tetania</b>: precisa relaxar e encher antes do próximo batimento. Nas células nodais a refratariedade é <b>tempo‑dependente</b> e se estende além da repolarização — o que explica a condução <b>decremental</b> do nó AV quando a frequência atrial sobe.</p>
+      <div class="box clin">
+        <span class="tag">Correlação clínica · fenômeno R sobre T</span>
+        <p>Uma extrassístole que cai no <b>período vulnerável</b> (final da onda T, onde coexistem áreas repolarizadas e não repolarizadas) pode iniciar reentrada e <b>fibrilação ventricular</b>. Por isso a cardioversão elétrica é <b>sincronizada ao QRS</b>, e a desfibrilação (FV, TV sem pulso) não.</p>
+      </div>
+      <h3>Os três mecanismos de arritmia</h3>
+      <table class="ac">
+        <tr><th style="width:26%">Mecanismo</th><th>Base celular</th><th style="width:30%">Exemplos</th></tr>
+        <tr><td>Automatismo alterado</td><td>Fase 4 acelerada no nó SA ou surgimento de automatismo em células que normalmente não o têm (repouso despolarizado por isquemia)</td><td>Taquicardia sinusal inapropriada, taquicardia atrial focal, RIVA</td></tr>
+        <tr><td>Atividade deflagrada</td><td>Pós‑despolarizações que atingem o limiar</td><td>Torsades (PDP precoces), TVPC e digital (PDP tardias)</td></tr>
+        <tr><td>Reentrada</td><td>Circuito com bloqueio unidirecional + condução lenta</td><td>Flutter, TRN, TRAV, TV pós‑infarto</td></tr>
+      </table>
+    </div>
+    <div>
+      <div class="box mec mt0">
+        <span class="tag">Mecanismo · pós‑despolarizações</span>
+        <p><b>Precoces (PDP‑P / EAD):</b> ocorrem nas fases 2–3 quando o PA está <b>prolongado</b> (QT longo, hipopotassemia, bradicardia, bloqueadores de I<sub>Kr</sub>). A janela de reativação da I<sub>Ca,L</sub> gera nova despolarização → <b>torsades de pointes</b>. São <b>bradicardia‑dependentes</b>: por isso aceleração da FC (isoproterenol, marcapasso) e magnésio ajudam.</p>
+        <p><b>Tardias (PDP‑T / DAD):</b> ocorrem na fase 4 por <b>sobrecarga de Ca²⁺</b> (digital, catecolaminas, TVPC): liberação espontânea do retículo → NCX traz 3 Na⁺ para cada Ca²⁺ expulso → corrente de entrada. São <b>taquicardia‑dependentes</b>.</p>
+      </div>
+      <div class="box porque">
+        <span class="tag">Por quê?</span>
+        <p class="pq">Quais condições permitem que uma reentrada se mantenha?</p>
+        <p>(1) Duas vias com propriedades diferentes; (2) <b>bloqueio unidirecional</b> em uma delas; (3) condução <b>lenta o suficiente</b> para que o tecido à frente já tenha saído do período refratário. O critério resume‑se no <b>comprimento de onda</b>:</p>
+        <div class="formula" style="font-size:10.5pt">λ = velocidade de condução × período refratário</div>
+        <p>A reentrada se sustenta quando λ é <b>menor</b> que o comprimento do circuito. Isquemia (↓ velocidade) e encurtamento do refratário (ex.: fibrilação atrial remodelada) favorecem; antiarrítmicos classe III (↑ refratário) e classe I (↓ excitabilidade, bloqueio da via lenta) atuam nessas variáveis.</p>
+      </div>
+      <div class="box prova">
+        <span class="tag">Cai na prova</span>
+        <p><b>Torsades + QT longo:</b> sulfato de magnésio IV é a primeira medida, mesmo com Mg²⁺ normal; corrija K⁺ e suspenda fármacos que prolongam o QT (macrolídeos, fluoroquinolonas, antipsicóticos, ondansetrona, metadona, antiarrítmicos IA/III).</p>
+      </div>
+      <div class="box pega">
+        <span class="tag">Pegadinha</span>
+        <p>Amiodarona prolonga muito o QT mas raramente causa torsades (bloqueio de múltiplos canais reduz a dispersão da repolarização); sotalol e dofetilida têm risco maior e exigem monitorização do QTc.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 3. AUTOMATISMO ============================== -->
+<section class="page">
+  <h2 class="sec"><span class="n">04</span><span><small>Células de resposta lenta</small>Automatismo e controle autonômico</span></h2>
+  <div class="cols w60">
+    <div>
+      <figure class="frame mt0">
+        <img src="assets/img/pa-nodal.svg" alt="Potencial de ação do nó sinusal com modulação simpática e vagal">
+        <figcaption>Potencial de ação do nó sinoatrial: a inclinação da fase 4 define a frequência. Simpático e vago mudam a inclinação e o potencial diastólico máximo.</figcaption>
+      </figure>
+      <p>As células do nó SA não têm repouso estável. Ao final da fase 3 (≈ −60 mV), a hiperpolarização ativa os canais <b>HCN4</b>, que conduzem a <b>corrente “funny” (I<sub>f</sub>)</b> — entrada de Na⁺ que inicia a <b>despolarização diastólica (fase 4)</b>. Perto de −50 mV abrem‑se canais de Ca²⁺ do <b>tipo T</b>; perto de −40 mV, os do <b>tipo L</b> levam ao limiar e geram a <b>fase 0 lenta</b>. A repolarização (fase 3) ocorre pela inativação de I<sub>Ca,L</sub> e ativação de correntes de K⁺ (I<sub>Kr</sub>). Há ainda um “relógio de cálcio”: liberações espontâneas do retículo ativam o NCX e somam corrente despolarizante à fase 4.</p>
+      <div class="box mec">
+        <span class="tag">Mecanismo · como a frequência muda</span>
+        <p>A FC depende de três parâmetros: <b>(1)</b> inclinação da fase 4, <b>(2)</b> limiar e <b>(3)</b> potencial diastólico máximo.</p>
+        <ul class="tick">
+          <li><b>Simpático</b> (noradrenalina → β1 → Gs → ↑ AMPc): o AMPc liga‑se diretamente ao HCN (↑ I<sub>f</sub>) e a PKA fosforila o Cav1.2 (↑ I<sub>Ca,L</sub>) → fase 4 mais íngreme → <b>cronotropismo +</b>.</li>
+          <li><b>Vago</b> (acetilcolina → M2 → Gi): subunidades βγ abrem o canal <b>GIRK (I<sub>K,ACh</sub>)</b> → hiperpolariza; αi ↓ AMPc → ↓ I<sub>f</sub> → fase 4 mais lenta → <b>cronotropismo −</b>.</li>
+        </ul>
+      </div>
+    </div>
+    <div>
+      <h3 class="mt0">Hierarquia dos marcapassos</h3>
+      <table class="ac">
+        <tr><th>Local</th><th>Frequência intrínseca</th></tr>
+        <tr><td>Nó sinoatrial</td><td><span class="v">60–100 bpm</span></td></tr>
+        <tr><td>Junção AV</td><td><span class="v">40–60 bpm</span></td></tr>
+        <tr><td>His‑Purkinje / ventrículo</td><td><span class="v">20–40 bpm</span></td></tr>
+      </table>
+      <p>O marcapasso mais rápido comanda e mantém os demais deprimidos por <b>supressão por hiperestimulação</b> (<i>overdrive suppression</i>: o disparo frequente aumenta a atividade da Na⁺/K⁺‑ATPase, hiperpolarizando os focos subsidiários). Por isso, após uma parada sinusal, o escape demora alguns segundos a surgir.</p>
+      <div class="box porque">
+        <span class="tag">Por quê?</span>
+        <p class="pq">Por que a SBC usa 50–99 bpm como faixa normal em vigília, e não 60–100?</p>
+        <p>A diretriz de 2022 adotou <b>50 bpm</b> como limite inferior (bradicardia sinusal &lt; 50 bpm) e <b>≥ 100 bpm</b> para taquicardia sinusal, refletindo dados populacionais de adultos saudáveis — muitos têm FC entre 50 e 60 em repouso.</p>
+      </div>
+      <div class="box clin">
+        <span class="tag">Correlação clínica · fármacos nos nós</span>
+        <ul class="tick">
+          <li><b>Ivabradina</b>: bloqueia I<sub>f</sub> → ↓ FC <b>sem</b> efeito inotrópico negativo (IC com FE reduzida em ritmo sinusal).</li>
+          <li><b>Adenosina</b>: receptor A1 → ativa I<sub>K,ACh/Ado</sub> e ↓ AMPc → bloqueio AV transitório; termina taquicardias que usam o nó AV (TRN, TRAV).</li>
+          <li><b>Atropina</b>: antagonista muscarínico → retira o freio vagal (bradicardia sinusal, BAV nodal).</li>
+          <li><b>β‑bloqueadores e BCC não‑diidropiridínicos</b>: ↓ fase 4 e ↓ condução AV.</li>
+        </ul>
+      </div>
+      <div class="box prova">
+        <span class="tag">Cai na prova</span>
+        <p>“Funny” porque é uma corrente de <b>entrada</b> ativada por <b>hiperpolarização</b> (o contrário da maioria dos canais) e modulada diretamente por <b>AMPc</b>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 4. CONDUÇÃO ============================== -->
+<section class="page">
+  <h2 class="sec"><span class="n">05</span><span><small>Sistema de condução</small>Como o impulso percorre o coração</span></h2>
+  <div class="cols w60">
+    <div>
+      <figure class="frame mt0">
+        <img src="assets/img/coracao-conducao.svg" alt="Ilustração do coração com sistema de condução: nó SA, vias internodais, nó AV, feixe de His, ramos e Purkinje">
+        <figcaption>Sistema de condução com os tempos aproximados de chegada do impulso (Guyton &amp; Hall). Ilustração original.</figcaption>
+      </figure>
+      <div class="box porque">
+        <span class="tag">Por quê?</span>
+        <p class="pq">Por que o nó AV é tão lento — e por que isso é bom?</p>
+        <p>Fibras pequenas, <b>poucas junções comunicantes</b> (predomínio de conexina 45, de baixa condutância) e fase 0 dependente de Ca²⁺. O atraso dá tempo para a <b>contração atrial completar o enchimento ventricular</b> e funciona como <b>filtro</b>: na fibrilação atrial (400–700 impulsos/min) só uma fração chega aos ventrículos.</p>
+      </div>
+    </div>
+    <div>
+      <table class="ac mt0">
+        <tr><th>Estrutura</th><th>Velocidade</th></tr>
+        <tr><td>Miocárdio atrial</td><td><span class="v">≈ 0,3–0,5 m/s</span></td></tr>
+        <tr><td>Vias internodais</td><td><span class="v">≈ 1 m/s</span></td></tr>
+        <tr><td>Nó AV</td><td><span class="v">≈ 0,02–0,05 m/s</span></td></tr>
+        <tr><td>His‑Purkinje</td><td><span class="v">≈ 1,5–4 m/s</span></td></tr>
+        <tr><td>Miocárdio ventricular</td><td><span class="v">≈ 0,3–0,5 m/s</span></td></tr>
+      </table>
+      <div class="kpis" style="grid-template-columns:1fr 1fr">
+        <div class="kpi"><div class="k">SA → nó AV</div><div class="val">0,03 <small>s</small></div><div class="d">vias internodais</div></div>
+        <div class="kpi"><div class="k">Atraso AV + His</div><div class="val">0,13 <small>s</small></div><div class="d">0,09 nó + 0,04 feixe penetrante</div></div>
+        <div class="kpi"><div class="k">Chegada ao septo</div><div class="val">0,16 <small>s</small></div><div class="d">≈ fim do intervalo PR</div></div>
+        <div class="kpi"><div class="k">Ventrículos</div><div class="val">≈ 0,06 <small>s</small></div><div class="d">Purkinje + músculo → QRS</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="cols">
+    <div>
+      <h3>Sequência de ativação ventricular</h3>
+      <ol class="steps">
+        <li><b>Septo, da esquerda para a direita</b> (o ramo esquerdo emite as primeiras fibras): vetor inicial para a direita e para a frente → <b>r em V1</b> e <b>q “septal”</b> em D1, aVL, V5 e V6.</li>
+        <li><b>Paredes livres, do endocárdio para o epicárdio, do ápice para a base.</b> O VE, de maior massa, domina: vetor principal para a esquerda, para baixo e para trás → R alto em V5‑V6 e S profundo em V1.</li>
+        <li><b>Regiões basais posteriores e via de saída do VD</b> por último: vetor terminal para cima e para trás → pequena s.</li>
+      </ol>
+      <div class="box bizu">
+        <span class="tag">Bizu</span>
+        <p>Despolarização caminha <b>endo → epi</b>; repolarização caminha <b>epi → endo</b> (o epicárdio tem PA mais curto). Dois “negativos” dão um positivo: a <b>T fica com a mesma polaridade do QRS</b>.</p>
+      </div>
+    </div>
+    <div>
+      <div class="box mec">
+        <span class="tag">Mecanismo · a regra do eletrodo</span>
+        <p>Frente de <b>despolarização</b> que se aproxima do polo positivo → deflexão <b>positiva</b>; que se afasta → <b>negativa</b>; perpendicular → <b>isodifásica</b>. Para a <b>repolarização</b> o sinal se inverte (a carga deixada para trás é positiva). Toda a leitura do ECG (eixo, sobrecargas, bloqueios) deriva dessa regra.</p>
+      </div>
+      <div class="box clin">
+        <span class="tag">Correlação clínica · onde está o bloqueio?</span>
+        <p>Bloqueio no <b>nó AV</b> (supra‑hissiano): escape juncional de QRS estreito, 40–60 bpm, responde à atropina — geralmente mais benigno. Bloqueio <b>intra/infra‑His</b> (Mobitz II, BAV 2:1 com QRS largo, BAVT com escape largo): escape ventricular lento e instável → costuma indicar <b>marcapasso</b>.</p>
+      </div>
+      <div class="box pega">
+        <span class="tag">Pegadinha</span>
+        <p>As “vias internodais” (anterior, média e posterior) são feixes preferenciais de miocárdio atrial, <b>não</b> tecido especializado isolado como o His. O feixe de Bachmann leva o impulso ao átrio esquerdo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 5. ACOPLAMENTO E FÁRMACOS ============================== -->
+<section class="page">
+  <h2 class="sec"><span class="n">06</span><span><small>Da eletricidade à força</small>Acoplamento excitação‑contração e antiarrítmicos</span></h2>
+  <div class="flow">
+    <div><b>1 · PA</b>Despolarização chega aos túbulos T</div><i></i>
+    <div><b>2 · I<sub>Ca,L</sub></b>Entrada de Ca²⁺ pelo canal tipo L (DHPR) no platô</div><i></i>
+    <div><b>3 · CICR</b>Ca²⁺ ativa o <b style="display:inline;color:inherit">RyR2</b> do retículo → “sparks” → Ca²⁺ ≈ 1 µM</div><i></i>
+    <div><b>4 · Troponina C</b>Desloca tropomiosina → pontes cruzadas actina‑miosina</div><i></i>
+    <div><b>5 · Relaxamento</b>SERCA2a recapta; NCX e PMCA extrusam</div>
+  </div>
+  <div class="cols">
+    <div>
+      <p>O cálcio que entra pela membrana é <b>pequeno</b>, mas funciona como gatilho: é a <b>liberação de Ca²⁺ induzida por Ca²⁺ (CICR)</b> pelo receptor de rianodina (RyR2) que fornece a maior parte do Ca²⁺ citosólico. A força depende da quantidade de Ca²⁺ liberada e da sensibilidade dos miofilamentos — por isso o <b>inotropismo</b> é modulado pelo conteúdo de Ca²⁺ do retículo.</p>
+      <p>No ventrículo de mamíferos de FC semelhante à humana, a remoção do Ca²⁺ no relaxamento se faz por ≈ <b>70% SERCA2a</b>, ≈ <b>28% NCX</b> e ≈ <b>2%</b> por PMCA/uniporter mitocondrial (Bers, 2002). O <b>fosfolambano</b> freia a SERCA; quando fosforilado pela PKA (estímulo β1), libera a bomba → relaxamento mais rápido (<b>lusitropismo +</b>) e retículo mais carregado (<b>inotropismo +</b>).</p>
+      <div class="box mec">
+        <span class="tag">Mecanismo · digoxina</span>
+        <p>Inibe a Na⁺/K⁺‑ATPase → ↑ Na⁺ intracelular → ↓ gradiente para o NCX expulsar Ca²⁺ → mais Ca²⁺ no retículo → <b>↑ contratilidade</b>. Também aumenta o tônus vagal (↓ FC, ↓ condução AV). Toxicidade favorecida por <b>hipopotassemia</b>, hipomagnesemia, hipercalcemia e insuficiência renal; ECG com <b>infra de ST “em colher”</b> (efeito, não intoxicação).</p>
+      </div>
+      <div class="box clin">
+        <span class="tag">Correlação clínica · canalopatias do cálcio</span>
+        <p><b>TVPC</b> (taquicardia ventricular polimórfica catecolaminérgica): mutações em <i>RYR2</i> (ou <i>CASQ2</i>) → vazamento diastólico de Ca²⁺ → NCX gera corrente de entrada → <b>pós‑despolarizações tardias</b> e TV bidirecional ao esforço. Mesmo mecanismo da arritmia por intoxicação digitálica.</p>
+      </div>
+    </div>
+    <div>
+      <h3 class="mt0">Antiarrítmicos — classificação modernizada</h3>
+      <table class="ac">
+        <tr><th style="width:15%">Classe</th><th style="width:33%">Alvo / efeito</th><th>Exemplos</th></tr>
+        <tr><td>0</td><td>Bloqueio de I<sub>f</sub> → ↓ automatismo sinusal</td><td>Ivabradina</td></tr>
+        <tr><td>Ia</td><td>Na⁺ (cinética intermediária) + K⁺ → ↑ QRS e ↑ QT</td><td>Quinidina, procainamida</td></tr>
+        <tr><td>Ib</td><td>Na⁺ (cinética rápida), tecido isquêmico</td><td>Lidocaína, mexiletina</td></tr>
+        <tr><td>Ic</td><td>Na⁺ (cinética lenta) → ↑↑ QRS</td><td>Flecainida, propafenona</td></tr>
+        <tr><td>Id</td><td>I<sub>Na</sub> tardia</td><td>Ranolazina</td></tr>
+        <tr><td>II</td><td>Modulação autonômica (β‑bloqueio)</td><td>Metoprolol, carvedilol, esmolol</td></tr>
+        <tr><td>III</td><td>Bloqueio de K⁺ → ↑ PA e ↑ QT</td><td>Amiodarona, sotalol, dofetilida</td></tr>
+        <tr><td>IV</td><td>Manejo do Ca²⁺ (IVa: canal L)</td><td>Verapamil, diltiazém</td></tr>
+        <tr><td>V–VII</td><td>Canais mecanossensíveis, junções comunicantes, remodelamento</td><td>Em investigação; IECA/BRA (VII)</td></tr>
+      </table>
+      <p class="note">Baseado na classificação de Lei et al. (Circulation, 2018), que expande Vaughan Williams. Digoxina e adenosina aparecem como moduladores (classe II, receptores muscarínicos/adenosina).</p>
+      <div class="box pega">
+        <span class="tag">Pegadinha · flecainida</span>
+        <p>Classe Ic aumenta mortalidade em pacientes <b>pós‑IAM com disfunção ventricular</b> (estudo CAST). Use apenas em coração estruturalmente normal.</p>
+      </div>
+      <div class="box prova">
+        <span class="tag">Cai na prova</span>
+        <p><b>Amiodarona</b> tem ações de todas as classes (I, II, III e IV); prolonga o QT, mas raramente causa torsades. Efeitos adversos: tireoide (hipo/hiper), pulmão (fibrose), fígado, córnea, pele (fotossensibilidade, coloração azul‑acinzentada).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== REVISÃO EM 1 PÁGINA ============================== -->
+<section class="page onepage">
+  <h2 class="sec"><span class="n">07</span><span><small>Para a véspera</small>Revisão em uma página</span></h2>
+  <div class="cols c3">
+    <div>
+      <h4>Números que valem ouro</h4>
+      <table>
+        <tr><td>Repouso ventricular</td><td><span class="v">−90 mV</span></td></tr>
+        <tr><td>Máx. diastólico SA</td><td><span class="v">−60 mV</span></td></tr>
+        <tr><td>Limiar nodal</td><td><span class="v">−40 mV</span></td></tr>
+        <tr><td>E<sub>K</sub> · E<sub>Na</sub></td><td><span class="v">−95 · +65 mV</span></td></tr>
+        <tr><td>PA ventricular</td><td><span class="v">250–300 ms</span></td></tr>
+        <tr><td>Atraso AV total</td><td><span class="v">0,13 s</span></td></tr>
+        <tr><td>Purkinje</td><td><span class="v">até 4 m/s</span></td></tr>
+        <tr><td>Nó AV</td><td><span class="v">≈ 0,05 m/s</span></td></tr>
+        <tr><td>FC normal (SBC)</td><td><span class="v">50–99 bpm</span></td></tr>
+      </table>
+      <div class="box bizu"><span class="tag">Bizu das fases</span><p><b>0</b> Na⁺ entra · <b>1</b> K⁺ sai (to) · <b>2</b> Ca²⁺ entra = K⁺ sai · <b>3</b> K⁺ sai · <b>4</b> K1 segura o repouso. Nos nós: <b>4</b> (f, T) → <b>0</b> (Ca‑L) → <b>3</b> (K).</p></div>
+    </div>
+    <div>
+      <h4>Se cair… pense em…</h4>
+      <table>
+        <tr><td>T apiculada + QRS largo</td><td>Hiperpotassemia</td></tr>
+        <tr><td>Onda U, QT(U) longo</td><td>Hipopotassemia</td></tr>
+        <tr><td>ST longo e retificado</td><td>Hipocalcemia</td></tr>
+        <tr><td>QT curto</td><td>Hipercalcemia, digital, SQTS</td></tr>
+        <tr><td>Síncope ao nadar</td><td>QT longo tipo 1</td></tr>
+        <tr><td>Síncope com despertador</td><td>QT longo tipo 2</td></tr>
+        <tr><td>TV bidirecional ao esforço</td><td>TVPC (RyR2) / digital</td></tr>
+        <tr><td>↓ FC sem ↓ inotropismo</td><td>Ivabradina</td></tr>
+        <tr><td>Termina TRN</td><td>Adenosina (A1 → I<sub>K,Ado</sub>)</td></tr>
+      </table>
+    </div>
+    <div>
+      <h4>Cadeias causais</h4>
+      <div class="box mec"><span class="tag">β1</span><p>NA → Gs → AMPc → ↑ I<sub>f</sub>, ↑ I<sub>Ca,L</sub>, PLB‑P → ↑ FC, ↑ condução, ↑ força, ↑ relaxamento.</p></div>
+      <div class="box porque"><span class="tag">M2</span><p>ACh → Gi → βγ abre GIRK + ↓ AMPc → hiperpolariza, ↓ fase 4, ↓ condução AV.</p></div>
+      <div class="box clin"><span class="tag">K⁺ alto</span><p>Repouso ↑ → Na⁺ inativa → condução ↓ (QRS largo) + I<sub>Kr</sub> ↑ (T alta, QT curto).</p></div>
+      <div class="box prova"><span class="tag">ECG = soma de vetores</span><p>Despolarização endo→epi, repolarização epi→endo → T concordante com QRS.</p></div>
+    </div>
+  </div>
+  <h4>Checklist de domínio — marque quando conseguir explicar em voz alta, sem olhar</h4>
+  <ul class="check">
+    <li>Calcular um potencial de Nernst e explicar o repouso perto de E<sub>K</sub></li>
+    <li>Desenhar o PA ventricular com as 5 fases e as correntes</li>
+    <li>Diferenciar PA rápido e lento em 6 características</li>
+    <li>Explicar I<sub>f</sub> e como simpático/vago alteram a FC</li>
+    <li>Justificar a função do atraso no nó AV</li>
+    <li>Descrever os 3 vetores da ativação ventricular</li>
+    <li>Explicar por que a T normal é positiva</li>
+    <li>Relacionar fase do PA ↔ segmento/onda do ECG</li>
+    <li>Explicar CICR, SERCA2a, fosfolambano e digoxina</li>
+    <li>Associar classe antiarrítmica ↔ alvo ↔ efeito no ECG</li>
+  </ul>
+  <h4>Plano de revisão espaçada</h4>
+  <div class="revisao">
+    <div><b>D0</b>Leitura ativa + caixas “Por quê?”<br><i></i></div>
+    <div><b>D1</b>Questões 1–10 sem consulta<br><i></i></div>
+    <div><b>D3</b>Flashcards + redesenhar o PA<br><i></i></div>
+    <div><b>D7</b>Revisão em 1 página + erros<br><i></i></div>
+    <div><b>D21</b>Questões embaralhadas com o Resumo 02<br><i></i></div>
+  </div>
+</section>
+
+<!-- ============================== QUESTÕES ============================== -->
+<section class="page">
+  <h2 class="sec"><span class="n">08</span><span><small>Prática de evocação</small>Teste‑se antes de ver o gabarito</span></h2>
+  <div class="cols">
+    <div>
+      <div class="q"><span class="lvl">Básica</span><div class="st">O potencial de repouso do miócito ventricular (≈ −90 mV) se aproxima do potencial de equilíbrio do K⁺ principalmente porque:</div>
+        <ol><li>A Na⁺/K⁺‑ATPase gera todo o potencial de repouso.</li><li>A condutância ao K⁺ por I<sub>K1</sub> predomina em repouso.</li><li>Os canais de Ca²⁺ tipo L estão abertos em repouso.</li><li>O Cl⁻ está em equilíbrio eletroquímico.</li><li>A corrente I<sub>f</sub> está ativa durante a diástole ventricular.</li></ol></div>
+      <div class="q"><span class="lvl">Média</span><div class="st">Paciente renal crônico com K⁺ = 7,8 mEq/L apresenta QRS de 150 ms. O mecanismo celular mais diretamente responsável pelo alargamento do QRS é:</div>
+        <ol><li>Aumento de I<sub>Kr</sub>.</li><li>Inativação de canais de Na⁺ por despolarização do repouso.</li><li>Bloqueio de I<sub>Ca,L</sub>.</li><li>Aumento da atividade da SERCA2a.</li><li>Hiperpolarização da membrana.</li></ol></div>
+      <div class="q"><span class="lvl">Básica</span><div class="st">A fase de platô do potencial de ação ventricular resulta do equilíbrio entre:</div>
+        <ol><li>Entrada de Na⁺ e saída de Ca²⁺.</li><li>Entrada de Ca²⁺ (I<sub>Ca,L</sub>) e saída de K⁺ (I<sub>Kr</sub>/I<sub>Ks</sub>).</li><li>Entrada de K⁺ e saída de Na⁺.</li><li>Entrada de Cl⁻ e saída de Ca²⁺.</li><li>I<sub>f</sub> e I<sub>K1</sub>.</li></ol></div>
+      <div class="q"><span class="lvl">Média</span><div class="st">A acetilcolina reduz a frequência do nó sinusal por:</div>
+        <ol><li>Ativar receptores β1 e reduzir o AMPc.</li><li>Abrir canais GIRK (I<sub>K,ACh</sub>) e reduzir I<sub>f</sub> via queda de AMPc.</li><li>Bloquear canais de Na⁺ rápidos do nó.</li><li>Aumentar a corrente de Ca²⁺ tipo T.</li><li>Inibir diretamente a Na⁺/K⁺‑ATPase.</li></ol></div>
+      <div class="q"><span class="lvl">Difícil</span><div class="st">Adolescente com síncope ao nadar, QTc 510 ms. Qual corrente está mais provavelmente reduzida?</div>
+        <ol><li>I<sub>Na</sub> tardia</li><li>I<sub>Kr</sub> (hERG)</li><li>I<sub>Ks</sub> (KCNQ1)</li><li>I<sub>K1</sub></li><li>I<sub>to</sub></li></ol></div>
+    </div>
+    <div>
+      <div class="q"><span class="lvl">Básica</span><div class="st">A principal função fisiológica do atraso da condução no nó AV é:</div>
+        <ol><li>Permitir a repolarização atrial completa antes da sístole.</li><li>Permitir que a contração atrial complete o enchimento ventricular.</li><li>Gerar a onda T.</li><li>Sincronizar a abertura das valvas semilunares.</li><li>Aumentar a velocidade nas fibras de Purkinje.</li></ol></div>
+      <div class="q"><span class="lvl">Média</span><div class="st">A onda “q” normal em V5–V6 é explicada por:</div>
+        <ol><li>Ativação da parede livre do VE.</li><li>Ativação septal da esquerda para a direita.</li><li>Repolarização atrial.</li><li>Ativação basal posterior.</li><li>Infarto antigo da parede lateral.</li></ol></div>
+      <div class="q"><span class="lvl">Média</span><div class="st">A digoxina aumenta a contratilidade porque:</div>
+        <ol><li>Ativa receptores β1.</li><li>Inibe a Na⁺/K⁺‑ATPase, reduzindo a extrusão de Ca²⁺ pelo NCX.</li><li>Abre canais RyR2 diretamente.</li><li>Aumenta I<sub>f</sub>.</li><li>Sensibiliza a troponina ao Ca²⁺.</li></ol></div>
+      <div class="q"><span class="lvl">Média</span><div class="st">Um fármaco que reduz a FC sem efeito inotrópico negativo, por bloqueio de I<sub>f</sub>, é:</div>
+        <ol><li>Verapamil</li><li>Metoprolol</li><li>Ivabradina</li><li>Amiodarona</li><li>Digoxina</li></ol></div>
+      <div class="q"><span class="lvl">Difícil</span><div class="st">Sobre a refratariedade ventricular, é correto afirmar:</div>
+        <ol><li>O período refratário absoluto termina no início do QRS.</li><li>Estímulos no período vulnerável (final da T) podem desencadear FV.</li><li>A refratariedade das células nodais é voltagem‑dependente.</li><li>O músculo cardíaco pode entrar em tetania com estímulos de alta frequência.</li><li>O período supranormal ocorre durante a fase 2.</li></ol></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== GABARITO + FLASHCARDS + REFS ============================== -->
+<section class="page">
+  <h2 class="sec"><span class="n">09</span><span><small>Feedback imediato</small>Gabarito comentado, flashcards e referências</span></h2>
+  <div class="cols">
+    <div>
+      <div class="gab"><b class="r">B.</b> A alta condutância de I<sub>K1</sub> aproxima o repouso de E<sub>K</sub>; a bomba contribui pouco. I<sub>f</sub> é nodal.</div>
+      <div class="gab"><b class="r">B.</b> Repouso despolarizado inativa Nav1.5 → fase 0 lenta → condução lenta. O ↑ I<sub>Kr</sub> explica a T apiculada, não o QRS.</div>
+      <div class="gab"><b class="r">B.</b> Platô = I<sub>Ca,L</sub> de entrada ≈ correntes de K⁺ de saída; corresponde ao segmento ST.</div>
+      <div class="gab"><b class="r">B.</b> M2 → Gi: βγ abre GIRK (hiperpolariza) e αi ↓ AMPc (↓ I<sub>f</sub>). β1 é simpático.</div>
+      <div class="gab"><b class="r">C.</b> QT longo tipo 1 (<i>KCNQ1</i>, I<sub>Ks</sub>): gatilho adrenérgico, natação clássica.</div>
+      <div class="gab"><b class="r">B.</b> O atraso garante a “sístole atrial” antes da ventricular; também filtra taquiarritmias atriais.</div>
+      <div class="gab"><b class="r">B.</b> O septo ativa‑se da esquerda para a direita: o vetor se afasta de V5–V6 (q) e se aproxima de V1 (r).</div>
+      <div class="gab"><b class="r">B.</b> Menos gradiente de Na⁺ → menor extrusão de Ca²⁺ pelo NCX → retículo mais carregado.</div>
+      <div class="gab"><b class="r">C.</b> Ivabradina (classe 0) bloqueia HCN4; verapamil e metoprolol também têm efeito inotrópico negativo.</div>
+      <div class="gab"><b class="r">B.</b> O PRA vai do início do QRS até ~ápice da T; nos nós a refratariedade é tempo‑dependente; não há tetania.</div>
+    </div>
+    <div>
+      <h4 class="mt0">Flashcards — recorte na linha tracejada e dobre</h4>
+      <div class="flash">
+        <div><p>Corrente da fase 0 ventricular?</p><p>I<sub>Na</sub> (Nav1.5, <i>SCN5A</i>)</p></div>
+        <div><p>Corrente da fase 0 nodal?</p><p>I<sub>Ca,L</sub></p></div>
+        <div><p>O que ativa I<sub>f</sub>?</p><p>Hiperpolarização; AMPc potencializa</p></div>
+        <div><p>Repouso ≈ qual potencial?</p><p>E<sub>K</sub> (−90 mV), por I<sub>K1</sub></p></div>
+        <div><p>Atraso total AV + feixe?</p><p>≈ 0,13 s (Guyton)</p></div>
+        <div><p>Gene do QT longo tipo 2?</p><p><i>KCNH2</i> (hERG, I<sub>Kr</sub>)</p></div>
+        <div><p>Platô corresponde a qual parte do ECG?</p><p>Segmento ST</p></div>
+        <div><p>Quem recapta ~70% do Ca²⁺?</p><p>SERCA2a (fosfolambano a regula)</p></div>
+        <div><p>Por que a T é positiva?</p><p>Repolarização epi → endo</p></div>
+        <div><p>Antiarrítmico classe Ib?</p><p>Lidocaína, mexiletina</p></div>
+        <div><p>Brugada: gene principal?</p><p><i>SCN5A</i> (perda de função)</p></div>
+        <div><p>Efeito da adenosina no nó AV?</p><p>A1 → I<sub>K,Ado</sub> → bloqueio transitório</p></div>
+      </div>
+      <h4>Referências</h4>
+      <ol class="refs">
+        <li>Hall JE, Hall ME. <i>Guyton &amp; Hall — Tratado de Fisiologia Médica</i>. 14ª ed. Elsevier; 2021 (caps. 9–10).</li>
+        <li>Klabunde RE. <i>Cardiovascular Physiology Concepts</i>. 3ª ed. Wolters Kluwer; 2021; cvphysiology.com.</li>
+        <li>Koeppen BM, Stanton BA. <i>Berne &amp; Levy — Fisiologia</i>. 7ª ed. Elsevier; 2018.</li>
+        <li>Bers DM. Cardiac excitation–contraction coupling. <i>Nature</i>. 2002;415:198‑205.</li>
+        <li>Grant AO. Cardiac ion channels. <i>Circ Arrhythm Electrophysiol</i>. 2009;2:185‑194.</li>
+        <li>Lei M, et al. Modernized classification of cardiac antiarrhythmic drugs. <i>Circulation</i>. 2018;138:1879‑1896.</li>
+        <li>Samesima N, et al. Diretriz da SBC sobre a Análise e Emissão de Laudos Eletrocardiográficos – 2022. <i>Arq Bras Cardiol</i>. 2022;119(4):638‑680.</li>
+        <li>CAST Investigators. Preliminary report: effect of encainide and flecainide on mortality… <i>N Engl J Med</i>. 1989;321:406‑412.</li>
+        <li>Dunlosky J, et al. Improving students’ learning with effective learning techniques. <i>Psychol Sci Public Interest</i>. 2013;14(1):4‑58.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<script src="assets/resumo.js"></script>
+</body>
+</html>

@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ECG Essencial · Resumo 02 · AprendeMed</title>
+<meta name="description" content="Resumo didático de eletrocardiograma normal: papel e calibração, derivações, ondas e intervalos (SBC 2022), frequência, ritmo, eixo e leitura sistemática em 10 passos.">
+<link rel="stylesheet" href="assets/resumo.css">
+</head>
+<body class="t-ecg" data-vol="02" data-titulo="ECG essencial">
+
+<!-- ============================== CAPA ============================== -->
+<section class="page cover">
+  <div class="grid-bg"></div>
+  <div style="position:absolute;right:-20mm;bottom:70mm;width:150mm;transform:rotate(-8deg);border-radius:3mm;overflow:hidden;box-shadow:0 20mm 40mm rgba(0,0,0,.5),0 0 0 .6mm rgba(255,255,255,.15)">
+    <img src="assets/img/ecg12-normal.svg" alt="" style="display:block;width:100%">
+  </div>
+  <img class="ecgline" src="assets/img/capa-linha.svg" alt="" style="width:100%;height:auto;bottom:40mm">
+  <div class="inner">
+    <div class="top"><span class="logo"><i></i><span>Aprende<em>Med</em></span></span><span>Coleção Cardio · 2026</span></div>
+    <div class="vol">Resumo 02</div>
+    <h1>ECG <em>essencial</em></h1>
+    <p class="sub">Do papel milimetrado ao laudo: derivações, ondas e intervalos com os valores da Diretriz SBC 2022, frequência, ritmo, eixo e um roteiro de leitura em 10 passos.</p>
+    <div class="chips"><span>Papel e calibração</span><span>12 derivações</span><span>Valores normais SBC 2022</span><span>QTc: 4 fórmulas</span><span>Eixo em 10 segundos</span></div>
+    <div class="seal">Valores da<br>Diretriz SBC<br>2022</div>
+    <div class="bottom">
+      <div><b>11</b>páginas densas, diagramadas para revisão</div>
+      <div><b>8</b>traçados e figuras originais</div>
+      <div><b>10</b>questões com gabarito comentado</div>
+      <div><b>12</b>flashcards + plano de revisão espaçada</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== ABERTURA ============================== -->
+<section class="page">
+  <div class="cols w60">
+    <div>
+      <h2 class="sec"><span class="n">00</span><span><small>Antes de começar</small>O ECG é uma soma de vetores</span></h2>
+      <p class="lead">O eletrocardiograma registra a <b>diferença de potencial</b> gerada pela ativação do coração vista de <b>12 pontos de vista</b>. Quem entende <b>de onde vem o sinal</b> e <b>para onde cada derivação “olha”</b> não precisa decorar padrões: deduz. Este resumo constrói essa lógica e entrega os <b>valores de referência da Diretriz SBC 2022</b>.</p>
+      <ol class="toc">
+        <li><div>Papel, calibração e derivações<span>velocidade, N, Einthoven, Goldberger, precordiais</span></div><em>p. 3</em></li>
+        <li><div>Ondas, segmentos e intervalos<span>o que cada parte representa e seus limites</span></div><em>p. 4</em></li>
+        <li><div>Intervalo QT e correções<span>Bazett, Fridericia, Framingham, Hodges, Bogossian</span></div><em>p. 5</em></li>
+        <li><div>Frequência e ritmo sinusal<span>métodos de cálculo e variações normais</span></div><em>p. 6</em></li>
+        <li><div>Eixo elétrico e plano horizontal<span>quadrantes, derivação isodifásica, transição</span></div><em>p. 7</em></li>
+        <li><div>Leitura sistemática em 10 passos<span>ECG normal comentado e laudo modelo</span></div><em>p. 8</em></li>
+        <li><div>Revisão em uma página<span>tabela de normalidade e checklist</span></div><em>p. 9</em></li>
+        <li><div>Questões, gabarito e flashcards<span>prática de evocação com feedback</span></div><em>p. 10–11</em></li>
+      </ol>
+    </div>
+    <div>
+      <div class="box dark">
+        <span class="tag">Como estudar este resumo</span>
+        <p>Leia com um ECG real ao lado. A cada seção, <b>feche o resumo e meça</b>: PR, QRS, QT, FC e eixo. Testar‑se e espaçar as revisões são as técnicas de maior utilidade (Dunlosky et al., 2013); reler e grifar são as de menor.</p>
+        <ul class="tick" style="color:#dfe6f3">
+          <li><b>D0</b> leitura ativa · <b>D1</b> questões</li>
+          <li><b>D3</b> flashcards · <b>D7</b> revisão em 1 página</li>
+          <li><b>D21</b> questões misturadas com os Resumos 01 e 05</li>
+        </ul>
+      </div>
+      <div class="box bizu">
+        <span class="tag">Legenda das caixas</span>
+        <div class="legend"><span class="pill" style="background:#e3f6f3;color:#0a6f63">Mecanismo</span><span>cadeia causa → efeito</span><span class="pill" style="background:#fdecec;color:#a3243a">Clínica</span><span>aplicação à beira do leito</span><span class="pill" style="background:#fff2d6;color:#8a5a00">Cai na prova</span><span>alto rendimento</span><span class="pill" style="background:#fff;color:#e5484d;border:.25mm dashed #e5484d">Pegadinha</span><span>erro frequente</span><span class="pill">Bizu</span><span>atalho de memória</span><span class="pill" style="background:#e9eefd;color:#2a46a8">Por quê?</span><span>pergunta elaborativa</span></div>
+      </div>
+    </div>
+  </div>
+  <h3>Mapa mental do tema</h3>
+  <div class="mapa">
+    <div class="node"><b>Papel</b>1 mm = 0,04 s e 0,1 mV · 5 mm = 0,20 s e 0,5 mV (a 25 mm/s e 10 mm/mV).</div>
+    <div class="node"><b>Plano frontal</b>D1, D2, D3 (bipolares) e aVR, aVL, aVF (aumentadas) → eixo superior/inferior/direita/esquerda.</div>
+    <div class="node"><b>Plano horizontal</b>V1–V6: septo, parede anterior e lateral; transição em V3–V4.</div>
+    <div class="node"><b>Ondas</b>P (átrios), QRS (ventrículos), T (repolarização), U (tardia, inconstante).</div>
+    <div class="core">Leitura<br>do ECG<small>técnica · ritmo · FC · eixo · tempos · morfologia</small></div>
+    <div class="node"><b>Intervalos</b>PR 120–200 ms · QRS &lt; 120 ms · QTc ≤ 450 (♂) / ≤ 470 ms (♀).</div>
+    <div class="node"><b>Frequência</b>1500 ÷ quadradinhos · 300 ÷ quadrados grandes · QRS em 6 s × 10.</div>
+    <div class="node"><b>Ritmo sinusal</b>P positiva em D1, D2 e aVF, antes de cada QRS; FC 50–99 bpm em vigília.</div>
+    <div class="node"><b>Eixo</b>Normal de −30° a +90°; D1 e aVF positivos = normal em segundos.</div>
+  </div>
+  <p class="note">Traçados deste resumo são sintéticos, gerados por um modelo vetorial do coração para fins didáticos; respeitam a física das derivações, mas não substituem ECGs reais.</p>
+</section>
+
+<!-- ============================== 1. PAPEL E DERIVAÇÕES ============================== -->
+<section class="page">
+  <h2 class="sec"><span class="n">01</span><span><small>Fundamentos técnicos</small>Papel, calibração e derivações</span></h2>
+  <div class="cols">
+    <div>
+      <div class="kpis" style="grid-template-columns:1fr 1fr">
+        <div class="kpi"><div class="k">Quadradinho (1 mm)</div><div class="val">0,04 <small>s</small> · 0,1 <small>mV</small></div><div class="d">a 25 mm/s e 10 mm/mV</div></div>
+        <div class="kpi"><div class="k">Quadrado grande (5 mm)</div><div class="val">0,20 <small>s</small> · 0,5 <small>mV</small></div><div class="d">5 quadrados grandes = 1 s</div></div>
+      </div>
+      <p>O registro padrão usa <b>velocidade de 25 mm/s</b> e <b>calibração N = 10 mm/mV</b>, confirmada pelo pulso retangular no início do traçado. Na calibração <b>N/2</b> (5 mm/mV), usada quando os complexos são muito amplos, as voltagens medidas devem ser <b>multiplicadas por 2</b>; em <b>2N</b> (20 mm/mV), divididas por 2. A 50 mm/s todos os tempos ficam <b>duas vezes mais largos</b> — um ECG “com QRS largo e FC baixa” pode ser apenas um erro de velocidade.</p>
+      <h3>As 12 derivações</h3>
+      <p><b>Bipolares (Einthoven):</b> D1 (braço direito − → braço esquerdo +), D2 (BD − → perna esquerda +), D3 (BE − → PE +). Pela lei de Einthoven, <b>D2 = D1 + D3</b>. <b>Unipolares aumentadas (Goldberger):</b> aVR, aVL e aVF comparam um membro com a média dos outros dois. Juntas, formam o <b>sistema hexaxial</b> do plano frontal, com linhas a cada 30°.</p>
+      <p><b>Precordiais (Wilson):</b> V1–V6 medem o potencial de um ponto do tórax contra o terminal central, explorando o <b>plano horizontal</b>. Derivações adicionais: <b>V3R–V4R</b> (ventrículo direito) e <b>V7–V9</b> (parede lateral, antigamente chamada de “posterior” — a SBC 2022 recomenda abandonar o termo “dorsal/posterior”).</p>
+      <div class="box pega">
+        <span class="tag">Pegadinha · troca de eletrodos</span>
+        <p>Inversão <b>BD ↔ BE</b>: D1 inteiramente negativo (P, QRS e T), aVR e aVL trocadas, D2 e D3 trocadas — mas precordiais normais. Dextrocardia verdadeira também inverte D1, porém <b>perde a progressão de R</b> de V1 a V6. Sempre cheque a técnica antes de laudar.</p>
+      </div>
+    </div>
+    <div>
+      <figure class="frame mt0">
+        <img src="assets/img/hexaxial.svg" alt="Sistema hexaxial e triângulo de Einthoven">
+        <figcaption>Sistema hexaxial com as faixas de eixo (SBC 2022: normal de −30° a +90°) e o triângulo de Einthoven.</figcaption>
+      </figure>
+      <figure class="frame">
+        <img src="assets/img/precordiais.svg" alt="Posição dos eletrodos precordiais e projeção no plano horizontal">
+        <figcaption>Posição dos eletrodos precordiais e o que cada um “vê” no plano horizontal.</figcaption>
+      </figure>
+      <table class="ac">
+        <tr><th>Parede</th><th>Derivações (SBC 2022)</th></tr>
+        <tr><td>Septal / anterosseptal</td><td>V1, V2 (V3)</td></tr>
+        <tr><td>Anterior</td><td>V1–V4 · localizada: V3–V4/V5</td></tr>
+        <tr><td>Lateral · lateral alta</td><td>V5, V6 · D1, aVL</td></tr>
+        <tr><td>Anterior extensa</td><td>V1–V6, D1 e aVL</td></tr>
+        <tr><td>Inferior</td><td>D2, D3, aVF</td></tr>
+        <tr><td>Ventrículo direito</td><td>V1, V3R, V4R</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 2. ONDAS E INTERVALOS ============================== -->
+<section class="page">
+  <h2 class="sec"><span class="n">02</span><span><small>Anatomia do traçado</small>Ondas, segmentos e intervalos</span></h2>
+  <div class="cols w40">
+    <div>
+      <figure class="frame mt0">
+        <img src="assets/img/ecg-batimento-anotado.svg" alt="Batimento ampliado com ondas, segmentos e intervalos anotados">
+        <figcaption>Um batimento em D2, ampliado sobre o papel milimetrado, com os limites da SBC 2022.</figcaption>
+      </figure>
+      <div class="box mec">
+        <span class="tag">Mecanismo · o que cada parte representa</span>
+        <ul class="tick">
+          <li><b>P</b>: despolarização atrial (primeiro AD, depois AE).</li>
+          <li><b>Segmento PR</b>: condução pelo nó AV e His‑Purkinje (atividade elétrica pequena demais para a superfície) + repolarização atrial (Ta).</li>
+          <li><b>QRS</b>: despolarização ventricular (septo → paredes → bases).</li>
+          <li><b>Ponto J e segmento ST</b>: platô do PA ventricular (fase 2) — normalmente isoelétrico.</li>
+          <li><b>T</b>: repolarização ventricular (fase 3). <b>U</b>: repolarização tardia (Purkinje/músculos papilares, pós‑potenciais).</li>
+        </ul>
+      </div>
+    </div>
+    <div>
+      <table class="ac mt0">
+        <tr><th style="width:21%">Elemento</th><th>Normal no adulto (Diretriz SBC 2022)</th></tr>
+        <tr><td>Onda P</td><td>Positiva em D1, D2 e aVF; eixo entre 0° e +90°; <b>amplitude ≤ 2,5 mm</b>; <b>duração ≤ 110 ms</b>.</td></tr>
+        <tr><td>Intervalo PR</td><td><b>120–200 ms</b>; varia com idade e FC. PR &gt; 200 ms (FC 50–90) = BAV de 1º grau.</td></tr>
+        <tr><td>QRS</td><td><b>Duração &lt; 120 ms</b>; amplitude <b>5–20 mm</b> no plano frontal e <b>10–30 mm</b> nas precordiais; eixo normal.</td></tr>
+        <tr><td>Eixo do QRS</td><td><b>−30° a +90°</b> no plano frontal.</td></tr>
+        <tr><td>Plano horizontal</td><td>rS em V1 → qR em V6; R cresce e S diminui; <b>transição (RS) em V3–V4</b>.</td></tr>
+        <tr><td>Segmento ST</td><td>Nivelado à linha de base (referência: segmento PR); levemente ascendente em direção à T.</td></tr>
+        <tr><td>Onda T</td><td><b>Assimétrica</b> (subida lenta, descida rápida), mesma polaridade do QRS, <b>10–30% da amplitude do QRS</b>; sempre negativa em aVR; pode ser negativa isolada em V1 e/ou D3.</td></tr>
+        <tr><td>Onda U</td><td>Mesma polaridade da T, <b>5–25% da sua amplitude</b>; mais visível em FC baixa.</td></tr>
+        <tr><td>QTc (Bazett)</td><td>Até <b>450 ms (♂)</b> e <b>470 ms (♀)</b>; crianças até 460 ms; <b>QT curto &lt; 340 ms</b>.</td></tr>
+      </table>
+      <div class="box porque">
+        <span class="tag">Por quê?</span>
+        <p class="pq">Por que a onda T normal é assimétrica e o ST sobe suavemente?</p>
+        <p>A repolarização começa devagar (o platô termina em tempos diferentes nas várias camadas) e termina rápido (fase 3 é íngreme). Uma <b>T simétrica e pontiaguda</b> perde esse padrão e sugere <b>isquemia</b> ou <b>hiperpotassemia</b>.</p>
+      </div>
+      <div class="box prova">
+        <span class="tag">Cai na prova</span>
+        <p><b>Onda Q patológica</b> (área eletricamente inativa, SBC): ≥ <b>40 ms</b> de duração em <b>duas derivações contíguas</b>, com ou sem amplitude &gt; 25% do QRS, ou redução de R onde deveria estar presente. Q pequena e estreita em D1, aVL, V5–V6 é <b>septal e normal</b>.</p>
+      </div>
+      <div class="box pega">
+        <span class="tag">Pegadinha</span>
+        <p>Meça PR e QRS na derivação em que são <b>mais longos</b> (o início ou o fim pode ser isoelétrico em algumas derivações). O ST é medido em relação ao <b>segmento PR</b>, não ao TP, e o ponto de leitura da depressão é <b>60 ms após o ponto J</b>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 3. QT ============================== -->
+<section class="page">
+  <h2 class="sec"><span class="n">03</span><span><small>O intervalo mais perigoso do ECG</small>Intervalo QT e suas correções</span></h2>
+  <div class="cols">
+    <div>
+      <p>O <b>QT</b> vai do início do QRS ao fim da onda T e representa a <b>duração total da atividade elétrica ventricular</b> (despolarização + repolarização). Como encurta quando a FC sobe, precisa ser <b>corrigido</b> para comparar ECGs. Meça em D2 ou V5 (a derivação com T mais nítida e QT mais longo), usando o <b>método da tangente</b> na descida da T quando o final é impreciso.</p>
+      <table class="ac">
+        <tr><th>Fórmula</th><th>Expressão</th><th>Quando usar</th></tr>
+        <tr><td>Bazett</td><td><span class="v">QTc = QT / √RR</span></td><td>Padrão da SBC; ruim com FC &lt; 60 ou &gt; 90 bpm</td></tr>
+        <tr><td>Fridericia</td><td><span class="v">QTc = QT / ∛RR</span></td><td>Menos distorção em FC alta; preferida em estudos de fármacos</td></tr>
+        <tr><td>Framingham</td><td><span class="v">QTc = QT + 154 × (1 − RR)</span></td><td>Linear; FC extremas</td></tr>
+        <tr><td>Hodges</td><td><span class="v">QTc = QT + 1,75 × (FC − 60)</span></td><td>Linear; FC extremas</td></tr>
+        <tr><td>Bogossian</td><td><span class="v">QTm = QT − 0,5 × QRS</span></td><td>Bloqueio de ramo (QRS largo)</td></tr>
+      </table>
+      <p class="note">QT e QTc em ms; RR em segundos; FC em bpm. A SBC recomenda Bazett, com fórmulas lineares (Framingham, Hodges) fora de 60–90 bpm; a correção de Bogossian é a proposta para bloqueios de ramo.</p>
+      <div class="box mec">
+        <span class="tag">Exemplo resolvido</span>
+        <p>FC = 75 bpm → RR = 60/75 = <b>0,80 s</b>; QT medido = 400 ms.</p>
+        <p><b>Bazett:</b> 400/√0,80 = 400/0,894 = <b>447 ms</b>. <b>Fridericia:</b> 400/∛0,80 = 400/0,928 = <b>431 ms</b>. <b>Framingham:</b> 400 + 154 × 0,20 = <b>431 ms</b>. <b>Hodges:</b> 400 + 1,75 × 15 = <b>426 ms</b>.</p>
+        <p>Em um homem, o QTc por Bazett está no limite (≤ 450 ms). Em FC de 75 bpm, as fórmulas concordam razoavelmente; em FC de 120 bpm, Bazett superestima.</p>
+      </div>
+    </div>
+    <div>
+      <div class="kpis" style="grid-template-columns:repeat(3,1fr)">
+        <div class="kpi"><div class="k">Homens</div><div class="val">≤ 450 <small>ms</small></div><div class="d">QTc normal</div></div>
+        <div class="kpi"><div class="k">Mulheres</div><div class="val">≤ 470 <small>ms</small></div><div class="d">QTc normal</div></div>
+        <div class="kpi"><div class="k">QT curto</div><div class="val">&lt; 340 <small>ms</small></div><div class="d">suspeita se &lt; 370 + J‑Tpico &lt; 120 ms</div></div>
+      </div>
+      <div class="box bizu">
+        <span class="tag">Bizu · olho clínico</span>
+        <p>Se a onda T termina <b>antes da metade</b> do intervalo RR, o QT provavelmente está normal (vale para FC entre 60 e 100 bpm). Se termina depois da metade, <b>calcule</b>.</p>
+      </div>
+      <div class="box clin">
+        <span class="tag">Correlação clínica · QT longo adquirido</span>
+        <p>Fatores: <b>fármacos</b> que bloqueiam hERG (macrolídeos, fluoroquinolonas, antipsicóticos como haloperidol, ondansetrona, metadona, antiarrítmicos IA e III, alguns antifúngicos azólicos), <b>hipopotassemia, hipomagnesemia, hipocalcemia</b>, bradicardia, sexo feminino, isquemia, hipotireoidismo e hipotermia. Risco de <b>torsades de pointes</b> cresce de modo importante com QTc &gt; 500 ms ou aumento &gt; 60 ms sobre o basal.</p>
+      </div>
+      <div class="box porque">
+        <span class="tag">Por quê?</span>
+        <p class="pq">Por que as mulheres têm QTc normal mais longo?</p>
+        <p>Diferenças hormonais na expressão de canais de K⁺ (andrógenos aumentam correntes repolarizantes após a puberdade). Isso também explica por que as mulheres têm mais torsades induzida por fármacos.</p>
+      </div>
+      <div class="box pega">
+        <span class="tag">Pegadinha · hipocalcemia × hipopotassemia</span>
+        <p><b>Hipocalcemia</b> prolonga o QT às custas do <b>segmento ST</b> (retificado e longo; T normal). <b>Hipopotassemia</b> achata a T e faz surgir a <b>onda U</b> — o que se prolonga é o <b>QU</b>; meça o QT em aVL, onde a U costuma ser isoelétrica (SBC).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 4. FC E RITMO ============================== -->
+<section class="page">
+  <h2 class="sec"><span class="n">04</span><span><small>Quantos e de onde</small>Frequência cardíaca e ritmo sinusal</span></h2>
+  <div class="cols c3">
+    <div class="kpi"><div class="k">Ritmo regular · preciso</div><div class="val">1500 ÷ <small>nº de quadradinhos entre dois R</small></div><div class="d">Ex.: 20 quadradinhos → 75 bpm.</div></div>
+    <div class="kpi"><div class="k">Ritmo regular · rápido</div><div class="val">300 ÷ <small>nº de quadrados grandes</small></div><div class="d">Sequência 300‑150‑100‑75‑60‑50 para R que cai sobre linha grossa.</div></div>
+    <div class="kpi"><div class="k">Ritmo irregular (FA)</div><div class="val">QRS em 6 s × 10</div><div class="d">Método recomendado pela SBC para resposta ventricular.</div></div>
+  </div>
+  <figure class="frame mt3">
+    <img src="assets/img/ritmo-sinusal.svg" alt="Ritmo sinusal 72 bpm">
+    <img src="assets/img/ritmo-bradi.svg" alt="Bradicardia sinusal" style="margin-top:1.4mm">
+    <img src="assets/img/ritmo-taqui.svg" alt="Taquicardia sinusal" style="margin-top:1.4mm">
+    <img src="assets/img/ritmo-arritmia_sinusal.svg" alt="Arritmia sinusal" style="margin-top:1.4mm">
+    <figcaption>Quatro ritmos sinusais em D2 (10 s cada). Treine: conte os QRS em 6 s (30 quadrados grandes) e multiplique por 10; depois confirme pelo método 1500.</figcaption>
+  </figure>
+  <div class="cols">
+    <div>
+      <h3 class="mt0">Critérios de ritmo sinusal (SBC 2022)</h3>
+      <ul class="tick">
+        <li>Origem no <b>átrio direito alto</b>: onda <b>P positiva em D1, D2 e aVF</b> (eixo de P entre 0° e +90°).</li>
+        <li>Cada P seguida de QRS com PR constante (relação AV 1:1) — embora o ritmo seja definido pela P, “independentemente da presença ou não do QRS”.</li>
+        <li><b>FC em vigília 50–99 bpm</b>. <b>Bradicardia sinusal &lt; 50 bpm</b>; <b>taquicardia sinusal ≥ 100 bpm</b>.</li>
+        <li><b>Arritmia sinusal</b>: variação dos intervalos PP entre 160 e 220 ms; a forma <b>fásica</b> acompanha a respiração (FC sobe na inspiração) e é comum em jovens.</li>
+      </ul>
+      <div class="box pega">
+        <span class="tag">Pegadinha</span>
+        <p>Com a SBC 2022, FC de <b>50–59 bpm em vigília é normal</b> — não laude “bradicardia sinusal”. Em atletas, FC de 40–50 bpm e até BAV 1º grau ou Mobitz I noturno podem ser adaptações vagais fisiológicas.</p>
+      </div>
+    </div>
+    <div>
+      <div class="box mec mt0">
+        <span class="tag">Mecanismo · arritmia sinusal respiratória</span>
+        <p>Na inspiração, a queda da pressão intratorácica aumenta o retorno venoso e reduz o tônus vagal (reflexos pulmonares e de Bainbridge) → FC ↑; na expiração, o vago predomina → FC ↓. Sinal de <b>boa função autonômica</b>; reduz com idade, diabetes e insuficiência cardíaca.</p>
+      </div>
+      <div class="box clin">
+        <span class="tag">Correlação clínica</span>
+        <p>Taquicardia sinusal é quase sempre <b>secundária</b>: febre, dor, hipovolemia, anemia, hipoxemia, TEP, hipertireoidismo, sepse, ansiedade, fármacos. <b>Trate a causa</b> — não a frequência.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 5. EIXO ============================== -->
+<section class="page">
+  <h2 class="sec"><span class="n">05</span><span><small>Para onde aponta o coração</small>Eixo elétrico e plano horizontal</span></h2>
+  <figure class="frame mt0">
+    <img src="assets/img/ecg-eixo-quadrantes.svg" alt="Método dos quadrantes com D1 e aVF">
+    <figcaption>Método dos quadrantes: a polaridade predominante do QRS em D1 e aVF localiza o eixo em segundos. Traçados gerados para cada orientação do vetor.</figcaption>
+  </figure>
+  <div class="cols">
+    <div>
+      <h3 class="mt0">Determinação em dois passos</h3>
+      <ol class="steps">
+        <li><b>Quadrante</b> (D1 e aVF): D1 + e aVF + = normal (0° a +90°). D1 + e aVF − → olhe <b>D2</b>: se D2 positivo, eixo entre 0° e −30° (ainda normal); se negativo, <b>desvio à esquerda</b> (&lt; −30°). D1 − e aVF + = <b>desvio à direita</b>. D1 − e aVF − = <b>eixo extremo</b> (“terra de ninguém”).</li>
+        <li><b>Refinamento</b>: ache a derivação <b>isodifásica</b> (R ≈ S); o eixo é <b>perpendicular</b> a ela, no sentido da derivação perpendicular que for positiva. Ex.: isodifásico em aVL (−30°) e D2 positivo (+60°) → eixo ≈ <b>+60°</b>.</li>
+      </ol>
+      <div class="box bizu">
+        <span class="tag">Bizu</span>
+        <p><b>“Polegares para cima”</b>: D1 e aVF positivos = eixo normal. Desvio à <b>esquerda</b>: os QRS de D1 e aVF “se <b>afastam</b>” (um para cima, outro para baixo); desvio à <b>direita</b>: “se <b>aproximam</b>”, apontando um para o outro.</p>
+      </div>
+      <div class="box pega">
+        <span class="tag">Pegadinha</span>
+        <p>D1 positivo e aVF negativo <b>não</b> é automaticamente desvio à esquerda: entre 0° e −30° ainda é normal pela SBC. É a <b>D2</b> que desempata.</p>
+      </div>
+    </div>
+    <div>
+      <table class="ac mt0">
+        <tr><th>Desvio</th><th>Causas principais</th></tr>
+        <tr><td>Esquerda (&lt; −30°)</td><td><b>BDAS</b> (≥ −45°, SBC), sobrecarga de VE, infarto inferior, pré‑excitação, marcapasso no ápice do VD, hiperpotassemia</td></tr>
+        <tr><td>Direita (&gt; +90°)</td><td>Sobrecarga de VD (&gt; +110° no adulto), <b>BDPI</b>, TEP agudo, DPOC, infarto lateral, longilíneos e crianças (normal), dextrocardia, troca de eletrodos</td></tr>
+        <tr><td>Extremo (−90° a ±180°)</td><td>Ritmo ventricular (TV), hiperpotassemia grave, troca de eletrodos, cardiopatias congênitas complexas</td></tr>
+      </table>
+      <h3>Plano horizontal: progressão de R</h3>
+      <p>De V1 a V6, a R cresce e a S diminui; a <b>zona de transição</b> (R ≈ S) fica normalmente em <b>V3–V4</b>. Transição <b>precoce</b> (R ≥ S já em V1–V2): sobrecarga de VD, BRD, infarto lateral (antigo “posterior”), pré‑excitação, má posição de eletrodos. <b>Má progressão de R</b> (rS até V3–V4): infarto anterior antigo, SVE, BRE, BDAS, DPOC, eletrodos altos.</p>
+      <div class="box porque">
+        <span class="tag">Por quê?</span>
+        <p class="pq">Por que o eixo normal aponta para baixo e para a esquerda?</p>
+        <p>Porque o vetor resultante da despolarização segue a <b>massa ventricular dominante</b> — o VE, posicionado à esquerda, atrás e com o ápice para baixo. Qualquer condição que aumente a massa (ou atrase a ativação) de uma região <b>desvia o eixo em sua direção</b>; uma região que deixa de ser ativada (necrose) faz o eixo <b>se afastar</b> dela.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 6. LEITURA SISTEMÁTICA ============================== -->
+<section class="page">
+  <h2 class="sec"><span class="n">06</span><span><small>Um roteiro que não falha</small>Leitura sistemática em 10 passos</span></h2>
+  <figure class="frame mt0">
+    <img src="assets/img/ecg12-normal.svg" alt="ECG normal de 12 derivações">
+    <figcaption>ECG de 12 derivações normal (sintético): ritmo sinusal, 72 bpm, PR 160 ms, QRS 88 ms, eixo ≈ +45°, transição em V3–V4, sem alterações de ST‑T.</figcaption>
+  </figure>
+  <div class="cols">
+    <div>
+      <ol class="steps">
+        <li><b>Identificação e técnica</b>: dados do paciente; calibração N, 25 mm/s; artefatos; eletrodos (D1 todo negativo? aVR positivo?).</li>
+        <li><b>Ritmo</b>: há P? P positiva em D1, D2, aVF? Cada P seguida de QRS? Regular?</li>
+        <li><b>Frequência</b>: 1500/quadradinhos (regular) ou QRS em 6 s × 10 (irregular).</li>
+        <li><b>Onda P</b>: duração ≤ 110 ms, amplitude ≤ 2,5 mm; morfologia em D2 e V1 (sobrecargas atriais).</li>
+        <li><b>PR</b>: 120–200 ms? Curto (pré‑excitação, ritmo juncional) ou longo (BAV)?</li>
+      </ol>
+    </div>
+    <div>
+      <ol class="steps" style="counter-reset:st 5">
+        <li><b>QRS</b>: duração (&lt; 120 ms?), amplitude (sobrecargas, baixa voltagem), ondas Q patológicas, progressão de R.</li>
+        <li><b>Eixo</b>: D1 e aVF → D2 → isodifásica.</li>
+        <li><b>ST</b>: supra ou infra em derivações contíguas (meça no ponto J, referência PR).</li>
+        <li><b>T e U</b>: polaridade, simetria, amplitude, U proeminente.</li>
+        <li><b>QT/QTc</b> e <b>conclusão</b>: compare com ECG anterior; integre com a clínica.</li>
+      </ol>
+    </div>
+  </div>
+  <div class="box dark">
+    <span class="tag">Laudo modelo do ECG acima</span>
+    <p><b>Descrição:</b> ritmo sinusal, FC 72 bpm. Onda P de duração e amplitude normais, eixo de P ≈ +60°. PR 160 ms. QRS 88 ms, eixo elétrico ≈ +45°, progressão normal de R com transição em V3–V4; q septal em D1, aVL, V5 e V6. Segmento ST isoelétrico. Ondas T positivas e assimétricas, negativas em aVR. QTc dentro do normal. <b>Conclusão: eletrocardiograma dentro dos limites da normalidade.</b> <span style="color:#aab6cc">(Laudos automáticos dos aparelhos erram com frequência — use‑os só como segunda opinião.)</span></p>
+  </div>
+  <h3>Achados que exigem ação imediata</h3>
+  <table class="ac" style="font-size:7.3pt">
+    <tr><th style="width:28%">Achado</th><th>Por que é urgente</th><th style="width:30%">Conduta inicial</th></tr>
+    <tr><td>Supra de ST em 2 derivações contíguas</td><td>Oclusão coronária aguda até prova em contrário</td><td>Protocolo de IAM com supra: reperfusão</td></tr>
+    <tr><td>BAV total / Mobitz II com QRS largo</td><td>Escape ventricular lento e instável</td><td>Monitorizar, marcapasso transcutâneo/transvenoso</td></tr>
+    <tr><td>Taquicardia de QRS largo</td><td>Tratar como TV até prova em contrário</td><td>Instável: cardioversão sincronizada</td></tr>
+    <tr><td>T apiculada + QRS largo</td><td>Hiperpotassemia grave → assistolia/FV</td><td>Gluconato de cálcio IV, insulina + glicose, dosar K⁺</td></tr>
+    <tr><td>QTc &gt; 500 ms</td><td>Risco de torsades de pointes</td><td>Suspender fármacos, corrigir K⁺/Mg²⁺</td></tr>
+  </table>
+</section>
+
+<!-- ============================== REVISÃO ============================== -->
+<section class="page onepage">
+  <h2 class="sec"><span class="n">07</span><span><small>Para a véspera</small>Revisão em uma página</span></h2>
+  <div class="cols c3">
+    <div>
+      <h4>Normalidade (SBC 2022)</h4>
+      <table>
+        <tr><td>FC vigília</td><td><span class="v">50–99 bpm</span></td></tr>
+        <tr><td>P duração</td><td><span class="v">≤ 110 ms</span></td></tr>
+        <tr><td>P amplitude</td><td><span class="v">≤ 2,5 mm</span></td></tr>
+        <tr><td>Eixo de P</td><td><span class="v">0° a +90°</span></td></tr>
+        <tr><td>PR</td><td><span class="v">120–200 ms</span></td></tr>
+        <tr><td>QRS</td><td><span class="v">&lt; 120 ms</span></td></tr>
+        <tr><td>Eixo QRS</td><td><span class="v">−30° a +90°</span></td></tr>
+        <tr><td>QRS frontal</td><td><span class="v">5–20 mm</span></td></tr>
+        <tr><td>QRS precordial</td><td><span class="v">10–30 mm</span></td></tr>
+        <tr><td>QTc ♂ / ♀</td><td><span class="v">≤ 450 / ≤ 470</span></td></tr>
+        <tr><td>QT curto</td><td><span class="v">&lt; 340 ms</span></td></tr>
+        <tr><td>Q patológica</td><td><span class="v">≥ 40 ms</span></td></tr>
+      </table>
+    </div>
+    <div>
+      <h4>Cálculos rápidos</h4>
+      <div class="box mec"><span class="tag">FC</span><p>1500 ÷ mm · 300 ÷ quadrados grandes · QRS em 6 s × 10.</p></div>
+      <div class="box porque"><span class="tag">QTc</span><p>Bazett QT/√RR (60–90 bpm) · Fridericia QT/∛RR · Hodges QT + 1,75(FC − 60) · Bogossian QT − 0,5 QRS no bloqueio de ramo.</p></div>
+      <div class="box bizu"><span class="tag">Eixo</span><p>D1 + aVF + = normal · D1 + aVF − → D2 decide · D1 − aVF + = direita · ambos − = extremo.</p></div>
+      <div class="box clin"><span class="tag">Calibração</span><p>N/2 → multiplique a voltagem por 2 · 50 mm/s → divida os tempos por 2.</p></div>
+    </div>
+    <div>
+      <h4>Erros mais comuns</h4>
+      <ul class="tick">
+        <li>Laudar sem checar calibração e velocidade.</li>
+        <li>Confundir troca BD/BE com dextrocardia.</li>
+        <li>Chamar de desvio à esquerda todo D1+/aVF−.</li>
+        <li>Medir QRS na derivação em que ele parece mais curto.</li>
+        <li>Usar Bazett em taquicardia sem ressalva.</li>
+        <li>Medir o QT incluindo a onda U.</li>
+        <li>Achar que T negativa em V1 ou D3 é sempre patológica.</li>
+        <li>Chamar a Q septal fina de “Q patológica”.</li>
+      </ul>
+    </div>
+  </div>
+  <h4>Checklist de domínio — marque quando conseguir explicar sem olhar</h4>
+  <ul class="check">
+    <li>Converter quadradinhos em tempo e voltagem</li>
+    <li>Explicar a lei de Einthoven (D2 = D1 + D3)</li>
+    <li>Posicionar V1–V6 em um colega</li>
+    <li>Citar os limites normais de P, PR, QRS e QTc</li>
+    <li>Calcular QTc por Bazett e Fridericia</li>
+    <li>Calcular a FC por 3 métodos</li>
+    <li>Definir ritmo sinusal pelos critérios da SBC</li>
+    <li>Determinar o eixo pelo método dos quadrantes + isodifásica</li>
+    <li>Descrever progressão de R e transição</li>
+    <li>Redigir um laudo descritivo completo</li>
+  </ul>
+  <h4>Plano de revisão espaçada</h4>
+  <div class="revisao">
+    <div><b>D0</b>Leitura ativa com ECG real<br><i></i></div>
+    <div><b>D1</b>Questões 1–10 sem consulta<br><i></i></div>
+    <div><b>D3</b>Flashcards + laudar 3 ECGs<br><i></i></div>
+    <div><b>D7</b>Revisão em 1 página + erros<br><i></i></div>
+    <div><b>D21</b>Misturar com o Resumo 05<br><i></i></div>
+  </div>
+</section>
+
+<!-- ============================== QUESTÕES ============================== -->
+<section class="page">
+  <h2 class="sec"><span class="n">08</span><span><small>Prática de evocação</small>Teste‑se antes de ver o gabarito</span></h2>
+  <div class="cols">
+    <div>
+      <div class="q"><span class="lvl">Básica</span><div class="st">Em um ECG a 25 mm/s, o intervalo entre dois R consecutivos mede 4 quadrados grandes. A FC é:</div>
+        <ol><li>60 bpm</li><li>75 bpm</li><li>100 bpm</li><li>120 bpm</li><li>150 bpm</li></ol></div>
+      <div class="q"><span class="lvl">Básica</span><div class="st">Segundo a Diretriz SBC 2022, o limite superior normal do QTc em mulheres é:</div>
+        <ol><li>440 ms</li><li>450 ms</li><li>460 ms</li><li>470 ms</li><li>500 ms</li></ol></div>
+      <div class="q"><span class="lvl">Média</span><div class="st">QRS predominantemente positivo em D1, negativo em aVF e positivo em D2. O eixo está:</div>
+        <ol><li>Desviado à esquerda (&lt; −30°)</li><li>Entre 0° e −30° (normal)</li><li>Desviado à direita</li><li>Extremo</li><li>Indeterminado</li></ol></div>
+      <div class="q"><span class="lvl">Média</span><div class="st">FC 75 bpm e QT medido de 400 ms. O QTc por Bazett é aproximadamente:</div>
+        <ol><li>400 ms</li><li>425 ms</li><li>447 ms</li><li>470 ms</li><li>500 ms</li></ol></div>
+      <div class="q"><span class="lvl">Média</span><div class="st">ECG com D1 inteiramente negativo (P, QRS e T), aVR positiva e progressão normal de R nas precordiais. A hipótese mais provável é:</div>
+        <ol><li>Dextrocardia</li><li>Troca dos eletrodos dos braços</li><li>Infarto lateral</li><li>Sobrecarga de VD</li><li>Hiperpotassemia</li></ol></div>
+    </div>
+    <div>
+      <div class="q"><span class="lvl">Básica</span><div class="st">A onda P normal, segundo a SBC 2022, tem:</div>
+        <ol><li>Duração ≤ 120 ms e amplitude ≤ 3 mm</li><li>Duração ≤ 110 ms e amplitude ≤ 2,5 mm</li><li>Duração ≤ 100 ms e amplitude ≤ 2 mm</li><li>Duração ≤ 80 ms e amplitude ≤ 1,5 mm</li><li>Eixo entre −30° e +90°</li></ol></div>
+      <div class="q"><span class="lvl">Média</span><div class="st">Em ritmo irregular (fibrilação atrial), há 13 QRS em uma tira de 6 s. A resposta ventricular média é:</div>
+        <ol><li>65 bpm</li><li>78 bpm</li><li>100 bpm</li><li>130 bpm</li><li>156 bpm</li></ol></div>
+      <div class="q"><span class="lvl">Média</span><div class="st">Calibração N/2. A soma S V1 + R V5 medida no papel é 20 mm. O valor real é:</div>
+        <ol><li>10 mm</li><li>20 mm</li><li>30 mm</li><li>40 mm</li><li>Não é possível calcular</li></ol></div>
+      <div class="q"><span class="lvl">Difícil</span><div class="st">Em paciente com bloqueio de ramo esquerdo (QRS 160 ms) e QT de 480 ms, a correção recomendada pela SBC para o QT é:</div>
+        <ol><li>Bazett, sem ajustes</li><li>Fridericia</li><li>Bogossian: QT − 0,5 × QRS</li><li>Hodges</li><li>Não se mede QT em bloqueio de ramo</li></ol></div>
+      <div class="q"><span class="lvl">Difícil</span><div class="st">Sobre a onda T normal, é <u>incorreto</u>:</div>
+        <ol><li>É assimétrica, com descida mais rápida.</li><li>É sempre negativa em aVR.</li><li>Pode ser negativa isoladamente em V1 ou D3.</li><li>Costuma ter 10–30% da amplitude do QRS.</li><li>É normalmente simétrica e pontiaguda nas precordiais.</li></ol></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== GABARITO ============================== -->
+<section class="page">
+  <h2 class="sec"><span class="n">09</span><span><small>Feedback imediato</small>Gabarito comentado, flashcards e referências</span></h2>
+  <div class="cols">
+    <div>
+      <div class="gab"><b class="r">B.</b> 300 ÷ 4 = 75 bpm (ou 1500 ÷ 20 quadradinhos).</div>
+      <div class="gab"><b class="r">D.</b> SBC 2022: até 450 ms (♂) e 470 ms (♀); 460 ms em crianças.</div>
+      <div class="gab"><b class="r">B.</b> D2 positivo indica eixo acima de −30°: entre 0° e −30°, ainda normal.</div>
+      <div class="gab"><b class="r">C.</b> RR = 0,8 s; √0,8 = 0,894; 400/0,894 ≈ 447 ms.</div>
+      <div class="gab"><b class="r">B.</b> Troca BD/BE inverte D1 e troca aVR/aVL, mas as precordiais ficam normais; na dextrocardia a R diminui de V1 a V6.</div>
+      <div class="gab"><b class="r">B.</b> P ≤ 110 ms e ≤ 2,5 mm; eixo de P entre 0° e +90°.</div>
+      <div class="gab"><b class="r">D.</b> 13 × 10 = 130 bpm — FA com resposta ventricular alta.</div>
+      <div class="gab"><b class="r">D.</b> Em N/2 cada mm vale 0,2 mV: 20 mm medidos = 40 mm reais (Sokolow positivo).</div>
+      <div class="gab"><b class="r">C.</b> A SBC destaca a correção de Bogossian: 480 − 80 = 400 ms, depois corrigido pela FC.</div>
+      <div class="gab"><b class="r">E.</b> T simétrica e apiculada sugere isquemia hiperaguda ou hiperpotassemia.</div>
+    </div>
+    <div>
+      <h4 class="mt0">Flashcards — recorte na linha tracejada e dobre</h4>
+      <div class="flash">
+        <div><p>1 quadradinho a 25 mm/s?</p><p>0,04 s (e 0,1 mV em N)</p></div>
+        <div><p>Lei de Einthoven?</p><p>D2 = D1 + D3</p></div>
+        <div><p>PR normal?</p><p>120–200 ms</p></div>
+        <div><p>QRS normal?</p><p>&lt; 120 ms</p></div>
+        <div><p>Eixo normal (SBC)?</p><p>−30° a +90°</p></div>
+        <div><p>FC normal em vigília?</p><p>50–99 bpm</p></div>
+        <div><p>Bazett?</p><p>QT / √RR (RR em s)</p></div>
+        <div><p>QTc ♂ / ♀?</p><p>≤ 450 / ≤ 470 ms</p></div>
+        <div><p>Transição normal?</p><p>V3–V4</p></div>
+        <div><p>FC na FA (SBC)?</p><p>QRS em 6 s × 10</p></div>
+        <div><p>Q patológica?</p><p>≥ 40 ms em 2 contíguas</p></div>
+        <div><p>V4 fica onde?</p><p>5º EIC, linha hemiclavicular E</p></div>
+      </div>
+      <h4>Referências</h4>
+      <ol class="refs">
+        <li>Samesima N, et al. Diretriz da SBC sobre a Análise e Emissão de Laudos Eletrocardiográficos – 2022. <i>Arq Bras Cardiol</i>. 2022;119(4):638‑680.</li>
+        <li>Kligfield P, et al. Recommendations for the standardization and interpretation of the ECG: Part I. <i>Circulation</i>. 2007;115:1306‑1324.</li>
+        <li>Rautaharju PM, Surawicz B, Gettes LS. AHA/ACCF/HRS recommendations… Part IV: the ST segment, T and U waves, and the QT interval. <i>J Am Coll Cardiol</i>. 2009;53:982‑991.</li>
+        <li>Goldberger AL, Goldberger ZD, Shvilkin A. <i>Goldberger’s Clinical Electrocardiography</i>. 10ª ed. Elsevier; 2023.</li>
+        <li>Hall JE, Hall ME. <i>Guyton &amp; Hall — Tratado de Fisiologia Médica</i>. 14ª ed. Elsevier; 2021 (caps. 11–12).</li>
+        <li>Bogossian H, et al. New formula for evaluation of the QT interval in patients with left bundle branch block. <i>Heart Rhythm</i>. 2014;11:2273‑2277.</li>
+        <li>Thygesen K, et al. Fourth Universal Definition of Myocardial Infarction (2018). <i>Eur Heart J</i>. 2019;40:237‑269.</li>
+        <li>Dunlosky J, et al. Improving students’ learning with effective learning techniques. <i>Psychol Sci Public Interest</i>. 2013;14(1):4‑58.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<script src="assets/resumo.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 142" width="150mm" height="142mm" role="img"><title>Batimento anotado</title>
+<defs>
+<marker id="ar-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14213d"/></marker>
+<marker id="ar-ink2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b4a66"/></marker>
+<marker id="ar-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a869c"/></marker>
+<marker id="ar-line" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9dfe9"/></marker>
+<marker id="ar-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker>
+<marker id="ar-coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ff6b5e"/></marker>
+<marker id="ar-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0e9f8e"/></marker>
+<marker id="ar-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f0a020"/></marker>
+<marker id="ar-violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e56cf"/></marker>
+<marker id="ar-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3e63dd"/></marker>
+<marker id="ar-sky" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#47b5e6"/></marker>
+<marker id="ar-pink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e93d82"/></marker>
+<marker id="ar-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f9e5b"/></marker>
+<marker id="ar-paper" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fff8f6"/></marker>
+<marker id="ar-minor" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f6cbc6"/></marker>
+<marker id="ar-major" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e89a92"/></marker>
+<marker id="ar-trace" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b1b22"/></marker>
+</defs>
+<rect x="0" y="0" width="150" height="142" fill="#fff8f6"/>
+<path d="M3.60,0v142M8.20,0v142M12.80,0v142M17.40,0v142M26.60,0v142M31.20,0v142M35.80,0v142M40.40,0v142M49.60,0v142M54.20,0v142M58.80,0v142M63.40,0v142M72.60,0v142M77.20,0v142M81.80,0v142M86.40,0v142M95.60,0v142M100.20,0v142M104.80,0v142M109.40,0v142M118.60,0v142M123.20,0v142M127.80,0v142M132.40,0v142M141.60,0v142M146.20,0v142M0,1.20h150M0,5.80h150M0,10.40h150M0,19.60h150M0,24.20h150M0,28.80h150M0,33.40h150M0,42.60h150M0,47.20h150M0,51.80h150M0,56.40h150M0,65.60h150M0,70.20h150M0,74.80h150M0,79.40h150M0,88.60h150M0,93.20h150M0,97.80h150M0,102.40h150M0,111.60h150M0,116.20h150M0,120.80h150M0,125.40h150M0,134.60h150M0,139.20h150" stroke="#f6cbc6" stroke-width="0.12"/>
+<path d="M22.00,0v142M45.00,0v142M68.00,0v142M91.00,0v142M114.00,0v142M137.00,0v142M0,15.00h150M0,38.00h150M0,61.00h150M0,84.00h150M0,107.00h150M0,130.00h150" stroke="#e89a92" stroke-width="0.3"/>
+<rect x="28.90" y="8" width="18.40" height="112" fill="#3e63dd" opacity="0.10"/>
+<rect x="47.30" y="8" width="10.12" height="112" fill="#e5484d" opacity="0.10"/>
+<rect x="57.42" y="8" width="14.61" height="112" fill="#f0a020" opacity="0.10"/>
+<polyline points="22.00,84.00 25.91,83.94 26.83,83.78 27.52,83.48 28.21,82.95 28.90,82.11 30.74,78.91 31.20,78.23 31.89,77.58 32.58,77.37 33.27,77.49 34.65,78.03 35.34,78.35 36.03,78.80 36.95,79.73 38.56,81.86 39.25,82.64 39.94,83.22 40.86,83.68 41.78,83.89 42.70,83.97 45.92,84.00 46.84,83.93 47.30,83.71 47.53,83.50 47.99,82.78 48.22,82.25 48.68,80.76 49.14,78.00 49.60,72.50 50.29,56.36 51.44,20.46 51.67,16.28 51.90,14.17 52.13,14.30 52.36,16.59 52.59,20.76 53.97,60.87 54.66,77.20 55.35,88.05 55.58,90.09 55.81,91.22 56.04,91.47 56.27,90.98 57.42,85.48 57.65,84.87 58.11,84.23 58.34,84.10 58.80,84.00 62.71,83.82 65.24,83.43 66.39,83.10 67.31,82.73 68.23,82.25 69.15,81.64 70.76,80.20 71.68,79.15 72.60,77.94 73.98,75.87 77.20,70.61 78.58,68.67 79.50,67.67 80.19,67.11 80.88,66.73 81.57,66.56 82.03,66.58 82.49,66.82 82.95,67.29 83.41,67.97 84.33,69.85 86.86,76.45 88.24,79.50 88.93,80.69 89.62,81.63 90.31,82.36 91.23,83.03 91.92,83.35 92.61,83.55 93.53,83.68 94.45,83.68 96.29,83.42 99.97,82.48 101.58,82.35 103.19,82.57 106.18,83.38 107.56,83.67 109.40,83.89 111.47,83.98" fill="none" stroke="#1b1b22" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round" />
+<text x="33.50" y="73.58" font-family="Fraunces, Georgia, serif" font-size="5.2" font-weight="800" fill="#3e63dd" text-anchor="middle" >P</text>
+<text x="46.84" y="96.60" font-family="Fraunces, Georgia, serif" font-size="5.2" font-weight="800" fill="#e5484d" text-anchor="middle" >Q</text>
+<text x="51.90" y="10.17" font-family="Fraunces, Georgia, serif" font-size="5.2" font-weight="800" fill="#e5484d" text-anchor="middle" >R</text>
+<text x="54.66" y="98.97" font-family="Fraunces, Georgia, serif" font-size="5.2" font-weight="800" fill="#e5484d" text-anchor="middle" >S</text>
+<text x="84.10" y="63.29" font-family="Fraunces, Georgia, serif" font-size="5.2" font-weight="800" fill="#0e9f8e" text-anchor="middle" >T</text>
+<text x="101.92" y="74.48" font-family="Fraunces, Georgia, serif" font-size="5.2" font-weight="800" fill="#6e56cf" text-anchor="middle" >U</text>
+<circle cx="57.42" cy="85.48" r="1.3" fill="#f0a020" stroke="#fff" stroke-width="0.4"/>
+<path d="M58.82,86.68 L66.42,92.48" stroke="#f0a020" stroke-width="0.45" marker-start="url(#ar-amber)"/>
+<text x="67.42" y="94.48" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.4" font-weight="800" fill="#f0a020" text-anchor="start" >ponto J</text>
+<path d="M40.40,104 v2 H47.30 v-2" fill="none" stroke="#3b4a66" stroke-width="0.55"/>
+<text x="43.85" y="110.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.4" font-weight="700" fill="#3b4a66" text-anchor="middle" >seg. PR</text>
+<path d="M57.42,104 v2 H72.03 v-2" fill="none" stroke="#f0a020" stroke-width="0.55"/>
+<text x="64.72" y="110.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.4" font-weight="700" fill="#f0a020" text-anchor="middle" >seg. ST</text>
+<path d="M28.90,113 v2 H47.30 v-2" fill="none" stroke="#3e63dd" stroke-width="0.55"/>
+<text x="38.10" y="119.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.4" font-weight="700" fill="#3e63dd" text-anchor="middle" >PR 120–200 ms</text>
+<path d="M47.30,122 v2 H57.42 v-2" fill="none" stroke="#e5484d" stroke-width="0.55"/>
+<text x="52.36" y="128.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.4" font-weight="700" fill="#e5484d" text-anchor="middle" >QRS &lt; 120 ms</text>
+<path d="M47.30,131 v2 H93.88 v-2" fill="none" stroke="#0e9f8e" stroke-width="0.55"/>
+<text x="70.59" y="137.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.4" font-weight="700" fill="#0e9f8e" text-anchor="middle" >QT · QTc ♂ ≤ 450 | ♀ ≤ 470 ms</text>
+<rect x="106" y="4" width="41" height="17" rx="2" fill="#fff" opacity="0.92"/>
+<path d="M110,15 h23.0 M110,13 v4 M133.0,13 v4" stroke="#14213d" stroke-width="0.5"/>
+<text x="121.50" y="10.50" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.6" font-weight="700" fill="#14213d" text-anchor="middle" >1 quadrado grande = 0,20 s</text>
+<path d="M142,84 v-46.0" stroke="#14213d" stroke-width="0.5"/>
+<text x="140.50" y="61.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3" font-weight="700" fill="#14213d" text-anchor="end" >1 mV</text>
+</svg>

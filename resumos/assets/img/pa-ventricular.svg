@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 104" width="180mm" height="104mm" role="img"><title>Potencial de ação ventricular</title>
+<defs>
+<marker id="ar-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14213d"/></marker>
+<marker id="ar-ink2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b4a66"/></marker>
+<marker id="ar-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a869c"/></marker>
+<marker id="ar-line" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9dfe9"/></marker>
+<marker id="ar-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker>
+<marker id="ar-coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ff6b5e"/></marker>
+<marker id="ar-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0e9f8e"/></marker>
+<marker id="ar-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f0a020"/></marker>
+<marker id="ar-violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e56cf"/></marker>
+<marker id="ar-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3e63dd"/></marker>
+<marker id="ar-sky" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#47b5e6"/></marker>
+<marker id="ar-pink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e93d82"/></marker>
+<marker id="ar-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f9e5b"/></marker>
+<marker id="ar-paper" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fff8f6"/></marker>
+<marker id="ar-minor" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f6cbc6"/></marker>
+<marker id="ar-major" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e89a92"/></marker>
+<marker id="ar-trace" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b1b22"/></marker>
+</defs>
+<rect x="43.33" y="7" width="77.78" height="54" fill="#e5484d" opacity="0.09"/>
+<path d="M43.33,9.0H121.11" stroke="#e5484d" stroke-width="1.6" stroke-linecap="round"/>
+<text x="122.51" y="9.90" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.4" font-weight="800" fill="#e5484d" text-anchor="start" >Período refratário absoluto</text>
+<rect x="121.11" y="7" width="15.56" height="54" fill="#f0a020" opacity="0.09"/>
+<path d="M121.11,13.6H136.67" stroke="#f0a020" stroke-width="1.6" stroke-linecap="round"/>
+<text x="138.07" y="14.50" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.4" font-weight="800" fill="#f0a020" text-anchor="start" >Relativo</text>
+<rect x="136.67" y="7" width="9.33" height="54" fill="#2f9e5b" opacity="0.09"/>
+<path d="M136.67,18.2H146.00" stroke="#2f9e5b" stroke-width="1.6" stroke-linecap="round"/>
+<text x="147.40" y="19.10" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.4" font-weight="800" fill="#2f9e5b" text-anchor="start" >Supranormal</text>
+<path d="M34,57.40h140" stroke="#d9dfe9" stroke-width="0.18"/>
+<path d="M34,46.60h140" stroke="#d9dfe9" stroke-width="0.18"/>
+<path d="M34,35.80h140" stroke="#d9dfe9" stroke-width="0.18"/>
+<path d="M34,25.00h140" stroke="#d9dfe9" stroke-width="0.18"/>
+<path d="M34,14.20h140" stroke="#d9dfe9" stroke-width="0.18"/>
+<path d="M34,7V61H174" fill="none" stroke="#3b4a66" stroke-width="0.35"/>
+<text x="32.80" y="58.30" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.6" font-weight="600" fill="#7a869c" text-anchor="end" >-90</text>
+<text x="32.80" y="47.50" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.6" font-weight="600" fill="#7a869c" text-anchor="end" >-60</text>
+<text x="32.80" y="36.70" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.6" font-weight="600" fill="#7a869c" text-anchor="end" >-30</text>
+<text x="32.80" y="25.90" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.6" font-weight="600" fill="#7a869c" text-anchor="end" >0</text>
+<text x="32.80" y="15.10" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.6" font-weight="600" fill="#7a869c" text-anchor="end" >30</text>
+<path d="M43.33,61v1" stroke="#3b4a66" stroke-width="0.3"/>
+<text x="43.33" y="64.60" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.6" font-weight="600" fill="#7a869c" text-anchor="middle" >0</text>
+<path d="M74.44,61v1" stroke="#3b4a66" stroke-width="0.3"/>
+<text x="74.44" y="64.60" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.6" font-weight="600" fill="#7a869c" text-anchor="middle" >100</text>
+<path d="M105.56,61v1" stroke="#3b4a66" stroke-width="0.3"/>
+<text x="105.56" y="64.60" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.6" font-weight="600" fill="#7a869c" text-anchor="middle" >200</text>
+<path d="M136.67,61v1" stroke="#3b4a66" stroke-width="0.3"/>
+<text x="136.67" y="64.60" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.6" font-weight="600" fill="#7a869c" text-anchor="middle" >300</text>
+<path d="M167.78,61v1" stroke="#3b4a66" stroke-width="0.3"/>
+<text x="167.78" y="64.60" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.6" font-weight="600" fill="#7a869c" text-anchor="middle" >400</text>
+<text x="104.00" y="69.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.9" font-weight="700" fill="#3b4a66" text-anchor="middle" >tempo (ms)</text>
+<text x="25.00" y="34.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.9" font-weight="700" fill="#3b4a66" text-anchor="middle" transform="rotate(-90 25 34.0)">Vm (mV)</text>
+<polyline points="34.00,57.40 43.31,57.40 43.41,52.64 43.91,20.22 44.01,17.41 44.21,18.53 44.51,19.81 44.81,20.74 45.11,21.42 45.41,21.91 45.81,22.36 46.31,22.71 46.61,22.84 47.01,22.97 47.11,23.20 49.81,23.25 53.11,23.37 56.62,23.56 60.32,23.80 64.02,24.09 67.92,24.44 71.93,24.85 75.93,25.29 80.33,25.83 84.74,26.41 89.24,27.04 93.74,27.72 99.65,28.66 105.55,29.68 106.15,29.71 106.65,29.78 107.45,29.98 108.35,30.31 109.05,30.65 109.85,31.12 110.55,31.60 111.36,32.21 112.16,32.89 112.96,33.64 113.76,34.44 114.66,35.41 116.16,37.14 117.86,39.26 123.26,46.40 125.27,48.96 127.07,51.11 128.77,52.95 129.57,53.73 130.37,54.45 131.17,55.11 131.87,55.63 132.67,56.15 133.37,56.53 134.07,56.85 134.77,57.10 135.67,57.32 136.57,57.40 174.00,57.40" fill="none" stroke="#14213d" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="38.67" cy="54.52" r="2.3" fill="#6e56cf"/>
+<text x="38.67" y="55.47" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.7" font-weight="800" fill="#fff" text-anchor="middle" >4</text>
+<circle cx="39.60" cy="20.68" r="2.3" fill="#6e56cf"/>
+<text x="39.60" y="21.63" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.7" font-weight="800" fill="#fff" text-anchor="middle" >0</text>
+<circle cx="48.93" cy="18.52" r="2.3" fill="#6e56cf"/>
+<text x="48.93" y="19.47" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.7" font-weight="800" fill="#fff" text-anchor="middle" >1</text>
+<circle cx="74.44" cy="21.40" r="2.3" fill="#6e56cf"/>
+<text x="74.44" y="22.35" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.7" font-weight="800" fill="#fff" text-anchor="middle" >2</text>
+<circle cx="125.47" cy="39.40" r="2.3" fill="#6e56cf"/>
+<text x="125.47" y="40.35" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.7" font-weight="800" fill="#fff" text-anchor="middle" >3</text>
+<circle cx="158.44" cy="54.52" r="2.3" fill="#6e56cf"/>
+<text x="158.44" y="55.47" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.7" font-weight="800" fill="#fff" text-anchor="middle" >4</text>
+<text x="32.00" y="72.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.6" font-weight="800" fill="#3e63dd" text-anchor="end" >I<tspan baseline-shift='sub' font-size='1.9'>Na</tspan> (Nav1.5)</text>
+<rect x="43.33" y="69.2" width="1.20" height="3.6" rx="1.8" fill="#3e63dd" opacity="0.85"/>
+<text x="45.77" y="71.85" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.3" font-weight="600" fill="#3b4a66" text-anchor="start" >entrada rápida de Na⁺ → fase 0</text>
+<text x="32.00" y="78.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.6" font-weight="800" fill="#47b5e6" text-anchor="end" >I<tspan baseline-shift='sub' font-size='1.9'>to</tspan></text>
+<rect x="43.96" y="75.60000000000001" width="5.60" height="3.6" rx="1.8" fill="#47b5e6" opacity="0.85"/>
+<text x="51.06" y="78.25" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.3" font-weight="600" fill="#3b4a66" text-anchor="start" >saída transitória de K⁺ → entalhe da fase 1</text>
+<text x="32.00" y="84.80" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.6" font-weight="800" fill="#e5484d" text-anchor="end" >I<tspan baseline-shift='sub' font-size='1.9'>Ca,L</tspan> (Cav1.2)</text>
+<rect x="44.27" y="82.0" width="64.40" height="3.6" rx="1.8" fill="#e5484d" opacity="0.85"/>
+<text x="46.27" y="84.65" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.2" font-weight="700" fill="#fff" text-anchor="start" >entrada de Ca²⁺ → platô e gatilho da contração</text>
+<text x="32.00" y="91.20" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.6" font-weight="800" fill="#0e9f8e" text-anchor="end" >I<tspan baseline-shift='sub' font-size='1.9'>Kr</tspan> · I<tspan baseline-shift='sub' font-size='1.9'>Ks</tspan></text>
+<rect x="62.00" y="88.4" width="74.67" height="3.6" rx="1.8" fill="#0e9f8e" opacity="0.85"/>
+<text x="64.00" y="91.05" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.2" font-weight="700" fill="#fff" text-anchor="start" >saída de K⁺ retardada → repolarização (fase 3)</text>
+<text x="32.00" y="97.60" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.6" font-weight="800" fill="#2f9e5b" text-anchor="end" >I<tspan baseline-shift='sub' font-size='1.9'>K1</tspan> (Kir2.1)</text>
+<rect x="118.00" y="94.8" width="56.00" height="3.6" rx="1.8" fill="#2f9e5b" opacity="0.85"/>
+<text x="120.00" y="97.45" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.2" font-weight="700" fill="#fff" text-anchor="start" >mantém repouso em −90 mV (fase 4)</text>
+</svg>

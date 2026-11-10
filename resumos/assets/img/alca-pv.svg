@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 112" width="180mm" height="112mm" role="img"><title>Alça pressão–volume do VE</title>
+<defs>
+<marker id="ar-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14213d"/></marker>
+<marker id="ar-ink2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b4a66"/></marker>
+<marker id="ar-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a869c"/></marker>
+<marker id="ar-line" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9dfe9"/></marker>
+<marker id="ar-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker>
+<marker id="ar-coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ff6b5e"/></marker>
+<marker id="ar-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0e9f8e"/></marker>
+<marker id="ar-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f0a020"/></marker>
+<marker id="ar-violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e56cf"/></marker>
+<marker id="ar-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3e63dd"/></marker>
+<marker id="ar-sky" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#47b5e6"/></marker>
+<marker id="ar-pink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e93d82"/></marker>
+<marker id="ar-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f9e5b"/></marker>
+<marker id="ar-paper" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fff8f6"/></marker>
+<marker id="ar-minor" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f6cbc6"/></marker>
+<marker id="ar-major" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e89a92"/></marker>
+<marker id="ar-trace" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b1b22"/></marker>
+</defs>
+<path d="M24,94.00h92" stroke="#d9dfe9" stroke-width="0.18"/>
+<path d="M24,72.50h92" stroke="#d9dfe9" stroke-width="0.18"/>
+<path d="M24,51.00h92" stroke="#d9dfe9" stroke-width="0.18"/>
+<path d="M24,29.50h92" stroke="#d9dfe9" stroke-width="0.18"/>
+<path d="M24,8.00h92" stroke="#d9dfe9" stroke-width="0.18"/>
+<path d="M24,8V94H116" fill="none" stroke="#3b4a66" stroke-width="0.35"/>
+<text x="22.80" y="94.90" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.6" font-weight="600" fill="#7a869c" text-anchor="end" >0</text>
+<text x="22.80" y="73.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.6" font-weight="600" fill="#7a869c" text-anchor="end" >40</text>
+<text x="22.80" y="51.90" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.6" font-weight="600" fill="#7a869c" text-anchor="end" >80</text>
+<text x="22.80" y="30.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.6" font-weight="600" fill="#7a869c" text-anchor="end" >120</text>
+<text x="22.80" y="8.90" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.6" font-weight="600" fill="#7a869c" text-anchor="end" >160</text>
+<path d="M24.00,94v1" stroke="#3b4a66" stroke-width="0.3"/>
+<text x="24.00" y="97.60" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.6" font-weight="600" fill="#7a869c" text-anchor="middle" >0</text>
+<path d="M47.00,94v1" stroke="#3b4a66" stroke-width="0.3"/>
+<text x="47.00" y="97.60" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.6" font-weight="600" fill="#7a869c" text-anchor="middle" >40</text>
+<path d="M70.00,94v1" stroke="#3b4a66" stroke-width="0.3"/>
+<text x="70.00" y="97.60" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.6" font-weight="600" fill="#7a869c" text-anchor="middle" >80</text>
+<path d="M93.00,94v1" stroke="#3b4a66" stroke-width="0.3"/>
+<text x="93.00" y="97.60" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.6" font-weight="600" fill="#7a869c" text-anchor="middle" >120</text>
+<path d="M116.00,94v1" stroke="#3b4a66" stroke-width="0.3"/>
+<text x="116.00" y="97.60" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.6" font-weight="600" fill="#7a869c" text-anchor="middle" >160</text>
+<text x="70.00" y="102.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.9" font-weight="700" fill="#3b4a66" text-anchor="middle" >Volume do VE (mL)</text>
+<text x="15.00" y="51.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.9" font-weight="700" fill="#3b4a66" text-anchor="middle" transform="rotate(-90 15 51.0)">Pressão do VE (mmHg)</text>
+<polyline points="28.60,92.80 40.08,92.70 49.79,92.56 57.73,92.37 64.80,92.12 70.98,91.81 77.16,91.39 82.45,90.90 86.87,90.38 91.28,89.71 93.93,89.24 95.69,88.88 98.34,88.28 100.11,87.84 101.87,87.35 103.64,86.81 105.41,86.22 107.17,85.57 109.82,84.48 111.59,83.66 113.35,82.77 115.12,81.79 116.00,81.27" fill="none" stroke="#3e63dd" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.4 1"/>
+<polyline points="29.75,94.00 61.95,18.75" fill="none" stroke="#e5484d" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.4 1"/>
+<text x="58.50" y="13.38" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.4" font-weight="800" fill="#e5484d" text-anchor="middle" >RPVSF (elastância Ees)</text>
+<text x="110.25" y="72.50" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.4" font-weight="800" fill="#3e63dd" text-anchor="end" >RPVDF</text>
+<polygon points="93.00,89.43 93.00,51.00 91.74,50.37 90.73,49.61 89.80,48.80 88.91,47.94 88.06,47.06 87.23,46.16 86.43,45.25 85.64,44.33 84.86,43.42 84.10,42.51 83.35,41.61 82.60,40.72 81.87,39.85 81.15,39.00 80.43,38.18 79.72,37.38 79.02,36.62 78.33,35.89 77.64,35.19 76.95,34.54 76.27,33.92 75.60,33.35 74.93,32.82 74.26,32.34 73.60,31.91 72.94,31.52 72.29,31.19 71.64,30.91 70.99,30.67 70.35,30.49 69.71,30.36 69.07,30.28 68.44,30.25 67.81,30.27 67.18,30.34 66.55,30.46 65.93,30.62 65.31,30.83 64.69,31.08 64.07,31.37 63.46,31.70 62.85,32.06 62.24,32.47 61.63,32.90 61.03,33.35 60.42,33.84 59.82,34.34 59.22,34.86 58.63,35.40 58.03,35.95 57.44,36.50 56.85,37.05 56.26,37.59 55.67,38.13 55.08,38.65 54.50,39.14 53.91,39.59 53.33,39.99 52.75,40.25 52.75,91.85 52.75,92.39 53.43,92.39 54.11,92.39 54.80,92.38 55.48,92.38 56.16,92.37 56.84,92.37 57.53,92.36 58.21,92.35 58.89,92.34 59.57,92.33 60.25,92.31 60.94,92.30 61.62,92.28 62.30,92.26 62.98,92.24 63.67,92.22 64.35,92.20 65.03,92.17 65.71,92.14 66.39,92.11 67.08,92.08 67.76,92.05 68.44,92.02 69.12,91.98 69.81,91.94 70.49,91.90 71.17,91.86 71.85,91.81 72.53,91.77 73.22,91.72 73.90,91.67 74.58,91.62 75.26,91.56 75.94,91.51 76.63,91.45 77.31,91.39 77.99,91.33 78.67,91.26 79.36,91.20 80.04,91.13 80.72,91.06 81.40,90.99 82.08,90.91 82.77,90.84 83.45,90.76 84.13,90.68 84.81,90.59 85.50,90.51 86.18,90.42 86.86,90.33 87.54,90.24 88.22,90.15 88.91,90.05 89.59,89.95 90.27,89.85 90.95,89.75 91.64,89.65 92.32,89.54 93.00,89.43" fill="#ff6b5e" fill-opacity="0.16" stroke="#14213d" stroke-width="0.9" stroke-linejoin="round"/>
+<circle cx="93.00" cy="89.43" r="1.5" fill="#6e56cf"/>
+<text x="95.00" y="93.43" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3" font-weight="800" fill="#6e56cf" text-anchor="start" >A</text>
+<circle cx="93.00" cy="51.00" r="1.5" fill="#6e56cf"/>
+<text x="95.00" y="52.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3" font-weight="800" fill="#6e56cf" text-anchor="start" >B</text>
+<circle cx="52.75" cy="40.25" r="1.5" fill="#6e56cf"/>
+<text x="50.75" y="39.25" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3" font-weight="800" fill="#6e56cf" text-anchor="end" >C</text>
+<circle cx="52.75" cy="91.85" r="1.5" fill="#6e56cf"/>
+<text x="50.75" y="94.85" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3" font-weight="800" fill="#6e56cf" text-anchor="end" >D</text>
+<path d="M52.75,91.05H93.00" stroke="#0e9f8e" stroke-width="0.45" marker-start="url(#ar-teal)" marker-end="url(#ar-teal)"/>
+<text x="72.88" y="89.60" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.4" font-weight="800" fill="#0e9f8e" text-anchor="middle" >VS = VDF − VSF</text>
+<text x="72.88" y="61.75" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.5" font-weight="700" fill="#3b4a66" text-anchor="middle" >trabalho</text>
+<text x="72.88" y="66.05" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.5" font-weight="700" fill="#3b4a66" text-anchor="middle" >sistólico</text>
+<rect x="124" y="10.4" width="13" height="5.2" rx="2.6" fill="#6e56cf"/>
+<text x="130.50" y="14.10" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.4" font-weight="800" fill="#fff" text-anchor="middle" >A → B</text>
+<text x="139.00" y="13.80" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.2" font-weight="600" fill="#3b4a66" text-anchor="start" >contração isovolumétrica</text>
+<text x="139.00" y="16.70" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.2" font-weight="600" fill="#3b4a66" text-anchor="start" >(todas as valvas</text>
+<text x="139.00" y="19.60" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.2" font-weight="600" fill="#3b4a66" text-anchor="start" >fechadas)</text>
+<rect x="124" y="20.0" width="13" height="5.2" rx="2.6" fill="#6e56cf"/>
+<text x="130.50" y="23.70" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.4" font-weight="800" fill="#fff" text-anchor="middle" >B</text>
+<text x="139.00" y="23.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.2" font-weight="600" fill="#3b4a66" text-anchor="start" >abre a aórtica (P do VE</text>
+<text x="139.00" y="26.30" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.2" font-weight="600" fill="#3b4a66" text-anchor="start" >supera a diastólica da</text>
+<text x="139.00" y="29.20" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.2" font-weight="600" fill="#3b4a66" text-anchor="start" >aorta)</text>
+<rect x="124" y="29.6" width="13" height="5.2" rx="2.6" fill="#6e56cf"/>
+<text x="130.50" y="33.30" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.4" font-weight="800" fill="#fff" text-anchor="middle" >B → C</text>
+<text x="139.00" y="33.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.2" font-weight="600" fill="#3b4a66" text-anchor="start" >ejeção</text>
+<rect x="124" y="39.199999999999996" width="13" height="5.2" rx="2.6" fill="#6e56cf"/>
+<text x="130.50" y="42.90" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.4" font-weight="800" fill="#fff" text-anchor="middle" >C</text>
+<text x="139.00" y="42.60" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.2" font-weight="600" fill="#3b4a66" text-anchor="start" >fecha a aórtica → volume</text>
+<text x="139.00" y="45.50" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.2" font-weight="600" fill="#3b4a66" text-anchor="start" >sistólico final</text>
+<rect x="124" y="48.8" width="13" height="5.2" rx="2.6" fill="#6e56cf"/>
+<text x="130.50" y="52.50" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.4" font-weight="800" fill="#fff" text-anchor="middle" >C → D</text>
+<text x="139.00" y="52.20" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.2" font-weight="600" fill="#3b4a66" text-anchor="start" >relaxamento</text>
+<text x="139.00" y="55.10" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.2" font-weight="600" fill="#3b4a66" text-anchor="start" >isovolumétrico</text>
+<rect x="124" y="58.4" width="13" height="5.2" rx="2.6" fill="#6e56cf"/>
+<text x="130.50" y="62.10" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.4" font-weight="800" fill="#fff" text-anchor="middle" >D</text>
+<text x="139.00" y="61.80" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.2" font-weight="600" fill="#3b4a66" text-anchor="start" >abre a mitral</text>
+<rect x="124" y="68.0" width="13" height="5.2" rx="2.6" fill="#6e56cf"/>
+<text x="130.50" y="71.70" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.4" font-weight="800" fill="#fff" text-anchor="middle" >D → A</text>
+<text x="139.00" y="71.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.2" font-weight="600" fill="#3b4a66" text-anchor="start" >enchimento ao longo da</text>
+<text x="139.00" y="74.30" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.2" font-weight="600" fill="#3b4a66" text-anchor="start" >RPVDF</text>
+<rect x="124" y="77.60000000000001" width="13" height="5.2" rx="2.6" fill="#6e56cf"/>
+<text x="130.50" y="81.30" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.4" font-weight="800" fill="#fff" text-anchor="middle" >A</text>
+<text x="139.00" y="81.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.2" font-weight="600" fill="#3b4a66" text-anchor="start" >fecha a mitral → volume</text>
+<text x="139.00" y="83.90" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.2" font-weight="600" fill="#3b4a66" text-anchor="start" >diastólico final</text>
+</svg>

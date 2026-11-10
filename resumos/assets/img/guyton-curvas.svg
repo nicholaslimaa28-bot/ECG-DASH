@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 70" width="88mm" height="70mm" role="img"><title>Curvas de Guyton</title>
+<defs>
+<marker id="ar-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14213d"/></marker>
+<marker id="ar-ink2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b4a66"/></marker>
+<marker id="ar-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a869c"/></marker>
+<marker id="ar-line" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9dfe9"/></marker>
+<marker id="ar-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker>
+<marker id="ar-coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ff6b5e"/></marker>
+<marker id="ar-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0e9f8e"/></marker>
+<marker id="ar-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f0a020"/></marker>
+<marker id="ar-violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e56cf"/></marker>
+<marker id="ar-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3e63dd"/></marker>
+<marker id="ar-sky" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#47b5e6"/></marker>
+<marker id="ar-pink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e93d82"/></marker>
+<marker id="ar-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f9e5b"/></marker>
+<marker id="ar-paper" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fff8f6"/></marker>
+<marker id="ar-minor" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f6cbc6"/></marker>
+<marker id="ar-major" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e89a92"/></marker>
+<marker id="ar-trace" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b1b22"/></marker>
+</defs>
+<path d="M16,54.00h66" stroke="#d9dfe9" stroke-width="0.18"/>
+<path d="M16,38.00h66" stroke="#d9dfe9" stroke-width="0.18"/>
+<path d="M16,22.00h66" stroke="#d9dfe9" stroke-width="0.18"/>
+<path d="M16,6.00h66" stroke="#d9dfe9" stroke-width="0.18"/>
+<path d="M16,6V54H82" fill="none" stroke="#3b4a66" stroke-width="0.35"/>
+<text x="14.80" y="54.90" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.3" font-weight="600" fill="#7a869c" text-anchor="end" >0</text>
+<text x="14.80" y="38.90" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.3" font-weight="600" fill="#7a869c" text-anchor="end" >5</text>
+<text x="14.80" y="22.90" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.3" font-weight="600" fill="#7a869c" text-anchor="end" >10</text>
+<text x="14.80" y="6.90" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.3" font-weight="600" fill="#7a869c" text-anchor="end" >15</text>
+<path d="M16.00,54v1" stroke="#3b4a66" stroke-width="0.3"/>
+<text x="16.00" y="57.60" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.3" font-weight="600" fill="#7a869c" text-anchor="middle" >-4</text>
+<path d="M32.50,54v1" stroke="#3b4a66" stroke-width="0.3"/>
+<text x="32.50" y="57.60" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.3" font-weight="600" fill="#7a869c" text-anchor="middle" >0</text>
+<path d="M49.00,54v1" stroke="#3b4a66" stroke-width="0.3"/>
+<text x="49.00" y="57.60" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.3" font-weight="600" fill="#7a869c" text-anchor="middle" >4</text>
+<path d="M65.50,54v1" stroke="#3b4a66" stroke-width="0.3"/>
+<text x="65.50" y="57.60" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.3" font-weight="600" fill="#7a869c" text-anchor="middle" >8</text>
+<path d="M82.00,54v1" stroke="#3b4a66" stroke-width="0.3"/>
+<text x="82.00" y="57.60" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.3" font-weight="600" fill="#7a869c" text-anchor="middle" >12</text>
+<text x="49.00" y="62.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.5999999999999996" font-weight="700" fill="#3b4a66" text-anchor="middle" >Pressão atrial direita (mmHg)</text>
+<text x="7.00" y="30.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.5999999999999996" font-weight="700" fill="#3b4a66" text-anchor="middle" transform="rotate(-90 7 30.0)">Débito / retorno (L/min)</text>
+<polyline points="16.00,53.81 18.65,53.63 20.86,53.38 21.96,53.20 22.84,53.01 24.39,52.58 25.27,52.25 25.93,51.97 26.60,51.64 27.26,51.26 27.92,50.82 28.58,50.33 29.24,49.76 29.91,49.13 31.01,47.89 31.89,46.74 32.78,45.43 33.88,43.57 34.76,41.94 35.65,40.19 38.74,33.68 40.06,31.01 41.38,28.59 42.49,26.81 43.15,25.86 43.81,25.00 44.47,24.22 45.36,23.31 46.02,22.72 46.90,22.03 47.57,21.59 48.45,21.09 49.33,20.67 50.21,20.33 51.10,20.04 52.20,19.76 53.30,19.54 54.41,19.37 55.73,19.21 57.28,19.09 60.59,18.93 64.78,18.85 82.00,18.80" fill="none" stroke="#e5484d" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" />
+<polyline points="16.00,53.75 18.65,53.52 19.75,53.37 20.86,53.18 21.96,52.94 22.84,52.69 23.73,52.39 24.39,52.12 25.27,51.70 25.93,51.32 26.60,50.88 27.26,50.38 27.92,49.81 28.58,49.16 29.24,48.42 29.91,47.58 30.57,46.64 31.01,45.95 31.89,44.43 32.78,42.70 33.88,40.26 34.76,38.10 35.65,35.80 38.74,27.21 40.06,23.70 41.38,20.50 42.49,18.16 43.15,16.91 43.81,15.77 44.47,14.75 45.36,13.55 46.02,12.76 46.90,11.86 47.57,11.28 48.45,10.62 49.33,10.07 50.21,9.61 51.10,9.24 52.20,8.86 53.30,8.57 54.41,8.35 55.73,8.15 57.28,7.98 58.82,7.86 60.59,7.77 64.78,7.66 70.74,7.61 82.00,7.60" fill="none" stroke="#e5484d" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.2 0.8"/>
+<polyline points="16.00,38.00 32.33,38.00 32.56,38.03 61.25,53.93 61.47,54.00 82.00,54.00" fill="none" stroke="#3e63dd" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" />
+<polyline points="16.00,31.14 32.33,31.14 32.56,31.17 73.61,53.92 73.83,54.00 82.00,54.00" fill="none" stroke="#3e63dd" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.2 0.8"/>
+<text x="79.94" y="23.28" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.2" font-weight="800" fill="#e5484d" text-anchor="end" >débito cardíaco</text>
+<text x="79.94" y="11.12" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.1" font-weight="700" fill="#e5484d" text-anchor="end" >↑ simpático</text>
+<text x="17.65" y="29.68" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.1" font-weight="700" fill="#3e63dd" text-anchor="start" >RV com ↑ volemia</text>
+<text x="17.65" y="36.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.2" font-weight="800" fill="#3e63dd" text-anchor="start" >retorno venoso</text>
+<circle cx="61.38" cy="54.00" r="1.1" fill="#3e63dd"/>
+<text x="61.38" y="52.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.2" font-weight="800" fill="#3e63dd" text-anchor="middle" >Psm</text>
+<circle cx="35.87" cy="39.87" r="1.4" fill="#14213d"/>
+<path d="M35.87,39.87 L27.55,18.80" stroke="#14213d" stroke-width="0.3"/>
+<rect x="14.88" y="14.82" width="25.34" height="4.10" rx="2.05" fill="#14213d"/><text x="27.55" y="17.62" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.1" font-weight="700" fill="#fff" text-anchor="middle" >equilíbrio: DC = RV</text>
+</svg>

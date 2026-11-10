@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 74" width="180mm" height="74mm" role="img"><title>Forças de Starling no capilar</title>
+<defs>
+<marker id="ar-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14213d"/></marker>
+<marker id="ar-ink2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b4a66"/></marker>
+<marker id="ar-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a869c"/></marker>
+<marker id="ar-line" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9dfe9"/></marker>
+<marker id="ar-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker>
+<marker id="ar-coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ff6b5e"/></marker>
+<marker id="ar-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0e9f8e"/></marker>
+<marker id="ar-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f0a020"/></marker>
+<marker id="ar-violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e56cf"/></marker>
+<marker id="ar-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3e63dd"/></marker>
+<marker id="ar-sky" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#47b5e6"/></marker>
+<marker id="ar-pink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e93d82"/></marker>
+<marker id="ar-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f9e5b"/></marker>
+<marker id="ar-paper" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fff8f6"/></marker>
+<marker id="ar-minor" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f6cbc6"/></marker>
+<marker id="ar-major" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e89a92"/></marker>
+<marker id="ar-trace" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b1b22"/></marker>
+</defs>
+<defs><linearGradient id="cap" x1="0" x2="1"><stop offset="0" stop-color="#e5484d"/><stop offset="1" stop-color="#5b5bd6"/></linearGradient></defs>
+<rect x="10" y="20" width="160" height="10" rx="5" fill="url(#cap)" opacity="0.9"/>
+<path d="M10,20 h160 M10,30 h160" stroke="#fff" stroke-width="0.6" stroke-dasharray="3 1.5"/>
+<text x="12.00" y="17.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.6" font-weight="800" fill="#e5484d" text-anchor="start" >extremidade arteriolar</text>
+<text x="168.00" y="17.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.6" font-weight="800" fill="#6e56cf" text-anchor="end" >extremidade venular</text>
+<path d="M30,31 v10" stroke="#0e9f8e" stroke-width="0.9" marker-end="url(#ar-teal)"/>
+<path d="M30,19 v-9" stroke="#0e9f8e" stroke-width="0.9" marker-end="url(#ar-teal)"/>
+<path d="M50,31 v10" stroke="#0e9f8e" stroke-width="0.9" marker-end="url(#ar-teal)"/>
+<path d="M50,19 v-9" stroke="#0e9f8e" stroke-width="0.9" marker-end="url(#ar-teal)"/>
+<path d="M130,42 v-10" stroke="#3e63dd" stroke-width="0.6" marker-end="url(#ar-blue)"/>
+<path d="M150,42 v-10" stroke="#3e63dd" stroke-width="0.6" marker-end="url(#ar-blue)"/>
+<text x="40.00" y="47.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.6" font-weight="800" fill="#0e9f8e" text-anchor="middle" >filtração líquida</text>
+<text x="140.00" y="47.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.6" font-weight="800" fill="#3e63dd" text-anchor="middle" >reabsorção (pequena/transitória)</text>
+<path d="M95,34 C95,44 100,50 110,52" fill="none" stroke="#f0a020" stroke-width="0.8" marker-end="url(#ar-amber)"/>
+<text x="112.00" y="53.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.4" font-weight="800" fill="#f0a020" text-anchor="start" >linfa: ~8 L/dia de linfa periférica → ~4 L/dia ao sangue</text>
+<text x="90.00" y="60.00" font-family="Fraunces, Georgia, serif" font-size="3.4" font-weight="800" fill="#14213d" text-anchor="end" >J</text>
+<text x="91.00" y="60.00" font-family="Fraunces, Georgia, serif" font-size="3.2" font-weight="700" fill="#14213d" text-anchor="start" >v = K<tspan baseline-shift='sub' font-size='2'>f</tspan> · [(P<tspan baseline-shift='sub' font-size='2'>c</tspan> − P<tspan baseline-shift='sub' font-size='2'>i</tspan>) − σ (π<tspan baseline-shift='sub' font-size='2'>c</tspan> − π<tspan baseline-shift='sub' font-size='2'>gl</tspan>)]</text>
+<text x="90.00" y="66.50" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.3" font-weight="600" fill="#3b4a66" text-anchor="middle" >π do espaço sob o glicocálice (π gl) substitui o π intersticial clássico — modelo revisado (Levick &amp; Michel, 2010)</text>
+<text x="90.00" y="7.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.5" font-weight="700" fill="#3b4a66" text-anchor="middle" >Pc ↓ ao longo do capilar (≈ 35 → 15 mmHg); πc ≈ 25 mmHg quase constante</text>
+</svg>
