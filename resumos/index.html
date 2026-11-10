@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anatomia Cardiovascular · AprendeMed</title>
+<meta name="description" content="Resumo completo de Anatomia Cardiovascular: 19 páginas com ilustrações realistas, correlações clínicas e de ECG, casos clínicos, prova prática com imagem e questões comentadas.">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<style>
+  :root { --ink: #14213d; --ink2: #3b4a66; --muted: #6b778d; --line: #e3e7ef; --ac: #d6336c; --ac-deep: #8f1d48; --ac2: #ffc078; --bg: #f6f7fb; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 400 17px/1.6 Inter, Arial, sans-serif; color: var(--ink); background: var(--bg); }
+  a { color: inherit; }
+  .wrap { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+  header.hero { color: #fff; background: radial-gradient(120% 90% at 85% 0%, #6b1f45 0, #101a33 52%, #0a1124 100%); overflow: hidden; }
+  .nav { display: flex; justify-content: space-between; align-items: center; padding: 22px 0; }
+  .logo { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 20px; }
+  .logo i { width: 30px; height: 30px; border-radius: 8px; background: var(--ac); position: relative; }
+  .logo i::after { content: ""; position: absolute; inset: 8px; border-radius: 50%; border: 3px solid #fff; }
+  .logo em { color: var(--ac2); font-style: normal; }
+  .hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: center; padding: 40px 0 80px; }
+  .kicker { font-weight: 800; font-size: 14px; letter-spacing: .2em; text-transform: uppercase; color: var(--ac2); }
+  h1 { font: 800 clamp(40px, 6vw, 68px)/1.02 Fraunces, Georgia, serif; margin: 14px 0 18px; }
+  h1 em { font-style: italic; font-weight: 500; color: #f3a6c2; }
+  .lead { font-size: 19px; color: #c9d3e8; max-width: 560px; }
+  .cta { display: inline-block; margin-top: 26px; background: var(--ac); color: #fff; text-decoration: none; font-weight: 800; padding: 16px 30px; border-radius: 40px; box-shadow: 0 10px 30px rgba(214, 51, 108, .4); }
+  .cta.ghost { background: transparent; border: 2px solid rgba(255, 255, 255, .35); box-shadow: none; margin-left: 10px; }
+  .mock { position: relative; height: 520px; }
+  .mock img { position: absolute; width: 300px; border-radius: 10px; box-shadow: 0 30px 60px rgba(0, 0, 0, .5); }
+  .mock img:nth-child(1) { left: 0; top: 60px; transform: rotate(-8deg); }
+  .mock img:nth-child(2) { left: 120px; top: 20px; transform: rotate(2deg); z-index: 2; }
+  .mock img:nth-child(3) { right: 0; top: 90px; transform: rotate(9deg); }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: -40px; position: relative; z-index: 3; }
+  .stat { background: #fff; border-radius: 16px; padding: 22px; box-shadow: 0 10px 30px rgba(20, 33, 61, .08); border-top: 4px solid var(--ac); }
+  .stat b { display: block; font: 800 38px Fraunces, Georgia, serif; }
+  .stat span { color: var(--muted); font-size: 15px; }
+  section { padding: 70px 0; }
+  h2 { font: 800 clamp(28px, 4vw, 40px)/1.1 Fraunces, Georgia, serif; margin: 0 0 12px; }
+  .sub { color: var(--ink2); max-width: 720px; margin: 0 0 34px; }
+  .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .feat { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
+  .feat h3 { margin: 0 0 6px; font-size: 18px; }
+  .feat p { margin: 0; color: var(--ink2); font-size: 15px; }
+  .feat .ic { width: 40px; height: 40px; border-radius: 12px; background: #fdebf1; color: var(--ac-deep); display: flex; align-items: center; justify-content: center; font-weight: 800; margin-bottom: 12px; }
+  .pages { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .pages figure { margin: 0; background: #fff; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); }
+  .pages img { display: block; width: 100%; }
+  .pages figcaption { font-size: 13px; color: var(--muted); padding: 8px 12px; }
+  .toc { columns: 2; column-gap: 40px; padding: 0; list-style: none; counter-reset: t; }
+  .toc li { counter-increment: t; break-inside: avoid; padding: 10px 0; border-bottom: 1px dashed var(--line); }
+  .toc li::before { content: counter(t, decimal-leading-zero); font: 800 18px Fraunces, Georgia, serif; color: var(--ac); margin-right: 12px; }
+  .offer { background: var(--ink); color: #fff; border-radius: 24px; padding: 40px; display: grid; grid-template-columns: 1.2fr .8fr; gap: 30px; align-items: center; }
+  .offer ul { padding-left: 20px; color: #dfe6f3; }
+  .price { font: 800 54px Fraunces, Georgia, serif; }
+  .price small { font: 600 16px Inter; color: #aab6cc; display: block; }
+  .faq details { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; margin-bottom: 10px; }
+  .faq summary { font-weight: 700; cursor: pointer; }
+  footer { padding: 30px 0 50px; color: var(--muted); font-size: 14px; text-align: center; }
+  @media (max-width: 860px) {
+    .hero-grid, .offer { grid-template-columns: 1fr; }
+    .mock { height: 360px; } .mock img { width: 200px; }
+    .stats, .pages { grid-template-columns: repeat(2, 1fr); }
+    .features { grid-template-columns: 1fr; }
+    .toc { columns: 1; }
+    .cta.ghost { margin: 12px 0 0; }
+  }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="nav"><span class="logo"><i></i><span>Aprende<em>Med</em></span></span><span style="font-size:14px;color:#c9d3e8">Coleção Cardio · 2026</span></div>
+    <div class="hero-grid">
+      <div>
+        <div class="kicker">Resumo 01 · PDF A4</div>
+        <h1>Anatomia <em>cardiovascular</em></h1>
+        <p class="lead">O coração por dentro e por fora, com as correlações clínicas e de ECG que caem em prova. Denso, ilustrado e pensado para você lembrar — não só reler.</p>
+        <a class="cta" href="#comprar">Quero o resumo completo</a><a class="cta ghost" href="pdf/amostra-01-anatomia-cardiovascular.pdf">Baixar amostra grátis</a>
+      </div>
+      <div class="mock">
+        <img src="assets/previas/01-anatomia-cardiovascular-p06.png" alt="Página sobre o átrio direito">
+        <img src="assets/previas/01-anatomia-cardiovascular-capa.png" alt="Capa do resumo">
+        <img src="assets/previas/01-anatomia-cardiovascular-p10.png" alt="Página sobre o sistema de condução">
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><b>19</b><span>páginas densas e diagramadas</span></div>
+    <div class="stat"><b>11</b><span>ilustrações realistas e de dissecção</span></div>
+    <div class="stat"><b>18</b><span>questões e casos comentados</span></div>
+    <div class="stat"><b>12</b><span>flashcards + plano de revisão</span></div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>Feito com método, não só com capricho</h2>
+    <p class="sub">Grifar e reler estão entre as técnicas de estudo menos eficazes. Por isso cada página combina explicação, imagem e prática de evocação — as estratégias com melhor evidência (Dunlosky et al., 2013).</p>
+    <div class="features">
+      <div class="feat"><div class="ic">01</div><h3>Baseado em fontes sólidas</h3><p>Moore, Netter e Gray, meta‑análises (dominância, artéria do nó sinusal, arco aórtico) e a Diretriz SBC 2022.</p></div>
+      <div class="feat"><div class="ic">02</div><h3>Correlação clínica em tudo</h3><p>Tamponamento, IAM inferior, ruptura de papilar, síndrome de Ortner, TAVI, WPW, forame oval patente.</p></div>
+      <div class="feat"><div class="ic">03</div><h3>Artéria ↔ parede ↔ ECG</h3><p>Tabela de territórios com as derivações do supra de ST e os critérios atualizados.</p></div>
+      <div class="feat"><div class="ic">04</div><h3>Prova prática com imagem</h3><p>Identifique 19 estruturas numeradas num corte realista do coração, com gabarito.</p></div>
+      <div class="feat"><div class="ic">05</div><h3>Casos clínicos integrados</h3><p>Seis casos que ligam a anatomia à conduta, com respostas comentadas.</p></div>
+      <div class="feat"><div class="ic">06</div><h3>Revisão em 1 página</h3><p>Números, “se cair… pense em…”, checklist de domínio e calendário D1‑D3‑D7‑D21.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff">
+  <div class="wrap">
+    <h2>Veja por dentro</h2>
+    <p class="sub">Algumas páginas do resumo.</p>
+    <div class="pages">
+      <figure><img src="assets/previas/01-anatomia-cardiovascular-p03.png" alt="Posição do coração"><figcaption>Posição e focos de ausculta</figcaption></figure>
+      <figure><img src="assets/previas/01-anatomia-cardiovascular-p07.png" alt="Triângulo de Koch"><figcaption>Triângulo de Koch em dissecção real</figcaption></figure>
+      <figure><img src="assets/previas/01-anatomia-cardiovascular-p11.png" alt="Coronárias"><figcaption>Coronárias e dominância</figcaption></figure>
+      <figure><img src="assets/previas/01-anatomia-cardiovascular-p17.png" alt="Prova prática"><figcaption>Prova prática com imagem</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Conteúdo</h2>
+    <ol class="toc">
+      <li>Posição, mediastino e projeção no tórax</li><li>Pericárdio e seios pericárdicos</li><li>Morfologia externa e vasos da base</li>
+      <li>Átrio direito e forame oval</li><li>Triângulo de Koch e ventrículo direito</li><li>Átrio e ventrículo esquerdos</li>
+      <li>Valvas e esqueleto fibroso</li><li>Sistema de condução</li><li>Artérias coronárias e dominância</li>
+      <li>Territórios coronarianos e ECG</li><li>Veias, inervação e grandes vasos</li><li>Embriologia e circulação fetal</li>
+      <li>Revisão em uma página</li><li>Questões, prova prática e casos clínicos</li>
+    </ol>
+  </div>
+</section>
+
+<section id="comprar">
+  <div class="wrap">
+    <div class="offer">
+      <div>
+        <h2 style="color:#fff">Resumo completo em PDF</h2>
+        <ul><li>19 páginas A4, prontas para tablet ou impressão</li><li>Licença individual com seu nome no rodapé</li><li>Atualizações deste volume sem custo</li></ul>
+      </div>
+      <div style="text-align:center">
+        <div class="price">R$ XX,XX<small>pagamento único</small></div>
+        <a class="cta" href="#">Comprar agora</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" style="padding-top:0">
+  <div class="wrap">
+    <h2>Perguntas frequentes</h2>
+    <details><summary>Para quem é?</summary><p>Estudantes de medicina e de outras áreas da saúde, residentes e quem está revisando para provas e concursos.</p></details>
+    <details><summary>Como recebo?</summary><p>Você recebe o PDF personalizado com seu nome logo após a confirmação do pagamento.</p></details>
+    <details><summary>Posso imprimir?</summary><p>Sim. O arquivo é A4 e funciona bem impresso ou no tablet. A licença é individual: não é permitido compartilhar.</p></details>
+    <details><summary>De onde vêm as imagens?</summary><p>Ilustrações realistas revisadas quanto à anatomia e imagens clássicas e de dissecção com licença de uso, sempre com os créditos.</p></details>
+  </div>
+</section>
+
+<footer>© 2026 AprendeMed · material didático; não substitui livros‑texto, diretrizes ou orientação profissional.</footer>
+</body>
+</html>

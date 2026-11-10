@@ -1,0 +1,5 @@
+# PDFs personalizados de compradores (contêm dados pessoais)
+pdf/clientes/
+._build_*
+._vendas_*
+__pycache__/

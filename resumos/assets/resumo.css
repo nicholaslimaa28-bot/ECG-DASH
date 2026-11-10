@@ -223,3 +223,5 @@ td .v { color: var(--ac-deep); }
 body.t-anat { --ac: #d6336c; --ac-soft: #fdebf1; --ac-deep: #8f1d48; --ac2: #ffc078; }
 .qpage .q { padding: 2mm 2.6mm; margin-bottom: 2.2mm; } .qpage .q .st { margin-bottom: 1mm; font-size: 8.4pt; } .qpage .q ol li { font-size: 7.8pt; }
 .toc.tight li { padding: .85mm 0; }
+.q.caso .st::before { display: none; } .gab.caso { padding-left: 10mm; } .gab.caso::before { background: var(--ac); }
+.toc.compact li span { display: none; } .toc.compact li { padding: 1.1mm 0; }
