@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 292 138" width="292mm" height="138mm" role="img"><title>Arco aórtico e relações</title>
+<g transform="translate(26,2)"><defs>
+<radialGradient id="mioA" cx="42%" cy="38%" r="75%"><stop offset="0" stop-color="#f39a8f"/><stop offset=".55" stop-color="#d9545a"/><stop offset="1" stop-color="#9e2b3f"/></radialGradient>
+<radialGradient id="mioB" cx="40%" cy="35%" r="80%"><stop offset="0" stop-color="#eb8579"/><stop offset=".6" stop-color="#c8434f"/><stop offset="1" stop-color="#8d2236"/></radialGradient>
+<radialGradient id="atrio" cx="40%" cy="35%" r="80%"><stop offset="0" stop-color="#f0a08f"/><stop offset="1" stop-color="#b9475a"/></radialGradient>
+<linearGradient id="aorta" x1="0" x2="1"><stop offset="0" stop-color="#b5293f"/><stop offset=".45" stop-color="#ef6b6f"/><stop offset="1" stop-color="#a1233a"/></linearGradient>
+<linearGradient id="aortaV" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ef6b6f"/><stop offset="1" stop-color="#b5293f"/></linearGradient>
+<linearGradient id="pulm" x1="0" x2="1"><stop offset="0" stop-color="#4b4fb8"/><stop offset=".5" stop-color="#8a8ff0"/><stop offset="1" stop-color="#3e42a3"/></linearGradient>
+<linearGradient id="veia" x1="0" x2="1"><stop offset="0" stop-color="#3a4fae"/><stop offset=".5" stop-color="#7c8ff0"/><stop offset="1" stop-color="#34479f"/></linearGradient>
+<radialGradient id="cavA" cx="50%" cy="40%" r="70%"><stop offset="0" stop-color="#fff3f0"/><stop offset="1" stop-color="#f6c4bf"/></radialGradient>
+<linearGradient id="gord" x1="0" x2="1"><stop offset="0" stop-color="#ffe7a8"/><stop offset="1" stop-color="#f6cf6b"/></linearGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="2.5" stdDeviation="3" flood-color="#14213d" flood-opacity=".28"/></filter>
+<filter id="soft" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation=".35"/></filter>
+</defs>
+<defs>
+<marker id="ar-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14213d"/></marker>
+<marker id="ar-ink2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b4a66"/></marker>
+<marker id="ar-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a869c"/></marker>
+<marker id="ar-line" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9dfe9"/></marker>
+<marker id="ar-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker>
+<marker id="ar-coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ff6b5e"/></marker>
+<marker id="ar-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0e9f8e"/></marker>
+<marker id="ar-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f0a020"/></marker>
+<marker id="ar-violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e56cf"/></marker>
+<marker id="ar-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3e63dd"/></marker>
+<marker id="ar-sky" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#47b5e6"/></marker>
+<marker id="ar-pink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e93d82"/></marker>
+<marker id="ar-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f9e5b"/></marker>
+<marker id="ar-paper" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fff8f6"/></marker>
+<marker id="ar-minor" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f6cbc6"/></marker>
+<marker id="ar-major" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e89a92"/></marker>
+<marker id="ar-trace" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b1b22"/></marker>
+</defs>
+<rect x="92" y="4" width="16" height="70" rx="6" fill="#e8eef6" stroke="#b9c6d8" stroke-width="0.6"/>
+<path d="M92,8 h16" stroke="#c6d2e2" stroke-width="1.2"/>
+<path d="M92,14 h16" stroke="#c6d2e2" stroke-width="1.2"/>
+<path d="M92,20 h16" stroke="#c6d2e2" stroke-width="1.2"/>
+<path d="M92,26 h16" stroke="#c6d2e2" stroke-width="1.2"/>
+<path d="M92,32 h16" stroke="#c6d2e2" stroke-width="1.2"/>
+<path d="M92,38 h16" stroke="#c6d2e2" stroke-width="1.2"/>
+<path d="M92,44 h16" stroke="#c6d2e2" stroke-width="1.2"/>
+<path d="M92,50 h16" stroke="#c6d2e2" stroke-width="1.2"/>
+<path d="M92,56 h16" stroke="#c6d2e2" stroke-width="1.2"/>
+<path d="M92,62 h16" stroke="#c6d2e2" stroke-width="1.2"/>
+<path d="M92,68 h16" stroke="#c6d2e2" stroke-width="1.2"/>
+<path d="M82,120 C80,86 84,62 98,50 C114,38 140,38 152,52 C160,62 160,78 158,96 L158,132 L146,132 L146,96 C148,80 146,68 140,62 C132,54 116,54 108,62 C98,72 96,92 98,120 Z" fill="url(#aorta)" filter="url(#sh)"/>
+<path d="M102,52 C96,40 90,26 84,10" fill="none" stroke="#9e2236" stroke-width="8.4" stroke-linecap="round"/><path d="M102,52 C96,40 90,26 84,10" fill="none" stroke="url(#aortaV)" stroke-width="7.2" stroke-linecap="round"/>
+<path d="M118,44 C118,32 118,18 118,6" fill="none" stroke="#9e2236" stroke-width="8.4" stroke-linecap="round"/><path d="M118,44 C118,32 118,18 118,6" fill="none" stroke="url(#aortaV)" stroke-width="7.2" stroke-linecap="round"/>
+<path d="M136,46 C142,34 148,22 156,8" fill="none" stroke="#9e2236" stroke-width="8.4" stroke-linecap="round"/><path d="M136,46 C142,34 148,22 156,8" fill="none" stroke="url(#aortaV)" stroke-width="7.2" stroke-linecap="round"/>
+<path d="M88,20 C84,12 80,8 74,4" fill="none" stroke="#9e2236" stroke-width="5.4" stroke-linecap="round"/><path d="M88,20 C84,12 80,8 74,4" fill="none" stroke="url(#aortaV)" stroke-width="4.4" stroke-linecap="round"/>
+<path d="M110,130 C110,112 114,98 124,90 C132,84 146,82 160,84 L176,84 L176,94 L160,94 C148,94 140,98 136,104 C130,112 128,122 128,130 Z" fill="url(#pulm)"/>
+<path d="M124,92 C114,90 104,90 94,92" fill="none" stroke="#3e42a3" stroke-width="9" stroke-linecap="round" opacity=".75"/>
+<path d="M146,86 L148,70" stroke="#c9a27a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M166,4 C162,30 156,52 152,70 C150,80 150,100 152,130" fill="none" stroke="#f0b429" stroke-width="1.4"/>
+<path d="M151,74 C148,82 144,84 140,80 C136,74 134,60 128,40 C124,26 116,16 108,6" fill="none" stroke="#f0b429" stroke-width="1.1" stroke-dasharray="2 0.8"/>
+<path d="M64,4 C66,30 70,50 74,70" fill="none" stroke="#f0b429" stroke-width="1.4"/>
+<path d="M72,22 C76,30 80,34 86,32 C92,28 96,20 100,8" fill="none" stroke="#f0b429" stroke-width="1.1" stroke-dasharray="2 0.8"/>
+<path d="M86,14 L50,8" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="86" cy="14" r="0.9" fill="#14213d"/>
+<text x="48.40" y="9.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="end" >A. subclávia D</text>
+<path d="M92,26 L50,22" stroke="#b7791f" stroke-width="0.35"/>
+<circle cx="92" cy="26" r="0.9" fill="#b7791f"/>
+<text x="48.40" y="23.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#b7791f" text-anchor="end" >N. laríngeo recorrente D</text>
+<text x="48.40" y="27.90" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.4" font-weight="600" fill="#7a869c" text-anchor="end" >contorna a subclávia D</text>
+<path d="M96,34 L50,38" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="96" cy="34" r="0.9" fill="#14213d"/>
+<text x="48.40" y="39.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="end" >Tronco braquiocefálico</text>
+<text x="48.40" y="43.90" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.4" font-weight="600" fill="#7a869c" text-anchor="end" >1º ramo do arco</text>
+<path d="M70,46 L50,54" stroke="#b7791f" stroke-width="0.35"/>
+<circle cx="70" cy="46" r="0.9" fill="#b7791f"/>
+<text x="48.40" y="55.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#b7791f" text-anchor="end" >N. vago D</text>
+<path d="M98,92 L50,90" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="98" cy="92" r="0.9" fill="#14213d"/>
+<text x="48.40" y="91.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="end" >A. pulmonar D</text>
+<text x="48.40" y="95.90" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.4" font-weight="600" fill="#7a869c" text-anchor="end" >passa sob o arco</text>
+<path d="M84,104 L50,106" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="84" cy="104" r="0.9" fill="#14213d"/>
+<text x="48.40" y="107.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="end" >Aorta ascendente</text>
+<path d="M118,16 L190,6" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="118" cy="16" r="0.9" fill="#14213d"/>
+<text x="191.60" y="7.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="start" >A. carótida comum E</text>
+<path d="M152,16 L190,20" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="152" cy="16" r="0.9" fill="#14213d"/>
+<text x="191.60" y="21.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="start" >A. subclávia E</text>
+<path d="M164,30 L190,34" stroke="#b7791f" stroke-width="0.35"/>
+<circle cx="164" cy="30" r="0.9" fill="#b7791f"/>
+<text x="191.60" y="35.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#b7791f" text-anchor="start" >N. vago E</text>
+<path d="M147,76 L190,50" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="147" cy="76" r="0.9" fill="#14213d"/>
+<text x="191.60" y="51.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="start" >Ligamento arterioso</text>
+<path d="M140,80 L190,66" stroke="#b7791f" stroke-width="0.35"/>
+<circle cx="140" cy="80" r="0.9" fill="#b7791f"/>
+<text x="191.60" y="67.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#b7791f" text-anchor="start" >N. laríngeo recorrente E</text>
+<text x="191.60" y="71.90" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.4" font-weight="600" fill="#7a869c" text-anchor="start" >contorna o arco (lig. arterioso)</text>
+<path d="M170,89 L190,84" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="170" cy="89" r="0.9" fill="#14213d"/>
+<text x="191.60" y="85.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="start" >A. pulmonar E</text>
+<path d="M120,120 L190,104" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="120" cy="120" r="0.9" fill="#14213d"/>
+<text x="191.60" y="105.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="start" >Tronco pulmonar</text>
+<path d="M152,124 L190,122" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="152" cy="124" r="0.9" fill="#14213d"/>
+<text x="191.60" y="123.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="start" >Aorta descendente</text></g>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 228 108" width="228mm" height="108mm" role="img"><title>Triângulo de Koch</title>
+<defs>
+<radialGradient id="mioA" cx="42%" cy="38%" r="75%"><stop offset="0" stop-color="#f39a8f"/><stop offset=".55" stop-color="#d9545a"/><stop offset="1" stop-color="#9e2b3f"/></radialGradient>
+<radialGradient id="mioB" cx="40%" cy="35%" r="80%"><stop offset="0" stop-color="#eb8579"/><stop offset=".6" stop-color="#c8434f"/><stop offset="1" stop-color="#8d2236"/></radialGradient>
+<radialGradient id="atrio" cx="40%" cy="35%" r="80%"><stop offset="0" stop-color="#f0a08f"/><stop offset="1" stop-color="#b9475a"/></radialGradient>
+<linearGradient id="aorta" x1="0" x2="1"><stop offset="0" stop-color="#b5293f"/><stop offset=".45" stop-color="#ef6b6f"/><stop offset="1" stop-color="#a1233a"/></linearGradient>
+<linearGradient id="aortaV" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ef6b6f"/><stop offset="1" stop-color="#b5293f"/></linearGradient>
+<linearGradient id="pulm" x1="0" x2="1"><stop offset="0" stop-color="#4b4fb8"/><stop offset=".5" stop-color="#8a8ff0"/><stop offset="1" stop-color="#3e42a3"/></linearGradient>
+<linearGradient id="veia" x1="0" x2="1"><stop offset="0" stop-color="#3a4fae"/><stop offset=".5" stop-color="#7c8ff0"/><stop offset="1" stop-color="#34479f"/></linearGradient>
+<radialGradient id="cavA" cx="50%" cy="40%" r="70%"><stop offset="0" stop-color="#fff3f0"/><stop offset="1" stop-color="#f6c4bf"/></radialGradient>
+<linearGradient id="gord" x1="0" x2="1"><stop offset="0" stop-color="#ffe7a8"/><stop offset="1" stop-color="#f6cf6b"/></linearGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="2.5" stdDeviation="3" flood-color="#14213d" flood-opacity=".28"/></filter>
+<filter id="soft" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation=".35"/></filter>
+</defs>
+<defs>
+<marker id="ar-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14213d"/></marker>
+<marker id="ar-ink2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b4a66"/></marker>
+<marker id="ar-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a869c"/></marker>
+<marker id="ar-line" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9dfe9"/></marker>
+<marker id="ar-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker>
+<marker id="ar-coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ff6b5e"/></marker>
+<marker id="ar-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0e9f8e"/></marker>
+<marker id="ar-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f0a020"/></marker>
+<marker id="ar-violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e56cf"/></marker>
+<marker id="ar-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3e63dd"/></marker>
+<marker id="ar-sky" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#47b5e6"/></marker>
+<marker id="ar-pink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e93d82"/></marker>
+<marker id="ar-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f9e5b"/></marker>
+<marker id="ar-paper" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fff8f6"/></marker>
+<marker id="ar-minor" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f6cbc6"/></marker>
+<marker id="ar-major" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e89a92"/></marker>
+<marker id="ar-trace" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b1b22"/></marker>
+</defs>
+<rect x="4" y="4" width="132" height="100" rx="8" fill="#fbe7e2" stroke="#e7b7ae" stroke-width="0.6"/>
+<text x="70.00" y="11.00" font-family="Fraunces, Georgia, serif" font-size="3" font-weight="800" fill="#14213d" text-anchor="middle" >Parede septal do AD (vista lateral direita)</text>
+<path d="M20,4 h22 v20 C36,28 26,28 20,24 Z" fill="url(#veia)"/>
+<text x="31.00" y="16.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.6" font-weight="800" fill="#fff" text-anchor="middle" >VCS</text>
+<path d="M14,84 C20,78 30,78 36,84 L36,104 L14,104 Z" fill="url(#veia)"/>
+<text x="25.00" y="96.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.6" font-weight="800" fill="#fff" text-anchor="middle" >VCI</text>
+<ellipse cx="46" cy="50" rx="10" ry="13" fill="#f5c0b8" stroke="#c46b72" stroke-width="0.8"/>
+<text x="46.00" y="51.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.4" font-weight="800" fill="#a0404c" text-anchor="middle" >fossa</text>
+<text x="46.00" y="54.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.4" font-weight="800" fill="#a0404c" text-anchor="middle" >oval</text>
+<path d="M36,82 C48,76 56,72 64,68" stroke="#c46b72" stroke-width="1.6" fill="none"/>
+<path d="M64,68 C78,60 92,52 104,44" stroke="#8d2236" stroke-width="0.9" fill="none" stroke-dasharray="2 1"/>
+<ellipse cx="66" cy="82" rx="6" ry="4.4" fill="#7b2a36"/>
+<path d="M74,98 C90,86 104,68 112,46" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M74,98 C90,86 104,68 112,46" stroke="#9aa0f2" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+<path d="M66,77 L104,46 L76,92 Z" fill="#ffd166" fill-opacity=".45" stroke="#b7791f" stroke-width="0.6"/>
+<ellipse cx="100" cy="50" rx="3.6" ry="2.6" fill="#ffd166" stroke="#b7791f" stroke-width="0.7"/>
+<path d="M102,48 C108,42 112,38 116,34" stroke="#ffd166" stroke-width="1.6" fill="none"/>
+<text x="76.00" y="74.00" font-family="Fraunces, Georgia, serif" font-size="3" font-weight="800" fill="#8a5a00" text-anchor="middle" >Koch</text>
+<path d="M114,36 L150,16" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="114" cy="36" r="0.9" fill="#14213d"/>
+<text x="151.60" y="17.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="start" >Feixe de His</text>
+<text x="151.60" y="21.90" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.4" font-weight="600" fill="#7a869c" text-anchor="start" >atravessa o corpo fibroso central</text>
+<path d="M100,50 L150,34" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="100" cy="50" r="0.9" fill="#14213d"/>
+<text x="151.60" y="35.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="start" >Nó AV compacto</text>
+<text x="151.60" y="39.90" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.4" font-weight="600" fill="#7a869c" text-anchor="start" >no ápice do triângulo</text>
+<path d="M84,58 L150,50" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="84" cy="58" r="0.9" fill="#14213d"/>
+<text x="151.60" y="51.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="start" >Tendão de Todaro</text>
+<text x="151.60" y="55.90" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.4" font-weight="600" fill="#7a869c" text-anchor="start" >continuação da valva de Eustáquio</text>
+<path d="M98,72 L150,66" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="98" cy="72" r="0.9" fill="#14213d"/>
+<text x="151.60" y="67.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="start" >Válvula septal da tricúspide</text>
+<path d="M70,84 L150,82" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="70" cy="84" r="0.9" fill="#14213d"/>
+<text x="151.60" y="83.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="start" >Óstio do seio coronário</text>
+<text x="151.60" y="87.90" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.4" font-weight="600" fill="#7a869c" text-anchor="start" >base do triângulo</text>
+<path d="M50,79 L150,98" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="50" cy="79" r="0.9" fill="#14213d"/>
+<text x="151.60" y="99.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="start" >Valva da VCI (Eustáquio)</text>
+</svg>

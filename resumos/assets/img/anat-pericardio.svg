@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" width="240mm" height="120mm" role="img"><title>Camadas do pericárdio</title>
+<defs>
+<radialGradient id="mioA" cx="42%" cy="38%" r="75%"><stop offset="0" stop-color="#f39a8f"/><stop offset=".55" stop-color="#d9545a"/><stop offset="1" stop-color="#9e2b3f"/></radialGradient>
+<radialGradient id="mioB" cx="40%" cy="35%" r="80%"><stop offset="0" stop-color="#eb8579"/><stop offset=".6" stop-color="#c8434f"/><stop offset="1" stop-color="#8d2236"/></radialGradient>
+<radialGradient id="atrio" cx="40%" cy="35%" r="80%"><stop offset="0" stop-color="#f0a08f"/><stop offset="1" stop-color="#b9475a"/></radialGradient>
+<linearGradient id="aorta" x1="0" x2="1"><stop offset="0" stop-color="#b5293f"/><stop offset=".45" stop-color="#ef6b6f"/><stop offset="1" stop-color="#a1233a"/></linearGradient>
+<linearGradient id="aortaV" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ef6b6f"/><stop offset="1" stop-color="#b5293f"/></linearGradient>
+<linearGradient id="pulm" x1="0" x2="1"><stop offset="0" stop-color="#4b4fb8"/><stop offset=".5" stop-color="#8a8ff0"/><stop offset="1" stop-color="#3e42a3"/></linearGradient>
+<linearGradient id="veia" x1="0" x2="1"><stop offset="0" stop-color="#3a4fae"/><stop offset=".5" stop-color="#7c8ff0"/><stop offset="1" stop-color="#34479f"/></linearGradient>
+<radialGradient id="cavA" cx="50%" cy="40%" r="70%"><stop offset="0" stop-color="#fff3f0"/><stop offset="1" stop-color="#f6c4bf"/></radialGradient>
+<linearGradient id="gord" x1="0" x2="1"><stop offset="0" stop-color="#ffe7a8"/><stop offset="1" stop-color="#f6cf6b"/></linearGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="2.5" stdDeviation="3" flood-color="#14213d" flood-opacity=".28"/></filter>
+<filter id="soft" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation=".35"/></filter>
+</defs>
+<defs>
+<marker id="ar-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14213d"/></marker>
+<marker id="ar-ink2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b4a66"/></marker>
+<marker id="ar-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a869c"/></marker>
+<marker id="ar-line" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9dfe9"/></marker>
+<marker id="ar-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker>
+<marker id="ar-coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ff6b5e"/></marker>
+<marker id="ar-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0e9f8e"/></marker>
+<marker id="ar-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f0a020"/></marker>
+<marker id="ar-violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e56cf"/></marker>
+<marker id="ar-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3e63dd"/></marker>
+<marker id="ar-sky" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#47b5e6"/></marker>
+<marker id="ar-pink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e93d82"/></marker>
+<marker id="ar-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f9e5b"/></marker>
+<marker id="ar-paper" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fff8f6"/></marker>
+<marker id="ar-minor" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f6cbc6"/></marker>
+<marker id="ar-major" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e89a92"/></marker>
+<marker id="ar-trace" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b1b22"/></marker>
+</defs>
+<ellipse cx="62" cy="66" rx="52" ry="50" fill="#f2e6d8" stroke="#bfa58a" stroke-width="1.6"/>
+<ellipse cx="62" cy="66" rx="47.5" ry="45.5" fill="#fff" stroke="#6fb7d8" stroke-width="1"/>
+<ellipse cx="62" cy="66" rx="46" ry="44" fill="#dff1f8"/>
+<ellipse cx="62" cy="66" rx="40" ry="38" fill="url(#mioA)" stroke="#6fb7d8" stroke-width="1.2"/>
+<ellipse cx="62" cy="66" rx="24" ry="22" fill="url(#cavA)"/>
+<text x="62.00" y="67.50" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3" font-weight="800" fill="#e5484d" text-anchor="middle" >cavidade</text>
+<text x="62.00" y="71.50" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3" font-weight="800" fill="#e5484d" text-anchor="middle" >ventricular</text>
+<path d="M112,52 L136,18" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="112" cy="52" r="0.9" fill="#14213d"/>
+<text x="137.60" y="19.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="start" >Pericárdio fibroso</text>
+<text x="137.60" y="23.90" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.4" font-weight="600" fill="#7a869c" text-anchor="start" >denso, inextensível · fixo ao diafragma e esterno</text>
+<path d="M108,74 L136,34" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="108" cy="74" r="0.9" fill="#14213d"/>
+<text x="137.60" y="35.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="start" >Lâmina parietal (serosa)</text>
+<text x="137.60" y="39.90" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.4" font-weight="600" fill="#7a869c" text-anchor="start" >reveste o fibroso por dentro</text>
+<path d="M105,84 L136,50" stroke="#2b8bb5" stroke-width="0.35"/>
+<circle cx="105" cy="84" r="0.9" fill="#2b8bb5"/>
+<text x="137.60" y="51.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#2b8bb5" text-anchor="start" >Cavidade pericárdica</text>
+<text x="137.60" y="55.90" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.4" font-weight="600" fill="#7a869c" text-anchor="start" >15–50 mL de líquido seroso</text>
+<path d="M99,92 L136,66" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="99" cy="92" r="0.9" fill="#14213d"/>
+<text x="137.60" y="67.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="start" >Lâmina visceral = epicárdio</text>
+<text x="137.60" y="71.90" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.4" font-weight="600" fill="#7a869c" text-anchor="start" >aderida ao miocárdio</text>
+<path d="M88,76 L136,82" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="88" cy="76" r="0.9" fill="#14213d"/>
+<text x="137.60" y="83.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="start" >Miocárdio</text>
+<path d="M74,84 L136,96" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="74" cy="84" r="0.9" fill="#14213d"/>
+<text x="137.60" y="97.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="start" >Endocárdio</text>
+</svg>

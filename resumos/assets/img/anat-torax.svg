@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 180" width="300mm" height="180mm" role="img"><title>Projeção do coração e focos de ausculta</title>
+<defs>
+<radialGradient id="mioA" cx="42%" cy="38%" r="75%"><stop offset="0" stop-color="#f39a8f"/><stop offset=".55" stop-color="#d9545a"/><stop offset="1" stop-color="#9e2b3f"/></radialGradient>
+<radialGradient id="mioB" cx="40%" cy="35%" r="80%"><stop offset="0" stop-color="#eb8579"/><stop offset=".6" stop-color="#c8434f"/><stop offset="1" stop-color="#8d2236"/></radialGradient>
+<radialGradient id="atrio" cx="40%" cy="35%" r="80%"><stop offset="0" stop-color="#f0a08f"/><stop offset="1" stop-color="#b9475a"/></radialGradient>
+<linearGradient id="aorta" x1="0" x2="1"><stop offset="0" stop-color="#b5293f"/><stop offset=".45" stop-color="#ef6b6f"/><stop offset="1" stop-color="#a1233a"/></linearGradient>
+<linearGradient id="aortaV" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ef6b6f"/><stop offset="1" stop-color="#b5293f"/></linearGradient>
+<linearGradient id="pulm" x1="0" x2="1"><stop offset="0" stop-color="#4b4fb8"/><stop offset=".5" stop-color="#8a8ff0"/><stop offset="1" stop-color="#3e42a3"/></linearGradient>
+<linearGradient id="veia" x1="0" x2="1"><stop offset="0" stop-color="#3a4fae"/><stop offset=".5" stop-color="#7c8ff0"/><stop offset="1" stop-color="#34479f"/></linearGradient>
+<radialGradient id="cavA" cx="50%" cy="40%" r="70%"><stop offset="0" stop-color="#fff3f0"/><stop offset="1" stop-color="#f6c4bf"/></radialGradient>
+<linearGradient id="gord" x1="0" x2="1"><stop offset="0" stop-color="#ffe7a8"/><stop offset="1" stop-color="#f6cf6b"/></linearGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="2.5" stdDeviation="3" flood-color="#14213d" flood-opacity=".28"/></filter>
+<filter id="soft" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation=".35"/></filter>
+</defs>
+<defs>
+<marker id="ar-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14213d"/></marker>
+<marker id="ar-ink2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b4a66"/></marker>
+<marker id="ar-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a869c"/></marker>
+<marker id="ar-line" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9dfe9"/></marker>
+<marker id="ar-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker>
+<marker id="ar-coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ff6b5e"/></marker>
+<marker id="ar-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0e9f8e"/></marker>
+<marker id="ar-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f0a020"/></marker>
+<marker id="ar-violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e56cf"/></marker>
+<marker id="ar-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3e63dd"/></marker>
+<marker id="ar-sky" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#47b5e6"/></marker>
+<marker id="ar-pink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e93d82"/></marker>
+<marker id="ar-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f9e5b"/></marker>
+<marker id="ar-paper" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fff8f6"/></marker>
+<marker id="ar-minor" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f6cbc6"/></marker>
+<marker id="ar-major" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e89a92"/></marker>
+<marker id="ar-trace" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b1b22"/></marker>
+</defs>
+<path d="M30,18 C50,8 74,8 86,6 L114,6 C126,8 150,8 170,18 C186,48 190,110 182,176 L18,176 C10,110 14,48 30,18 Z" fill="#fff6f1" stroke="#3b4a66" stroke-width="0.6"/>
+<path d="M94,20 C76,14 56,16 34,22" fill="none" stroke="#d9c3b5" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M106,20 C124,14 144,16 166,22" fill="none" stroke="#d9c3b5" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M94,30 C70,32 44,40 24,54" fill="none" stroke="#ead8cc" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M106,30 C130,32 156,40 176,54" fill="none" stroke="#ead8cc" stroke-width="3.2" stroke-linecap="round"/>
+<text x="184.00" y="55.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.24" font-weight="700" fill="#7a869c" text-anchor="start" >1ª</text>
+<path d="M94,45 C70,47 44,55 24,69" fill="none" stroke="#ead8cc" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M106,45 C130,47 156,55 176,69" fill="none" stroke="#ead8cc" stroke-width="3.2" stroke-linecap="round"/>
+<text x="184.00" y="70.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.24" font-weight="700" fill="#7a869c" text-anchor="start" >2ª</text>
+<path d="M94,60 C70,62 44,70 24,84" fill="none" stroke="#ead8cc" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M106,60 C130,62 156,70 176,84" fill="none" stroke="#ead8cc" stroke-width="3.2" stroke-linecap="round"/>
+<text x="184.00" y="85.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.24" font-weight="700" fill="#7a869c" text-anchor="start" >3ª</text>
+<path d="M94,75 C70,77 44,85 24,99" fill="none" stroke="#ead8cc" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M106,75 C130,77 156,85 176,99" fill="none" stroke="#ead8cc" stroke-width="3.2" stroke-linecap="round"/>
+<text x="184.00" y="100.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.24" font-weight="700" fill="#7a869c" text-anchor="start" >4ª</text>
+<path d="M94,90 C70,92 44,100 24,114" fill="none" stroke="#ead8cc" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M106,90 C130,92 156,100 176,114" fill="none" stroke="#ead8cc" stroke-width="3.2" stroke-linecap="round"/>
+<text x="184.00" y="115.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.24" font-weight="700" fill="#7a869c" text-anchor="start" >5ª</text>
+<path d="M94,105 C70,107 44,115 24,129" fill="none" stroke="#ead8cc" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M106,105 C130,107 156,115 176,129" fill="none" stroke="#ead8cc" stroke-width="3.2" stroke-linecap="round"/>
+<text x="184.00" y="130.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.24" font-weight="700" fill="#7a869c" text-anchor="start" >6ª</text>
+<path d="M94,120 C70,122 44,130 24,144" fill="none" stroke="#ead8cc" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M106,120 C130,122 156,130 176,144" fill="none" stroke="#ead8cc" stroke-width="3.2" stroke-linecap="round"/>
+<text x="184.00" y="145.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.24" font-weight="700" fill="#7a869c" text-anchor="start" >7ª</text>
+<path d="M92,18 h16 v12 l-2,4 v86 l-6,10 l-6,-10 v-86 l-2,-4 z" fill="#efe1d6" stroke="#c8b2a3" stroke-width="0.5"/>
+<text x="100.00" y="62.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.4" font-weight="700" fill="#9a8475" text-anchor="middle" transform="rotate(-90 100 62)">esterno</text>
+<path d="M88,52 C80,56 76,70 76,86 C76,102 80,112 88,118 L142,128 C150,118 154,100 148,82 C142,68 130,58 114,54 Z" fill="#e5484d" fill-opacity=".28" stroke="#e5484d" stroke-width="0.8"/>
+<path d="M90,52 C90,40 92,30 96,24 M114,54 C114,44 112,34 108,26" stroke="#e5484d" stroke-width="0.6" fill="none" stroke-dasharray="1.4 1"/>
+<text x="70.00" y="86.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.51" font-weight="800" fill="#e5484d" text-anchor="end" >margem D (AD)</text>
+<text x="114.00" y="136.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.51" font-weight="800" fill="#e5484d" text-anchor="middle" >margem inferior (VD)</text>
+<text x="156.00" y="92.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.51" font-weight="800" fill="#e5484d" text-anchor="start" >margem E</text>
+<text x="156.00" y="95.60" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.1" font-weight="600" fill="#e5484d" text-anchor="start" >(VE + aurícula E)</text>
+<circle cx="142" cy="128" r="1.6" fill="#e5484d"/>
+<text x="146.00" y="134.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.38" font-weight="800" fill="#e5484d" text-anchor="start" >ápice · 5º EIC LHC</text>
+<circle cx="88" cy="39" r="4" fill="#3e63dd" stroke="#fff" stroke-width="0.7"/>
+<text x="88.00" y="40.20" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.2" font-weight="800" fill="#fff" text-anchor="middle" >A</text>
+<circle cx="112" cy="39" r="4" fill="#6e56cf" stroke="#fff" stroke-width="0.7"/>
+<text x="112.00" y="40.20" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.2" font-weight="800" fill="#fff" text-anchor="middle" >P</text>
+<circle cx="112" cy="54" r="4" fill="#0e9f8e" stroke="#fff" stroke-width="0.7"/>
+<text x="112.00" y="55.20" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.6" font-weight="800" fill="#fff" text-anchor="middle" >Ae</text>
+<circle cx="108" cy="104" r="4" fill="#f0a020" stroke="#fff" stroke-width="0.7"/>
+<text x="108.00" y="105.20" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.2" font-weight="800" fill="#fff" text-anchor="middle" >T</text>
+<circle cx="142" cy="120" r="4" fill="#e93d82" stroke="#fff" stroke-width="0.7"/>
+<text x="142.00" y="121.20" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.2" font-weight="800" fill="#fff" text-anchor="middle" >M</text>
+<text x="100.00" y="172.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.97" font-weight="600" fill="#7a869c" text-anchor="start" >linha hemiclavicular E</text>
+<path d="M140,12 V176" stroke="#7a869c" stroke-width="0.3" stroke-dasharray="1.2 1"/>
+<text x="198.00" y="14.00" font-family="Fraunces, Georgia, serif" font-size="5.67" font-weight="800" fill="#14213d" text-anchor="start" >Focos de ausculta</text>
+<circle cx="202" cy="28" r="4" fill="#3e63dd"/>
+<text x="202.00" y="29.20" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.1" font-weight="800" fill="#fff" text-anchor="middle" >A</text>
+<text x="209.00" y="28.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.46" font-weight="800" fill="#14213d" text-anchor="start" >Aórtico</text>
+<text x="209.00" y="33.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.51" font-weight="600" fill="#3b4a66" text-anchor="start" >2º EIC, borda esternal D</text>
+<circle cx="202" cy="45" r="4" fill="#6e56cf"/>
+<text x="202.00" y="46.20" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.1" font-weight="800" fill="#fff" text-anchor="middle" >P</text>
+<text x="209.00" y="45.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.46" font-weight="800" fill="#14213d" text-anchor="start" >Pulmonar</text>
+<text x="209.00" y="50.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.51" font-weight="600" fill="#3b4a66" text-anchor="start" >2º EIC, borda esternal E</text>
+<circle cx="202" cy="62" r="4" fill="#0e9f8e"/>
+<text x="202.00" y="63.20" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="2.5" font-weight="800" fill="#fff" text-anchor="middle" >Ae</text>
+<text x="209.00" y="62.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.46" font-weight="800" fill="#14213d" text-anchor="start" >Aórtico acessório (Erb)</text>
+<text x="209.00" y="67.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.51" font-weight="600" fill="#3b4a66" text-anchor="start" >3º EIC, borda esternal E</text>
+<circle cx="202" cy="79" r="4" fill="#f0a020"/>
+<text x="202.00" y="80.20" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.1" font-weight="800" fill="#fff" text-anchor="middle" >T</text>
+<text x="209.00" y="79.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.46" font-weight="800" fill="#14213d" text-anchor="start" >Tricúspide</text>
+<text x="209.00" y="84.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.51" font-weight="600" fill="#3b4a66" text-anchor="start" >4º–5º EIC, borda esternal E inferior</text>
+<circle cx="202" cy="96" r="4" fill="#e93d82"/>
+<text x="202.00" y="97.20" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.1" font-weight="800" fill="#fff" text-anchor="middle" >M</text>
+<text x="209.00" y="96.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.46" font-weight="800" fill="#14213d" text-anchor="start" >Mitral</text>
+<text x="209.00" y="101.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.51" font-weight="600" fill="#3b4a66" text-anchor="start" >ápice: 5º EIC, linha hemiclavicular E</text>
+<text x="198.00" y="118.00" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.51" font-weight="600" fill="#3b4a66" text-anchor="start" >Os focos marcam onde o som de cada valva</text>
+<text x="198.00" y="122.60" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.51" font-weight="600" fill="#3b4a66" text-anchor="start" >melhor se propaga — não a projeção</text>
+<text x="198.00" y="127.20" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.51" font-weight="600" fill="#3b4a66" text-anchor="start" >anatômica da valva (que fica atrás do</text>
+<text x="198.00" y="131.80" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.51" font-weight="600" fill="#3b4a66" text-anchor="start" >esterno, entre o 3º e o 4º EIC).</text>
+</svg>

@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 226" width="330mm" height="226mm" role="img"><title>Interior do coração</title>
+<g transform="translate(46,0)"><defs>
+<radialGradient id="mioA" cx="42%" cy="38%" r="75%"><stop offset="0" stop-color="#f39a8f"/><stop offset=".55" stop-color="#d9545a"/><stop offset="1" stop-color="#9e2b3f"/></radialGradient>
+<radialGradient id="mioB" cx="40%" cy="35%" r="80%"><stop offset="0" stop-color="#eb8579"/><stop offset=".6" stop-color="#c8434f"/><stop offset="1" stop-color="#8d2236"/></radialGradient>
+<radialGradient id="atrio" cx="40%" cy="35%" r="80%"><stop offset="0" stop-color="#f0a08f"/><stop offset="1" stop-color="#b9475a"/></radialGradient>
+<linearGradient id="aorta" x1="0" x2="1"><stop offset="0" stop-color="#b5293f"/><stop offset=".45" stop-color="#ef6b6f"/><stop offset="1" stop-color="#a1233a"/></linearGradient>
+<linearGradient id="aortaV" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ef6b6f"/><stop offset="1" stop-color="#b5293f"/></linearGradient>
+<linearGradient id="pulm" x1="0" x2="1"><stop offset="0" stop-color="#4b4fb8"/><stop offset=".5" stop-color="#8a8ff0"/><stop offset="1" stop-color="#3e42a3"/></linearGradient>
+<linearGradient id="veia" x1="0" x2="1"><stop offset="0" stop-color="#3a4fae"/><stop offset=".5" stop-color="#7c8ff0"/><stop offset="1" stop-color="#34479f"/></linearGradient>
+<radialGradient id="cavA" cx="50%" cy="40%" r="70%"><stop offset="0" stop-color="#fff3f0"/><stop offset="1" stop-color="#f6c4bf"/></radialGradient>
+<linearGradient id="gord" x1="0" x2="1"><stop offset="0" stop-color="#ffe7a8"/><stop offset="1" stop-color="#f6cf6b"/></linearGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="2.5" stdDeviation="3" flood-color="#14213d" flood-opacity=".28"/></filter>
+<filter id="soft" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation=".35"/></filter>
+</defs>
+<path d="M56,8 h20 v70 h-20z" fill="url(#veia)"/>
+<path d="M58,170 h18 v34 h-18z" fill="url(#veia)"/>
+<path d="M100,92 C98,60 104,40 120,32 C138,24 160,28 168,44 L156,52 C150,42 136,40 128,46 C118,54 116,72 118,92 Z" fill="url(#aorta)"/>
+<path d="M120,100 C120,78 126,62 140,56 L150,68 C138,74 134,86 134,102 Z" fill="url(#pulm)" opacity=".9"/>
+<path d="M182,96 h18 v7 h-18z" fill="url(#aorta)" opacity=".9"/>
+<path d="M182,110 h18 v7 h-18z" fill="url(#aorta)" opacity=".9"/>
+<path d="M60,78 C38,86 28,110 34,136 C42,170 94,206 148,222 C172,196 194,162 194,128 C194,104 186,90 172,84 C140,74 90,72 60,78 Z" fill="url(#mioA)" filter="url(#sh)"/>
+<path d="M60,88 C46,96 42,116 48,130 L98,132 C102,116 99,100 92,90 C82,84 68,84 60,88 Z" fill="url(#cavA)"/>
+<path d="M118,88 C112,98 112,116 116,130 L180,133 C184,116 181,100 172,92 C154,84 132,84 118,88 Z" fill="url(#cavA)"/>
+<path d="M46,142 L100,142 C102,162 110,182 122,200 C92,188 60,166 46,142 Z" fill="url(#cavA)"/>
+<path d="M126,145 L176,147 C174,170 162,192 146,206 C136,186 128,164 126,145 Z" fill="url(#cavA)"/>
+<path d="M100,136 L118,138 L114,146 L104,146 Z" fill="#f7d9d5" stroke="#d88c8c" stroke-width="0.4"/>
+<ellipse cx="104" cy="110" rx="5" ry="7" fill="#f5c0b8" stroke="#c46b72" stroke-width="0.6"/>
+<path d="M62,90 C54,104 52,118 56,130" fill="none" stroke="#c4505d" stroke-width="2"/>
+<path d="M56,96 C50,97 48,99 46,100" fill="none" stroke="#d0707a" stroke-width="1.1"/>
+<path d="M56,103 C50,104 48,106 46,107" fill="none" stroke="#d0707a" stroke-width="1.1"/>
+<path d="M56,110 C50,111 48,113 46,114" fill="none" stroke="#d0707a" stroke-width="1.1"/>
+<path d="M56,117 C50,118 48,120 46,121" fill="none" stroke="#d0707a" stroke-width="1.1"/>
+<path d="M56,124 C50,125 48,127 46,128" fill="none" stroke="#d0707a" stroke-width="1.1"/>
+<ellipse cx="88" cy="128" rx="3" ry="2" fill="#7b2a36"/>
+<path d="M48,136 Q63.0,145 70.0,139" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M76.0,139 Q83.0,145 98,136" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M118,139 Q139.0,148 146.0,142" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M152.0,142 Q159.0,148 180,139" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M140,190 C136,180 136,170 140,164 C144,170 146,180 142,190 Z" fill="#b8404e"/>
+<path d="M164,182 C166,172 168,164 172,160 C172,168 170,178 166,186 Z" fill="#b8404e"/>
+<path d="M140,164 L136,144" stroke="#fff" stroke-width="0.35"/>
+<path d="M140,164 L146,144" stroke="#fff" stroke-width="0.35"/>
+<path d="M172,160 L160,144" stroke="#fff" stroke-width="0.35"/>
+<path d="M172,160 L170,143" stroke="#fff" stroke-width="0.35"/>
+<path d="M84,182 C80,172 80,164 84,158 C88,164 90,172 86,182 Z" fill="#b8404e"/>
+<path d="M100,170 C94,168 90,166 86,164" stroke="#a83445" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+<path d="M84,158 L70,142" stroke="#fff" stroke-width="0.35"/>
+<path d="M84,158 L80,141" stroke="#fff" stroke-width="0.35"/>
+<path d="M84,158 L90,142" stroke="#fff" stroke-width="0.35"/>
+<path d="M120,96 q4,4 8,0 q4,4 8,0" fill="none" stroke="#fff" stroke-width="1"/>
+<path d="M66,30 L30,18" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="66" cy="30" r="0.9" fill="#14213d"/>
+<text x="28.40" y="19.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="end" >Veia cava superior</text>
+<path d="M58,100 L30,40" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="58" cy="100" r="0.9" fill="#14213d"/>
+<text x="28.40" y="41.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="end" >Crista terminal</text>
+<text x="28.40" y="45.90" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.4" font-weight="600" fill="#7a869c" text-anchor="end" >limite liso/trabeculado</text>
+<path d="M76,110 L30,58" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="76" cy="110" r="0.9" fill="#14213d"/>
+<text x="28.40" y="59.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="end" >Átrio direito</text>
+<path d="M47,112 L30,76" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="47" cy="112" r="0.9" fill="#14213d"/>
+<text x="28.40" y="77.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="end" >Músculos pectíneos</text>
+<text x="28.40" y="81.90" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.4" font-weight="600" fill="#7a869c" text-anchor="end" >parte trabeculada do AD</text>
+<path d="M88,128 L30,94" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="88" cy="128" r="0.9" fill="#14213d"/>
+<text x="28.40" y="95.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="end" >Óstio do seio coronário</text>
+<text x="28.40" y="99.90" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.4" font-weight="600" fill="#7a869c" text-anchor="end" >valva de Tebésio</text>
+<path d="M60,138 L30,112" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="60" cy="138" r="0.9" fill="#14213d"/>
+<text x="28.40" y="113.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="end" >Valva tricúspide</text>
+<path d="M80,150 L30,130" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="80" cy="150" r="0.9" fill="#14213d"/>
+<text x="28.40" y="131.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="end" >Cordas tendíneas</text>
+<path d="M66,156 L30,148" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="66" cy="156" r="0.9" fill="#14213d"/>
+<text x="28.40" y="149.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="end" >Ventrículo direito</text>
+<text x="28.40" y="153.90" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.4" font-weight="600" fill="#7a869c" text-anchor="end" >parede ≤ 5 mm</text>
+<path d="M96,169 L30,166" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="96" cy="169" r="0.9" fill="#14213d"/>
+<text x="28.40" y="167.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="end" >Trabécula septomarginal</text>
+<text x="28.40" y="171.90" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.4" font-weight="600" fill="#7a869c" text-anchor="end" >(banda moderadora) · leva o ramo D</text>
+<path d="M84,176 L30,184" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="84" cy="176" r="0.9" fill="#14213d"/>
+<text x="28.40" y="185.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="end" >M. papilar anterior</text>
+<path d="M67,194 L30,202" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="67" cy="194" r="0.9" fill="#14213d"/>
+<text x="28.40" y="203.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="end" >Veia cava inferior</text>
+<path d="M140,34 L212,22" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="140" cy="34" r="0.9" fill="#14213d"/>
+<text x="213.60" y="23.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="start" >Aorta ascendente</text>
+<path d="M140,66 L212,38" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="140" cy="66" r="0.9" fill="#14213d"/>
+<text x="213.60" y="39.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="start" >Tronco pulmonar</text>
+<path d="M104,106 L212,54" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="104" cy="106" r="0.9" fill="#14213d"/>
+<text x="213.60" y="55.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="start" >Fossa oval</text>
+<text x="213.60" y="59.90" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.4" font-weight="600" fill="#7a869c" text-anchor="start" >resquício do forame oval</text>
+<path d="M190,100 L212,70" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="190" cy="100" r="0.9" fill="#14213d"/>
+<text x="213.60" y="71.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="start" >Veias pulmonares</text>
+<path d="M150,110 L212,86" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="150" cy="110" r="0.9" fill="#14213d"/>
+<text x="213.60" y="87.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="start" >Átrio esquerdo</text>
+<text x="213.60" y="91.90" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.4" font-weight="600" fill="#7a869c" text-anchor="start" >parede lisa</text>
+<path d="M110,141 L212,104" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="110" cy="141" r="0.9" fill="#14213d"/>
+<text x="213.60" y="105.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="start" >Septo membranoso</text>
+<text x="213.60" y="109.90" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.4" font-weight="600" fill="#7a869c" text-anchor="start" >local típico de CIV</text>
+<path d="M160,141 L212,120" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="160" cy="141" r="0.9" fill="#14213d"/>
+<text x="213.60" y="121.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="start" >Valva mitral</text>
+<path d="M120,175 L212,138" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="120" cy="175" r="0.9" fill="#14213d"/>
+<text x="213.60" y="139.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="start" >Septo muscular</text>
+<path d="M170,172 L212,156" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="170" cy="172" r="0.9" fill="#14213d"/>
+<text x="213.60" y="157.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="start" >M. papilar anterolateral</text>
+<text x="213.60" y="161.90" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.4" font-weight="600" fill="#7a869c" text-anchor="start" >dupla irrigação (DA + Cx)</text>
+<path d="M142,182 L212,174" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="142" cy="182" r="0.9" fill="#14213d"/>
+<text x="213.60" y="175.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="start" >M. papilar posteromedial</text>
+<text x="213.60" y="179.90" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.4" font-weight="600" fill="#7a869c" text-anchor="start" >só a DP → rompe mais no IAM</text>
+<path d="M160,196 L212,192" stroke="#14213d" stroke-width="0.35"/>
+<circle cx="160" cy="196" r="0.9" fill="#14213d"/>
+<text x="213.60" y="193.40" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="4.3" font-weight="800" fill="#14213d" text-anchor="start" >Ventrículo esquerdo</text>
+<text x="213.60" y="197.90" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="3.4" font-weight="600" fill="#7a869c" text-anchor="start" >parede ≈ 6–10 mm</text></g>
+</svg>
