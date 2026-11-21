@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Imunologia TBL · Guia de estudo · AprendeMed</title>
+<meta name="description" content="Guia de estudo de Imunologia baseado nas 20 questões do TBL: MHC, ativação T e B, efetores, vírus, bactérias e fungos, com gabarito comentado e simulado extra.">
+<link rel="stylesheet" href="assets/resumo.css">
+<style>
+  .qt { font-size: 7.8pt; }
+  .qt td:first-child { width: 7mm; text-align: center; }
+  .ok { color: #087f5b; font-weight: 800; }
+  .no { color: #c92a2a; font-weight: 800; }
+  .chave { display: grid; grid-template-columns: repeat(10, 1fr); gap: 1.4mm; margin: 0 0 3mm; }
+  .chave div { text-align: center; border: .25mm solid var(--line); border-radius: 1.6mm; padding: 1.4mm 0; font: 800 8pt var(--sans); }
+  .chave div b { display: block; font: 800 11pt var(--serif); color: var(--ac); }
+  .qbox { border: .25mm solid var(--line); border-left: 1.2mm solid var(--ac); border-radius: 2mm; padding: 2.2mm 3mm; margin: 0 0 2.6mm; break-inside: avoid; }
+  .qbox h5 { margin: 0 0 1mm; font: 800 8.4pt/1.3 var(--sans); color: var(--ink); }
+  .qbox h5 span { display: inline-block; background: var(--ac); color: #fff; border-radius: 1.2mm; padding: .3mm 1.6mm; margin-right: 1.4mm; }
+  .qbox p { font-size: 7.8pt; margin: 0 0 .8mm; text-align: left; }
+  .qbox ul { margin: 0; padding-left: 4mm; font-size: 7.6pt; }
+  .qbox li { margin: 0 0 .4mm; }
+</style>
+</head>
+<body class="t-imuno" data-vol="TBL" data-titulo="Imunologia · guia das 20 questões">
+
+<!-- ============================== CAPA ============================== -->
+<section class="page cover">
+  <div class="grid-bg" style="opacity:.07"></div>
+  <div class="inner">
+    <div class="top"><span class="logo"><i></i><span>Aprende<em>Med</em></span></span><span>Imunologia · TBL</span></div>
+    <div class="vol">Guia de estudo</div>
+    <h1>Imunologia <em>para a prova</em></h1>
+    <p class="sub">Tudo o que as 20 questões do TBL cobram, organizado por tema: a teoria que você precisa saber, a resposta certa e o porquê de cada alternativa errada. No final, um simulado extra no mesmo estilo.</p>
+    <div class="chips" style="max-width:120mm"><span>MHC e HLA</span><span>Coestimulação</span><span>Sinapse imune</span><span>Th1 · Th17</span><span>CTL e NK</span><span>Interferon</span><span>Neutralização</span><span>Opsonização</span><span>Vacina conjugada</span><span>Memória</span></div>
+    <div class="seal">20 questões<br>comentadas<br>+ 10 extras</div>
+    <div class="bottom">
+      <div><b>7</b>temas que resolvem a prova</div>
+      <div><b>20</b>questões do TBL comentadas</div>
+      <div><b>10</b>questões extras no mesmo estilo</div>
+      <div><b>1</b>página de revisão final</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== MAPA DA PROVA ============================== -->
+<section class="page">
+  <h2 class="sec"><span class="n">00</span><span><small>Antes de começar</small>O que essa prova cobra</span></h2>
+  <p class="lead">As 20 questões giram em torno de <b>uma ideia central</b>: cada tipo de ameaça é combatido por uma “ferramenta” específica do sistema imune. Se você souber <b>quem reconhece o quê</b> e <b>qual arma usa contra cada micróbio</b>, acerta quase tudo.</p>
+  <table class="ac">
+    <tr><th style="width:18%">Tema</th><th>Questões</th><th>O que você precisa dominar</th><th style="width:9%">Página</th></tr>
+    <tr><td>A · MHC</td><td>1, 2, 3</td><td>MHC I → T CD8; MHC II → T CD4; polimorfismo do HLA muda os peptídeos apresentados</td><td>3</td></tr>
+    <tr><td>B · Ativação do T</td><td>4, 5, 6</td><td>Coestimulação B7–CD28; sinapse imune; expansão clonal</td><td>4</td></tr>
+    <tr><td>C · Efetores celulares</td><td>7, 8, 9, 10</td><td>Th1/IFN‑γ ativa macrófago; inflamação protege e lesa; CTL usa perforina/granzimas; NK mata célula sem MHC I</td><td>5</td></tr>
+    <tr><td>D · Vírus</td><td>11, 12</td><td>Interferon tipo I cria estado antiviral; anticorpo neutralizante bloqueia a entrada</td><td>6</td></tr>
+    <tr><td>E · Bactérias</td><td>13, 14, 15</td><td>Extracelular: anticorpo + complemento + neutrófilo; intracelular: Th1 + macrófago; cápsula: opsonização</td><td>7</td></tr>
+    <tr><td>F · Linfócito B</td><td>16, 19, 20</td><td>Vacina conjugada vira resposta T‑dependente; CD40–CD40L; memória</td><td>8</td></tr>
+    <tr><td>G · Fungos</td><td>17, 18</td><td>Mucosa: Th17/IL‑17; invasivo: neutrófilos</td><td>9</td></tr>
+  </table>
+  <div class="cols">
+    <div>
+      <div class="box dark mt0">
+        <span class="tag">Como usar este guia</span>
+        <ol class="steps" style="color:#dfe6f3">
+          <li>Leia o tema (p. 3–9) e tente explicar em voz alta.</li>
+          <li>Refaça as 20 questões <b>sem olhar</b> e só depois confira o gabarito comentado (p. 10–11).</li>
+          <li>Faça o <b>simulado extra</b> (p. 12) para ver se aprendeu o raciocínio, não a resposta.</li>
+          <li>Na véspera, leia só a <b>revisão final</b> (p. 13).</li>
+        </ol>
+      </div>
+    </div>
+    <div>
+      <div class="box prova mt0">
+        <span class="tag">As 10 frases que resolvem a prova</span>
+        <ol style="font-size:7.8pt;margin:0;padding-left:4.4mm">
+          <li><b>MHC I</b> mostra o que está dentro da célula ao <b>T CD8</b>; <b>MHC II</b> mostra o que foi engolido ao <b>T CD4</b>.</li>
+          <li>Ativar T virgem exige <b>antígeno + coestimulação (B7–CD28)</b>.</li>
+          <li><b>Th1 → IFN‑γ → macrófago ativado</b> (bactérias intracelulares, tuberculose).</li>
+          <li><b>Th17 → IL‑17 → neutrófilos</b> (fungos de mucosa, bactérias extracelulares).</li>
+          <li><b>CTL</b> mata com <b>perforina e granzimas</b>; <b>NK</b> mata quem <b>perdeu o MHC I</b>.</li>
+          <li><b>IFN tipo I (α/β)</b> cria o estado antiviral nas células vizinhas.</li>
+          <li>Anticorpo que impede o vírus de entrar = <b>neutralização</b>.</li>
+          <li>Bactéria com cápsula: <b>opsonização</b> (IgG + C3b) para o fagócito agarrar.</li>
+          <li><b>Vacina conjugada</b>: a proteína traz o T e a resposta vira IgG com memória.</li>
+          <li>Resposta mais rápida e forte na 2ª exposição = <b>B de memória</b>.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+  <div class="box pega">
+    <span class="tag">Pegadinha que aparece em várias questões</span>
+    <p>Desconfie de alternativas com <b>“exclusivamente”, “único”, “sem participação de”, “completa”</b>. A imunidade quase sempre usa <b>vários mecanismos juntos</b>. Nas 20 questões, todas as alternativas com essas palavras estão erradas.</p>
+  </div>
+</section>
+
+<!-- ============================== TEMA A · MHC ============================== -->
+<section class="page">
+  <h2 class="sec"><span class="n">A</span><span><small>Questões 1, 2 e 3</small>MHC: a vitrine dos antígenos</span></h2>
+  <p>O linfócito T <b>não reconhece o micróbio inteiro</b>: ele só enxerga um <b>pedaço de proteína (peptídeo) encaixado numa molécula de MHC</b> na superfície de outra célula. No ser humano, o MHC se chama <b>HLA</b> e seus genes ficam no <b>cromossomo 6</b>.</p>
+  <table class="ac">
+    <tr><th style="width:22%"></th><th>MHC de classe I</th><th>MHC de classe II</th></tr>
+    <tr><td>Genes</td><td>HLA‑A, ‑B, ‑C</td><td>HLA‑DP, ‑DQ, ‑DR</td></tr>
+    <tr><td>Quais células têm</td><td><b>Todas as nucleadas</b> (hemácia não tem)</td><td><b>APCs</b>: célula dendrítica, macrófago, linfócito B</td></tr>
+    <tr><td>Origem do peptídeo</td><td>Proteínas <b>de dentro</b> da célula (vírus, tumor) — via proteassoma e TAP</td><td>Proteínas <b>de fora</b>, engolidas — via vesículas, cadeia invariante, CLIP e HLA‑DM</td></tr>
+    <tr><td>Tamanho do peptídeo</td><td>8–10 aminoácidos</td><td>13–25 aminoácidos</td></tr>
+    <tr><td>Quem reconhece</td><td><b>T CD8</b> (pelo TCR; o CD8 liga o MHC I)</td><td><b>T CD4</b> (pelo TCR; o CD4 liga o MHC II)</td></tr>
+    <tr><td>Resultado</td><td>O CTL <b>mata</b> a célula infectada</td><td>O T CD4 <b>coordena</b>: ativa macrófagos, ajuda o B, recruta outras células</td></tr>
+  </table>
+  <div class="cols">
+    <div>
+      <div class="box mec mt0">
+        <span class="tag">Questão 1 · célula infectada por vírus</span>
+        <p>O vírus produz suas proteínas <b>dentro</b> da célula → pedaços vão ao <b>MHC I</b> → quem reconhece é o <b>T CD8</b>, pelo TCR, e ele mata a célula. A NK também mata células infectadas, mas <b>não</b> reconhece peptídeo por TCR (ela não tem TCR).</p>
+      </div>
+      <div class="box mec">
+        <span class="tag">Questão 2 · sem MHC II</span>
+        <p>Sem MHC II, a APC não consegue mostrar antígenos ao <b>T CD4</b>. Como o T CD4 é o “maestro” (ajuda o B a fazer anticorpos, ativa macrófagos, ajuda o CD8), <b>toda a resposta fica desorganizada</b>. Na clínica é a síndrome do linfócito nu: imunodeficiência combinada grave com poucos T CD4. O MHC I continua normal, então o CD8 ainda vê antígenos de dentro.</p>
+      </div>
+    </div>
+    <div>
+      <div class="box mec mt0">
+        <span class="tag">Questão 3 · polimorfismo do HLA</span>
+        <p>Os genes HLA são os <b>mais variáveis do genoma</b> (mais de 43 mil alelos descritos). A variação fica justamente na <b>fenda que segura o peptídeo</b>. Por isso, pessoas diferentes <b>apresentam peptídeos diferentes</b> do mesmo micróbio: uma pode montar resposta forte e outra, fraca. Isso explica suscetibilidade a doenças e até a falta de resposta a vacinas (5–10% não respondem à vacina de hepatite B).</p>
+      </div>
+      <table class="ac">
+        <tr><th>Exemplos de HLA e doença</th><th>Associação</th></tr>
+        <tr><td>HLA‑B27</td><td>Espondilite anquilosante</td></tr>
+        <tr><td>HLA‑DQ2 / DQ8</td><td>Doença celíaca</td></tr>
+        <tr><td>HLA‑DR3 / DR4</td><td>Diabetes tipo 1; DR4 na artrite reumatoide</td></tr>
+        <tr><td>HLA‑B*57:01</td><td>Reação ao abacavir</td></tr>
+      </table>
+      <div class="box bizu">
+        <span class="tag">Bizu</span>
+        <p><b>Regra do 8:</b> CD<b>8</b> × MHC <b>I</b> = 8; CD<b>4</b> × MHC <b>II</b> = 8.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== TEMA B · ATIVAÇÃO T ============================== -->
+<section class="page">
+  <h2 class="sec"><span class="n">B</span><span><small>Questões 4, 5 e 6</small>Como o linfócito T é ativado</span></h2>
+  <div class="flow">
+    <div><b>1 · Captura</b>A célula dendrítica pega o antígeno no tecido inflamado</div><i></i>
+    <div><b>2 · Migração</b>Amadurece e vai pelo linfático até o linfonodo</div><i></i>
+    <div><b>3 · Encontro</b>Apresenta o peptídeo no MHC ao T virgem</div><i></i>
+    <div><b>4 · Ativação</b>Sinal 1 + sinal 2 + citocinas</div><i></i>
+    <div><b>5 · Expansão</b>O T se multiplica (IL‑2) e se diferencia</div>
+  </div>
+  <table class="ac">
+    <tr><th style="width:20%">Sinal</th><th>O que é</th><th style="width:30%">Se faltar</th></tr>
+    <tr><td>1 · Antígeno</td><td>TCR reconhece o peptídeo no MHC</td><td>Não há ativação</td></tr>
+    <tr><td>2 · Coestimulação</td><td><b>B7 (CD80/CD86)</b> da célula dendrítica liga o <b>CD28</b> do T. A DC só expressa B7 quando sente o micróbio</td><td><b>Anergia</b>: o T fica sem resposta (mecanismo de tolerância)</td></tr>
+    <tr><td>3 · Citocinas</td><td>IL‑12, IL‑4, IL‑6, TGF‑β… decidem se o T vira Th1, Th2, Th17, Treg</td><td>Diferenciação inadequada</td></tr>
+  </table>
+  <div class="cols">
+    <div>
+      <div class="box mec mt0">
+        <span class="tag">Questão 4 · o essencial além do MHC</span>
+        <p>A <b>coestimulação B7–CD28</b>. Sem ela, o T virgem reconhece o antígeno mas não é ativado. É a “segunda chave” que garante que o T só responda quando há um micróbio de verdade. O CD40–CD40L também é importante, mas <b>não é o único sinal</b> e atua sobretudo depois (T ajudando DC e B).</p>
+      </div>
+      <div class="box mec">
+        <span class="tag">Questão 5 · sinapse imunológica</span>
+        <p>No contato entre o T e a APC, as moléculas se organizam em anéis: no centro, <b>TCR e CD28</b> (reconhecimento e sinal); ao redor, a integrina <b>LFA‑1 ligada ao ICAM‑1</b> (adesão, “cola” as células). A função é <b>organizar reconhecimento, adesão e sinalização</b> para uma ativação eficiente e <b>direcionada</b> — no CTL, ela também aponta os grânulos para a célula‑alvo. As células <b>não se fundem</b> e a sinalização é <b>favorecida</b>, não impedida.</p>
+      </div>
+    </div>
+    <div>
+      <div class="box mec mt0">
+        <span class="tag">Questão 6 · expansão clonal</span>
+        <p>Depois de ativado, o T produz <b>IL‑2</b> e se multiplica: formam‑se milhares de cópias <b>com o mesmo TCR</b>, ou seja, com a <b>mesma especificidade</b>. Parte vira <b>efetora</b> (combate o micróbio agora) e parte vira <b>memória</b> (responde mais rápido na próxima vez). Um T CD8 antiviral pode passar de cerca de 1 em 10⁵–10⁶ células para até 1 em 10 no pico da infecção.</p>
+      </div>
+      <div class="box pega">
+        <span class="tag">Pegadinhas da questão 6</span>
+        <ul class="tick">
+          <li>Linfócito T <b>nunca vira linfócito B</b> nem produz anticorpos — quem faz isso é o plasmócito, que vem do B.</li>
+          <li>O T <b>não elimina o TCR</b> depois de ativado: ele precisa do TCR para reconhecer as células‑alvo.</li>
+        </ul>
+      </div>
+      <div class="box clin">
+        <span class="tag">Correlação clínica</span>
+        <p>O <b>abatacepte</b> (bloqueia B7) trata artrite reumatoide impedindo o sinal 2. Os freios <b>CTLA‑4</b> e <b>PD‑1</b>, quando bloqueados por anticorpos, liberam o T contra tumores.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== TEMA C · EFETORES CELULARES ============================== -->
+<section class="page">
+  <h2 class="sec"><span class="n">C</span><span><small>Questões 7, 8, 9 e 10</small>Efetores celulares: Th1, inflamação, CTL e NK</span></h2>
+  <table class="ac">
+    <tr><th style="width:10%">Tipo</th><th style="width:18%">Citocina principal</th><th>O que faz</th><th style="width:28%">Contra</th></tr>
+    <tr><td><b>Th1</b></td><td><b>IFN‑γ</b></td><td><b>Ativa macrófagos</b> para matar o que engoliram; organiza o granuloma</td><td>Bactérias intracelulares (tuberculose)</td></tr>
+    <tr><td>Th2</td><td>IL‑4, IL‑5, IL‑13</td><td>IgE, eosinófilos, muco</td><td>Helmintos; alergia</td></tr>
+    <tr><td>Th17</td><td>IL‑17, IL‑22</td><td>Recruta <b>neutrófilos</b>; reforça o epitélio</td><td>Fungos de mucosa, bactérias extracelulares</td></tr>
+    <tr><td>Treg</td><td>IL‑10, TGF‑β</td><td><b>Freia</b> a resposta</td><td>Evita autoimunidade</td></tr>
+    <tr><td>Tfh</td><td>IL‑21</td><td>Ajuda o linfócito B</td><td>Anticorpos de alta afinidade</td></tr>
+  </table>
+  <div class="cols">
+    <div>
+      <div class="box mec mt0">
+        <span class="tag">Questão 7 · tuberculose</span>
+        <p>O <i>M. tuberculosis</i> vive <b>dentro do macrófago</b>. O macrófago sozinho não consegue matá‑lo; precisa ser “turbinado” pelo <b>Th1</b>, que libera <b>IFN‑γ</b> (e usa CD40L). O macrófago ativado produz radicais de oxigênio e nitrogênio e funde o fagossomo com o lisossomo. Com o TNF, forma‑se o <b>granuloma</b>, que contém o bacilo.</p>
+      </div>
+      <div class="box mec">
+        <span class="tag">Questão 8 · infecção no sistema nervoso</span>
+        <p>O T efetor reconhece o antígeno no tecido e libera citocinas (como IFN‑γ e TNF) que <b>recrutam e ativam macrófagos e outras células</b>. Isso controla o agente, mas causa <b>inflamação e dano colateral</b> ao tecido nervoso, que é pouco tolerante a edema e morte celular. É a mesma lógica da lesão na encefalite, na tuberculose meníngea e na hipersensibilidade tardia: <b>a resposta que protege também lesa</b>. Inflamação aumenta (e não suprime) a permeabilidade vascular.</p>
+      </div>
+    </div>
+    <div>
+      <div class="box mec mt0">
+        <span class="tag">Questão 9 · como o CTL mata</span>
+        <ol class="steps">
+          <li>Reconhece o peptídeo viral no <b>MHC I</b> e forma a sinapse.</li>
+          <li>Libera <b>perforina</b>, que abre poros na membrana da célula‑alvo.</li>
+          <li>As <b>granzimas</b> entram pelos poros e ativam caspases → <b>apoptose</b>.</li>
+          <li>Também usa <b>Fas–FasL</b> e secreta IFN‑γ.</li>
+        </ol>
+        <p>O CTL <b>não</b> produz anticorpos, não fagocita e não libera histamina.</p>
+      </div>
+      <div class="box mec">
+        <span class="tag">Questão 10 · célula NK</span>
+        <p>A NK é <b>inata</b>: age nas primeiras horas, antes do CTL. Ela soma sinais: receptores <b>inibidores (KIR)</b> leem o MHC I normal e dizem “não mate”. Muitos vírus <b>reduzem o MHC I</b> para fugir do CTL — e aí a NK mata (“<b>próprio ausente</b>”). A NK também produz <b>IFN‑γ</b> e faz ADCC (via CD16, que liga IgG). Ela <b>não produz anticorpos</b> e <b>não apresenta antígeno em MHC II</b>; C3b é do complemento.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== TEMA D · VÍRUS ============================== -->
+<section class="page">
+  <h2 class="sec"><span class="n">D</span><span><small>Questões 11 e 12</small>Resposta contra vírus</span></h2>
+  <div class="cols">
+    <div>
+      <h3 class="mt0">1 · A célula percebe o vírus</h3>
+      <table class="ac">
+        <tr><th>Sensor</th><th>Onde</th><th>Detecta</th></tr>
+        <tr><td>TLR3</td><td>Endossomo</td><td>RNA dupla fita</td></tr>
+        <tr><td>TLR7 / TLR8</td><td>Endossomo</td><td>RNA fita simples</td></tr>
+        <tr><td>TLR9</td><td>Endossomo</td><td>DNA viral (CpG)</td></tr>
+        <tr><td><b>RIG‑I / MDA5</b></td><td>Citosol</td><td><b>RNA viral</b> — o sensor típico de célula epitelial infectada</td></tr>
+        <tr><td>cGAS–STING</td><td>Citosol</td><td>DNA</td></tr>
+      </table>
+      <div class="box mec">
+        <span class="tag">Questão 11 · estado antiviral</span>
+        <p>A célula infectada produz <b>interferons tipo I (IFN‑α e IFN‑β)</b>. Eles agem nela e nas <b>vizinhas</b> (receptor IFNAR → JAK‑STAT) e ligam genes antivirais:</p>
+        <ul class="tick">
+          <li><b>PKR</b>: para a síntese de proteínas;</li>
+          <li><b>OAS/RNase L</b>: destrói o RNA viral;</li>
+          <li><b>Mx</b>: bloqueia a replicação;</li>
+          <li>↑ <b>MHC I</b> e ativação de <b>NK</b>.</li>
+        </ul>
+        <p>A vizinha fica “vacinada” antes de o vírus chegar. IL‑4/eosinófilos são da resposta a helmintos; a IgA é feita por plasmócitos, não pelo epitélio infectado.</p>
+      </div>
+    </div>
+    <div>
+      <h3 class="mt0">2 · A resposta adaptativa</h3>
+      <div class="box mec mt0">
+        <span class="tag">Questão 12 · neutralização</span>
+        <p>Anticorpos que se ligam às proteínas de superfície do vírus e <b>impedem a ligação ao receptor ou a fusão</b> com a célula estão fazendo <b>neutralização</b>. Agem <b>fora</b> da célula e previnem novas infecções — é o que a maioria das vacinas busca. Não confundir:</p>
+        <ul class="tick">
+          <li><b>Opsonização</b>: cobrir o micróbio para o fagócito engolir (IgG, C3b — não IgE).</li>
+          <li><b>ADCC</b>: o anticorpo marca a célula infectada para a NK matar.</li>
+          <li><b>Complemento</b>: a via clássica precisa do anticorpo ligado ao patógeno.</li>
+        </ul>
+      </div>
+      <table class="ac">
+        <tr><th>Momento</th><th>Quem age</th></tr>
+        <tr><td>Horas</td><td><b>IFN tipo I</b> e <b>NK</b> seguram o vírus</td></tr>
+        <tr><td>Dias</td><td><b>CTL</b> elimina as células infectadas</td></tr>
+        <tr><td>Semanas</td><td><b>Anticorpos neutralizantes</b> e memória impedem a reinfecção</td></tr>
+      </table>
+      <div class="box clin">
+        <span class="tag">Correlação clínica</span>
+        <p>Cerca de 10% dos pacientes com COVID‑19 grave tinham <b>autoanticorpos que neutralizavam o próprio IFN tipo I</b> (Bastard et al., 2020) — mostra quanto o interferon é essencial no início.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== TEMA E · BACTÉRIAS ============================== -->
+<section class="page">
+  <h2 class="sec"><span class="n">E</span><span><small>Questões 13, 14 e 15</small>Bactérias extracelulares, intracelulares e cápsulas</span></h2>
+  <table class="ac">
+    <tr><th style="width:16%"></th><th>Extracelulares</th><th>Intracelulares</th></tr>
+    <tr><td>Exemplos</td><td>Estafilococo, estreptococo, pneumococo, meningococo, <i>E. coli</i></td><td><i>M. tuberculosis</i>, <i>M. leprae</i>, <i>Listeria</i>, <i>Salmonella</i></td></tr>
+    <tr><td>Onde vivem</td><td>No sangue, nos tecidos e nas mucosas, fora das células</td><td>Dentro do fagossomo do macrófago (ou no citosol)</td></tr>
+    <tr><td>Inata</td><td><b>Complemento</b>, <b>neutrófilos</b> (formam o <b>pus</b>), macrófagos</td><td>Macrófagos (não as matam sozinhos), NK (primeiro IFN‑γ)</td></tr>
+    <tr><td>Adaptativa</td><td><b>Anticorpos</b>: opsonizam, ativam complemento, neutralizam toxinas; Th17 recruta neutrófilos</td><td><b>Th1 → IFN‑γ → macrófago ativado</b>; CTL quando escapam ao citosol</td></tr>
+    <tr><td>Fugas</td><td><b>Cápsula</b> (dificulta fagocitose), variação antigênica, proteases de IgA</td><td>Impedir a fusão fagossomo‑lisossomo, resistir aos radicais de oxigênio</td></tr>
+  </table>
+  <div class="cols">
+    <div>
+      <div class="box mec mt0">
+        <span class="tag">Questão 13 · infecção com pus</span>
+        <p>Pus = <b>neutrófilos</b>. Contra bactéria extracelular, a eliminação depende de <b>anticorpos que opsonizam</b>, do <b>complemento</b> (C3b opsoniza, MAC lisa, C5a atrai neutrófilos) e da <b>fagocitose por neutrófilos</b>. O T CD8 não age contra bactéria solta no plasma (não está dentro de célula); IFN tipo I é antiviral; NK não reconhece “MHC I bacteriano” (bactéria não tem MHC).</p>
+      </div>
+      <div class="box mec">
+        <span class="tag">Questão 14 · bactéria que resiste dentro do macrófago</span>
+        <p>Se a bactéria impede a destruição no fagolisossomo, o macrófago precisa ser <b>ativado pelo Th1 com IFN‑γ</b>. Th2 (IL‑4, IgE), IgA e eosinófilos (IL‑5) não chegam dentro do macrófago e não resolvem infecção intracelular.</p>
+      </div>
+    </div>
+    <div>
+      <div class="box mec mt0">
+        <span class="tag">Questão 15 · bactéria com cápsula</span>
+        <p>A cápsula de polissacarídeo é lisa, carregada e esconde a superfície da bactéria: o fagócito “escorrega”. A solução é a <b>opsonização</b>: anticorpos <b>IgG</b> e o <b>C3b</b> do complemento cobrem a cápsula, e o fagócito a agarra pelos <b>receptores Fc</b> (para IgG) e <b>receptores de complemento</b> (para C3b). Os anticorpos <b>ativam</b> o complemento (não o inibem) e não bloqueiam neutrófilos.</p>
+      </div>
+      <div class="box clin">
+        <span class="tag">Correlação clínica</span>
+        <ul class="tick">
+          <li><b>Sem baço</b> (esplenectomia, anemia falciforme): risco de sepse por encapsulados (pneumococo, Hib, meningococo) — vacinar.</li>
+          <li><b>Anti‑TNF</b> e HIV: reativação de tuberculose (o granuloma depende de TNF e de T CD4).</li>
+          <li>Deficiência de C5–C9: meningococo de repetição.</li>
+        </ul>
+      </div>
+      <div class="box bizu">
+        <span class="tag">Bizu</span>
+        <p><b>Fora da célula → anticorpo e neutrófilo. Dentro do macrófago → Th1 e IFN‑γ. Dentro do citosol → CTL.</b></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== TEMA F · LINFÓCITO B ============================== -->
+<section class="page">
+  <h2 class="sec"><span class="n">F</span><span><small>Questões 16, 19 e 20</small>Linfócito B: ajuda do T, vacinas conjugadas e memória</span></h2>
+  <ol class="steps">
+    <li>O <b>BCR</b> (IgM/IgD de membrana) reconhece o antígeno inteiro, sem precisar de MHC.</li>
+    <li>O B <b>engole</b> o antígeno proteico e apresenta os peptídeos em <b>MHC II</b>.</li>
+    <li>Um <b>T auxiliar folicular (Tfh)</b>, já ativado pelo mesmo antígeno, reconhece esse peptídeo e dá a ajuda: <b>CD40L (no T) liga CD40 (no B)</b> + citocinas (IL‑21, IL‑4, IFN‑γ).</li>
+    <li>O B vai ao <b>centro germinativo</b>: <b>troca de classe</b> (IgM → IgG, IgA, IgE), <b>maturação de afinidade</b> (hipermutação + seleção) e formação de <b>plasmócitos de vida longa</b> e <b>B de memória</b>.</li>
+  </ol>
+  <div class="cols">
+    <div>
+      <div class="box mec mt0">
+        <span class="tag">Questão 19 · a interação que dá a ajuda</span>
+        <p><b>CD40 do linfócito B com CD40L do T auxiliar</b>, associada a citocinas. Sem CD40L não há troca de classe: é a <b>síndrome de hiper‑IgM ligada ao X</b> (IgM normal ou alta, sem IgG, IgA e IgE). CD8/perforina é do CTL; IgE/FcεRI é alergia; o TCR é do T, não do B.</p>
+      </div>
+      <div class="box mec">
+        <span class="tag">Questão 16 · vacina conjugada</span>
+        <p>Polissacarídeo sozinho é antígeno <b>T‑independente</b>: gera quase só IgM, pouca afinidade e pouca memória, e crianças menores de 2 anos respondem mal. Ligando o polissacarídeo a uma <b>proteína carreadora</b> (como o toxoide tetânico), o B que reconhece o açúcar engole o conjunto e apresenta os <b>peptídeos da proteína</b> ao Tfh. A resposta vira <b>T‑dependente</b>: centro germinativo, <b>troca de classe para IgG</b> e <b>memória</b>. É a base das vacinas contra Hib, pneumococo e meningococo.</p>
+      </div>
+    </div>
+    <div>
+      <div class="box mec mt0">
+        <span class="tag">Questão 20 · resposta secundária</span>
+        <table>
+          <tr><th></th><th>1ª exposição</th><th>2ª exposição</th></tr>
+          <tr><td>Tempo</td><td>5–10 dias</td><td>1–3 dias</td></tr>
+          <tr><td>Quantidade</td><td>Menor</td><td>Muito maior</td></tr>
+          <tr><td>Classe</td><td>IgM</td><td>IgG (IgA, IgE)</td></tr>
+          <tr><td>Afinidade</td><td>Baixa</td><td>Alta</td></tr>
+          <tr><td>Quem responde</td><td>B virgem</td><td><b>B de memória</b></td></tr>
+        </table>
+        <p>Os <b>B de memória</b>, formados no centro germinativo da 1ª resposta, já têm a classe trocada e alta afinidade, e se diferenciam rápido em <b>plasmócitos</b>. Por isso vacinas têm reforço.</p>
+      </div>
+      <div class="box bizu">
+        <span class="tag">Bizu da sorologia</span>
+        <p><b>IgM</b> positiva = infecção <b>recente</b>. <b>IgG</b> positiva com IgM negativa = infecção <b>antiga</b> ou vacina.</p>
+      </div>
+      <table class="ac">
+        <tr><th>Classe</th><th>Marca registrada</th></tr>
+        <tr><td>IgM</td><td>Primeira a surgir; pentâmero; ativa complemento</td></tr>
+        <tr><td>IgG</td><td>Mais abundante; atravessa a placenta; opsoniza</td></tr>
+        <tr><td>IgA</td><td>Mucosas e leite (dímero secretor)</td></tr>
+        <tr><td>IgE</td><td>Mastócitos: alergia e helmintos</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== TEMA G · FUNGOS ============================== -->
+<section class="page">
+  <h2 class="sec"><span class="n">G</span><span><small>Questões 17 e 18</small>Resposta contra fungos</span></h2>
+  <div class="cols">
+    <div>
+      <p>A parede dos fungos tem <b>β‑glucana</b> e manana, reconhecidas pela <b>Dectina‑1</b> (via Syk–CARD9) e por TLR2/TLR4. A célula dendrítica, ao sentir o fungo, produz <b>IL‑6 e IL‑23</b>, que induzem <b>Th17</b>.</p>
+      <table class="ac">
+        <tr><th>Defesa</th><th>Onde é essencial</th></tr>
+        <tr><td><b>Th17 / IL‑17, IL‑22</b></td><td><b>Pele e mucosas</b> (Candida): recruta neutrófilos e induz peptídeos antimicrobianos no epitélio</td></tr>
+        <tr><td><b>Neutrófilos</b></td><td><b>Infecções invasivas</b> (Candida no sangue, Aspergillus): fagocitam e matam com radicais de oxigênio e armadilhas extracelulares</td></tr>
+        <tr><td>Th1 / IFN‑γ</td><td>Fungos dentro de macrófagos (Histoplasma, Cryptococcus, Paracoccidioides): granulomas</td></tr>
+        <tr><td>Anticorpos</td><td>Papel menor (opsonização)</td></tr>
+      </table>
+      <div class="box mec">
+        <span class="tag">Questão 17 · candidíase mucocutânea</span>
+        <p>O eixo mais importante nas mucosas é o <b>Th17, com IL‑17 e recrutamento de neutrófilos</b>. Defeitos nesse eixo causam candidíase mucocutânea crônica: síndrome de hiper‑IgE (STAT3), APECED (gene AIRE, autoanticorpos contra IL‑17/IL‑22), deficiência de CARD9, e também o uso de remédios anti‑IL‑17. Th2/IgE não é antifúngico, Treg suprime e Th1 sem fagócitos não funciona.</p>
+      </div>
+    </div>
+    <div>
+      <div class="box mec mt0">
+        <span class="tag">Questão 18 · neutropenia grave</span>
+        <p>Sem neutrófilos, falha a <b>fagocitose e destruição dos fungos</b>. Por isso pacientes em quimioterapia, com leucemia ou transplantados com neutropenia têm <b>aspergilose e candidíase invasivas</b>. Outra doença com o mesmo resultado é a <b>doença granulomatosa crônica</b>, em que o neutrófilo existe mas não produz radicais de oxigênio. Plasmócitos, MHC II e hemácias não têm relação com o neutrófilo.</p>
+      </div>
+      <table class="ac">
+        <tr><th>Fungo</th><th>Quem adoece</th></tr>
+        <tr><td><i>Candida</i> (mucosa)</td><td>Defeito Th17, HIV, corticoide inalatório, antibióticos</td></tr>
+        <tr><td><i>Candida</i> / <i>Aspergillus</i> invasivos</td><td><b>Neutropenia</b>, cateteres, UTI</td></tr>
+        <tr><td><i>Pneumocystis</i></td><td>HIV com CD4 &lt; 200</td></tr>
+        <tr><td><i>Cryptococcus</i></td><td>HIV com CD4 &lt; 100 (meningite)</td></tr>
+        <tr><td><i>Paracoccidioides</i></td><td>Trabalhador rural; forma crônica (Th1/Th17) × juvenil (Th2, mais grave)</td></tr>
+      </table>
+      <div class="box bizu">
+        <span class="tag">Bizu</span>
+        <p><b>Mucosa → Th17. Invasão → neutrófilo. Dentro do macrófago → Th1.</b></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== GABARITO COMENTADO 1 ============================== -->
+<section class="page">
+  <h2 class="sec"><span class="n">✓</span><span><small>Questões 1 a 10</small>Gabarito comentado</span></h2>
+  <div class="chave">
+    <div>Q1<b>B</b></div><div>Q2<b>A</b></div><div>Q3<b>C</b></div><div>Q4<b>D</b></div><div>Q5<b>A</b></div>
+    <div>Q6<b>B</b></div><div>Q7<b>C</b></div><div>Q8<b>D</b></div><div>Q9<b>A</b></div><div>Q10<b>B</b></div>
+  </div>
+  <div class="cols">
+    <div>
+      <div class="qbox"><h5><span>1</span>Peptídeo viral no MHC I → <span class="ok">B</span> T CD8+ pelo TCR</h5>
+        <ul><li><span class="no">A</span> CD4 reconhece MHC II, não I.</li><li><span class="no">C</span> B usa BCR e não reconhece peptídeo no MHC I.</li><li><span class="no">D</span> NK não tem TCR nem reconhece peptídeo específico.</li></ul></div>
+      <div class="qbox"><h5><span>2</span>Sem MHC II → <span class="ok">A</span> prejuízo do T CD4 e da coordenação</h5>
+        <ul><li><span class="no">B</span> Antígenos endógenos para CD8 usam MHC I, que está normal.</li><li><span class="no">C</span> Não há aumento compensatório.</li><li><span class="no">D</span> MHC II não tem relação com maturação de neutrófilos.</li></ul></div>
+      <div class="qbox"><h5><span>3</span>Polimorfismo do HLA → <span class="ok">C</span> muda o repertório de peptídeos apresentados</h5>
+        <ul><li><span class="no">A</span> Anticorpos vêm de rearranjo gênico no B, não do HLA.</li><li><span class="no">B</span> Alelos diferentes apresentam peptídeos diferentes.</li><li><span class="no">D</span> MHC não impede a imunidade inata.</li></ul></div>
+      <div class="qbox"><h5><span>4</span>Além do MHC, para ativar T virgem → <span class="ok">D</span> B7 (CD80/86) ↔ CD28</h5>
+        <ul><li><span class="no">A</span> IgE–FcεRI é alergia (mastócito).</li><li><span class="no">B</span> Linfócito T não secreta histamina.</li><li><span class="no">C</span> CD40–CD40L existe, mas não é o “único” sinal.</li></ul></div>
+      <div class="qbox"><h5><span>5</span>Função da sinapse → <span class="ok">A</span> organizar reconhecimento, adesão e sinalização</h5>
+        <ul><li><span class="no">B</span> Troca de classe é do linfócito B.</li><li><span class="no">C</span> As células não se fundem.</li><li><span class="no">D</span> Ela favorece a sinalização.</li></ul></div>
+    </div>
+    <div>
+      <div class="qbox"><h5><span>6</span>Expansão clonal → <span class="ok">B</span> mais células com a mesma especificidade, efetoras e de memória</h5>
+        <ul><li><span class="no">A</span> T não vira B.</li><li><span class="no">C</span> O TCR é mantido.</li><li><span class="no">D</span> T não produz anticorpos.</li></ul></div>
+      <div class="qbox"><h5><span>7</span>Tuberculose → <span class="ok">C</span> Th1 – IFN‑γ</h5>
+        <ul><li><span class="no">A</span> Th2/IL‑4 favorece a forma grave e não ativa macrófago para matar.</li><li><span class="no">B</span> Treg/IL‑10 freia a resposta.</li><li><span class="no">D</span> Tfh/IL‑21 ajuda o B.</li></ul></div>
+      <div class="qbox"><h5><span>8</span>T no SNC recrutando células inatas → <span class="ok">D</span> inflamação, ativação de macrófagos e dano colateral</h5>
+        <ul><li><span class="no">A</span> A inflamação aumenta a permeabilidade e o infiltrado.</li><li><span class="no">B</span> Citocinas não destroem anticorpos.</li><li><span class="no">C</span> A apresentação continua (e aumenta com IFN‑γ).</li></ul></div>
+      <div class="qbox"><h5><span>9</span>Mecanismo do T CD8 → <span class="ok">A</span> perforina e granzimas → apoptose</h5>
+        <ul><li><span class="no">B</span> IgM é produzida por plasmócitos.</li><li><span class="no">C</span> Fagocitose via Fc é de macrófago e neutrófilo.</li><li><span class="no">D</span> Histamina é de mastócito.</li></ul></div>
+      <div class="qbox"><h5><span>10</span>Deficiência de NK → <span class="ok">B</span> citotoxicidade contra células com pouco MHC I e IFN‑γ</h5>
+        <ul><li><span class="no">A</span> NK não produz anticorpos.</li><li><span class="no">C</span> NK não apresenta antígeno em MHC II.</li><li><span class="no">D</span> C3b vem do complemento.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== GABARITO COMENTADO 2 ============================== -->
+<section class="page">
+  <h2 class="sec"><span class="n">✓</span><span><small>Questões 11 a 20</small>Gabarito comentado</span></h2>
+  <div class="chave">
+    <div>Q11<b>C</b></div><div>Q12<b>D</b></div><div>Q13<b>A</b></div><div>Q14<b>B</b></div><div>Q15<b>C</b></div>
+    <div>Q16<b>D</b></div><div>Q17<b>A</b></div><div>Q18<b>B</b></div><div>Q19<b>C</b></div><div>Q20<b>D</b></div>
+  </div>
+  <div class="cols">
+    <div>
+      <div class="qbox"><h5><span>11</span>Estado antiviral nas vizinhas → <span class="ok">C</span> IFN‑α/β induzindo genes antivirais</h5>
+        <ul><li><span class="no">A</span> IL‑4/eosinófilos: helmintos.</li><li><span class="no">B</span> IgA é de plasmócitos e não cria estado antiviral.</li><li><span class="no">D</span> B de memória é adaptativo e não é a resposta inicial.</li></ul></div>
+      <div class="qbox"><h5><span>12</span>Anticorpo que impede a entrada do vírus → <span class="ok">D</span> neutralização</h5>
+        <ul><li><span class="no">A</span> Opsonização é para fagocitose e não é por IgE.</li><li><span class="no">B</span> ADCC mata a célula já infectada e não é “único”.</li><li><span class="no">C</span> A via clássica depende do reconhecimento pelo anticorpo.</li></ul></div>
+      <div class="qbox"><h5><span>13</span>Bactéria extracelular com pus → <span class="ok">A</span> opsonização, complemento e neutrófilos</h5>
+        <ul><li><span class="no">B</span> CD8 age em células infectadas, não em bactéria livre.</li><li><span class="no">C</span> IFN tipo I é antiviral.</li><li><span class="no">D</span> Bactéria não tem MHC I.</li></ul></div>
+      <div class="qbox"><h5><span>14</span>Bactéria que resiste no macrófago → <span class="ok">B</span> Th1, IFN‑γ, macrófago microbicida</h5>
+        <ul><li><span class="no">A</span> Th2 não ativa o macrófago para matar.</li><li><span class="no">C</span> IgA age em mucosas, fora das células.</li><li><span class="no">D</span> Eosinófilo/IL‑5: helmintos.</li></ul></div>
+      <div class="qbox"><h5><span>15</span>Bactéria com cápsula → <span class="ok">C</span> opsonização com receptores Fc e de complemento</h5>
+        <ul><li><span class="no">A</span> Anticorpo não bloqueia neutrófilos.</li><li><span class="no">B</span> Anticorpo ativa o complemento.</li><li><span class="no">D</span> Não induz tolerância.</li></ul></div>
+    </div>
+    <div>
+      <div class="qbox"><h5><span>16</span>Vacina conjugada → <span class="ok">D</span> resposta T‑dependente, troca de classe e memória</h5>
+        <ul><li><span class="no">A</span> É o oposto: o conjugado traz o T.</li><li><span class="no">B</span> Ela forma centros germinativos.</li><li><span class="no">C</span> Ela gera imunidade, não tolerância.</li></ul></div>
+      <div class="qbox"><h5><span>17</span>Candidíase mucocutânea → <span class="ok">A</span> Th17, IL‑17 e neutrófilos</h5>
+        <ul><li><span class="no">B</span> IgE não é mecanismo antifúngico universal.</li><li><span class="no">C</span> Treg suprime.</li><li><span class="no">D</span> Th1 depende de fagócitos.</li></ul></div>
+      <div class="qbox"><h5><span>18</span>Neutropenia grave → <span class="ok">B</span> fagocitose e destruição por neutrófilos</h5>
+        <ul><li><span class="no">A</span> Plasmócitos não dependem de neutrófilos.</li><li><span class="no">C</span> APCs incluem DC e macrófagos.</li><li><span class="no">D</span> Hemácias não expressam MHC I.</li></ul></div>
+      <div class="qbox"><h5><span>19</span>Ajuda do T ao B → <span class="ok">C</span> CD40 (B) + CD40L (T) + citocinas</h5>
+        <ul><li><span class="no">A</span> CD8/perforina é do CTL.</li><li><span class="no">B</span> IgE/FcεRI é alergia.</li><li><span class="no">D</span> O B não tem TCR.</li></ul></div>
+      <div class="qbox"><h5><span>20</span>Resposta mais rápida e afim na 2ª exposição → <span class="ok">D</span> B de memória</h5>
+        <ul><li><span class="no">A</span> Neutrófilos não têm memória adaptativa.</li><li><span class="no">B</span> Participam células previamente ativadas.</li><li><span class="no">C</span> A resposta secundária é IgG, com expansão clonal.</li></ul></div>
+    </div>
+  </div>
+  <div class="box bizu">
+    <span class="tag">Percebeu o padrão?</span>
+    <p>Nesta prova, o gabarito seguiu a sequência <b>B‑A‑C‑D</b> repetida. Não conte com isso na prova real — mas use para conferir rapidamente se marcou certo ao estudar.</p>
+  </div>
+</section>
+
+<!-- ============================== SIMULADO EXTRA ============================== -->
+<section class="page qpage">
+  <h2 class="sec"><span class="n">+</span><span><small>Treine o raciocínio</small>Simulado extra no mesmo estilo</span></h2>
+  <div class="cols">
+    <div>
+      <div class="q"><span class="lvl">Média</span><div class="st">Um linfócito T reconhece o peptídeo no MHC, mas a APC não expressa CD80/CD86. O resultado mais provável é:</div>
+        <ol><li>Expansão clonal intensa</li><li>Anergia do linfócito T</li><li>Diferenciação em plasmócito</li><li>Produção de IgE</li></ol></div>
+      <div class="q"><span class="lvl">Média</span><div class="st">Um vírus reduz a expressão de MHC I na célula infectada. Qual célula fica mais apta a eliminá‑la?</div>
+        <ol><li>T CD8+</li><li>T CD4+</li><li>NK</li><li>Plasmócito</li></ol></div>
+      <div class="q"><span class="lvl">Média</span><div class="st">Na via de apresentação por MHC II, a molécula que troca o CLIP pelo peptídeo é:</div>
+        <ol><li>TAP</li><li>HLA‑DM</li><li>Proteassoma</li><li>β2‑microglobulina</li></ol></div>
+      <div class="q"><span class="lvl">Média</span><div class="st">Paciente com artrite reumatoide em uso de anti‑TNF desenvolve tuberculose. O mecanismo é:</div>
+        <ol><li>Perda da manutenção do granuloma</li><li>Falta de IgA</li><li>Excesso de Th17</li><li>Deficiência de C3</li></ol></div>
+      <div class="q"><span class="lvl">Difícil</span><div class="st">Menino com IgM alta e ausência de IgG, IgA e IgE, com pneumonias de repetição. O defeito mais provável é em:</div>
+        <ol><li>CD28</li><li>CD40L</li><li>MHC I</li><li>Perforina</li></ol></div>
+    </div>
+    <div>
+      <div class="q"><span class="lvl">Média</span><div class="st">A classe de anticorpo que atravessa a placenta e protege o recém‑nascido é:</div>
+        <ol><li>IgM</li><li>IgA</li><li>IgG</li><li>IgE</li></ol></div>
+      <div class="q"><span class="lvl">Média</span><div class="st">Jovem com meningite meningocócica pela terceira vez. Deve‑se investigar deficiência de:</div>
+        <ol><li>IgE</li><li>Complemento terminal (C5–C9)</li><li>MHC II</li><li>Linfócitos T CD8</li></ol></div>
+      <div class="q"><span class="lvl">Média</span><div class="st">O fator de transcrição que define os linfócitos T reguladores é:</div>
+        <ol><li>T‑bet</li><li>GATA‑3</li><li>RORγt</li><li>FOXP3</li></ol></div>
+      <div class="q"><span class="lvl">Média</span><div class="st">Um paciente esplenectomizado tem maior risco de sepse por:</div>
+        <ol><li>Vírus respiratórios</li><li>Bactérias encapsuladas</li><li>Helmintos</li><li>Fungos dimórficos</li></ol></div>
+      <div class="q"><span class="lvl">Difícil</span><div class="st">Na primeira exposição a um antígeno, a classe de anticorpo que surge primeiro é:</div>
+        <ol><li>IgG</li><li>IgA</li><li>IgM</li><li>IgE</li></ol></div>
+    </div>
+  </div>
+  <div class="box dark">
+    <span class="tag">Gabarito do simulado</span>
+    <p style="font-size:7.6pt;text-align:left">1 <b>B</b> (sem sinal 2 → anergia) · 2 <b>C</b> (NK: “próprio ausente”) · 3 <b>B</b> (HLA‑DM) · 4 <b>A</b> (TNF mantém o granuloma) · 5 <b>B</b> (hiper‑IgM: sem troca de classe) · 6 <b>C</b> (IgG via FcRn) · 7 <b>B</b> (sem MAC, Neisseria escapa) · 8 <b>D</b> (FOXP3) · 9 <b>B</b> (baço: B da zona marginal e filtro do sangue) · 10 <b>C</b> (IgM é a primeira)</p>
+  </div>
+</section>
+
+<!-- ============================== REVISÃO FINAL ============================== -->
+<section class="page onepage">
+  <h2 class="sec"><span class="n">★</span><span><small>Para ler na véspera</small>Revisão final em uma página</span></h2>
+  <div class="cols c3">
+    <div>
+      <h4>Quem reconhece o quê</h4>
+      <table>
+        <tr><td>T CD8</td><td>Peptídeo em MHC I</td></tr>
+        <tr><td>T CD4</td><td>Peptídeo em MHC II</td></tr>
+        <tr><td>Linfócito B</td><td>Antígeno inteiro (BCR)</td></tr>
+        <tr><td>NK</td><td>Falta de MHC I; IgG (CD16)</td></tr>
+        <tr><td>Célula epitelial</td><td>RNA viral (RIG‑I, TLR)</td></tr>
+        <tr><td>Dectina‑1</td><td>β‑glucana de fungo</td></tr>
+        <tr><td>TLR4</td><td>LPS de gram‑negativa</td></tr>
+      </table>
+      <h4>Ativar o T</h4>
+      <p style="font-size:7.6pt">DC madura → linfonodo → <b>MHC + peptídeo</b> (sinal 1) + <b>B7–CD28</b> (sinal 2) + citocinas (sinal 3) → IL‑2 → <b>expansão clonal</b> → efetoras + memória. Sem sinal 2: <b>anergia</b>.</p>
+    </div>
+    <div>
+      <h4>Qual arma contra qual ameaça</h4>
+      <table>
+        <tr><td>Vírus (início)</td><td>IFN tipo I + NK</td></tr>
+        <tr><td>Vírus (célula infectada)</td><td>CTL: perforina/granzimas</td></tr>
+        <tr><td>Vírus (prevenir)</td><td>Anticorpo neutralizante</td></tr>
+        <tr><td>Bactéria extracelular</td><td>Anticorpo + complemento + neutrófilo</td></tr>
+        <tr><td>Bactéria com cápsula</td><td>Opsonização (IgG, C3b)</td></tr>
+        <tr><td>Bactéria intracelular</td><td>Th1 → IFN‑γ → macrófago</td></tr>
+        <tr><td>Fungo de mucosa</td><td>Th17 → IL‑17 → neutrófilo</td></tr>
+        <tr><td>Fungo invasivo</td><td>Neutrófilos</td></tr>
+        <tr><td>Helminto</td><td>Th2: IgE, eosinófilos</td></tr>
+      </table>
+    </div>
+    <div>
+      <h4>Linfócito B e anticorpos</h4>
+      <div class="box mec"><span class="tag">Ajuda T</span><p>B apresenta em MHC II → Tfh dá <b>CD40L–CD40</b> + citocinas → centro germinativo → troca de classe e memória.</p></div>
+      <div class="box porque"><span class="tag">Vacina conjugada</span><p>Polissacarídeo + proteína → resposta <b>T‑dependente</b> → IgG e memória, inclusive em bebês.</p></div>
+      <div class="box clin"><span class="tag">Memória</span><p>2ª exposição: mais rápida, maior, IgG, alta afinidade — por <b>B de memória</b>.</p></div>
+      <div class="box prova"><span class="tag">Inflamação</span><p>A mesma resposta que controla o micróbio pode <b>lesar o tecido</b> (SNC, granuloma).</p></div>
+    </div>
+  </div>
+  <h4>Checklist — marque o que já consegue explicar sem olhar</h4>
+  <ul class="check">
+    <li>Diferença entre MHC I e MHC II</li>
+    <li>Por que o polimorfismo do HLA muda a resposta</li>
+    <li>Os três sinais da ativação do T</li>
+    <li>Função da sinapse imunológica</li>
+    <li>O que é expansão clonal</li>
+    <li>Th1, Th2, Th17, Treg e Tfh</li>
+    <li>Como o CTL e a NK matam</li>
+    <li>Interferon tipo I e neutralização</li>
+    <li>Defesa contra bactérias extra e intracelulares</li>
+    <li>Vacina conjugada, CD40L e memória</li>
+  </ul>
+  <h4>Referências</h4>
+  <ol class="refs">
+    <li>Abbas AK, Lichtman AH, Pillai S. <i>Imunologia Celular e Molecular</i>. 10ª ed. Elsevier; 2023.</li>
+    <li>Murphy K, Weaver C, Berg LJ. <i>Imunobiologia de Janeway</i>. 10ª ed. Artmed; 2022.</li>
+    <li>Bastard P, et al. Autoantibodies against type I IFNs in patients with life‑threatening COVID‑19. <i>Science</i>. 2020;370:eabd4585.</li>
+  </ol>
+</section>
+
+<script src="assets/resumo.js"></script>
+</body>
+</html>
